@@ -85,11 +85,11 @@ const translations={"pt":{"navhome":"Início","navlota":"Antiga Lota","navnature
               <figcaption><span class="lang-en">Agroforestry mosaic: meadow, oaks and pines in the UE-2 landscape · author's photograph</span><span class="lang-pt">Mosaico agroflorestal: prado, carvalhos e pinheiros na paisagem da UE-2 · fotografia da autora</span></figcaption>
             </figure>
             <figure>
-              <img src="assets/taboeira-wild-boar-1.jpg" loading="lazy" alt="Wild boar observed in the fields of the UE-2 landscape">
+              <img src="assets/taboeira-wild-boar-1-v2.jpg" loading="lazy" alt="Wild boar observed in the fields of the UE-2 landscape">
               <figcaption><span class="lang-en">Wild boar observed in the fields of the UE-2 landscape · author's photograph</span><span class="lang-pt">Javalis observados nos campos da paisagem da UE-2 · fotografia da autora</span></figcaption>
             </figure>
             <figure>
-              <img src="assets/taboeira-wild-boar-2.jpg" loading="lazy" alt="Wild boar crossing the meadow at dusk in the UE-2 landscape">
+              <img src="assets/taboeira-wild-boar-2-v2.jpg" loading="lazy" alt="Wild boar crossing the meadow at dusk in the UE-2 landscape">
               <figcaption><span class="lang-en">Wild boar crossing the meadow at dusk · author's photograph</span><span class="lang-pt">Javalis a atravessar o prado ao entardecer · fotografia da autora</span></figcaption>
             </figure>
             <figure class="plan">
