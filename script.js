@@ -47,39 +47,33 @@ const translations={"pt":{"navhome":"Início","navlota":"Antiga Lota","navnature
         <div class="petition-grid">
           <div>
             <div class="lang-en">
-              <span class="petition-kicker">PETITION OPEN · ASSEMBLY OF THE REPUBLIC</span>
-              <h2>Save the nature of Taboeira–Azurva</h2>
-              <p class="petition-lead">A new public petition asks for the planned use of the UE-2 area to be reconsidered and for a large, continuous natural area to be protected permanently instead of being transformed into a golf course and other incompatible development.</p>
-              <p>UE-2 is not simply “empty land” or a patch of eucalyptus. The wider landscape is a mosaic of meadows, oaks, cork oaks, pines, woodland edges and regenerating vegetation. Local observations have also recorded nightjars, many bird species and wild mammals.</p>
-              <ul class="petition-points">
-                <li><strong>74.4 ha</strong> are allocated to the planned 18-hole golf course.</li>
-                <li>The PP-PDA provides for <strong>2,722 homes</strong> across UE-1 and UE-2, bringing thousands of potential new residents to the area.</li>
-                <li>The planning process has roots going back almost <strong>30 years</strong>; the petition asks for the choice to be reviewed against today's environmental, water, biodiversity and public-access needs.</li>
-                <li>The goal is permanent protection: no new housing, golf, tourist, commercial or industrial construction inside the natural area to be delimited, apart from minimal conservation and low-impact walking infrastructure.</li>
-              </ul>
+              <span class="petition-kicker">A PETITION TO SAVE THIS PLACE</span>
+              <h2>I walk here. I do not want to watch this landscape disappear.</h2>
+              <p class="petition-lead">I live near Taboeira–Azurva and I keep coming back to these fields and woods. There are open meadows, oaks, cork oaks, pines, woodland edges and patches that are regenerating on their own. This is not empty land waiting for a project.</p>
+              <p>In summer I watched nightjars flying over the woodland at dusk. On one November walk, Merlin Bird ID suggested 18 bird species across several recordings. And in these fields I have photographed a group of wild boar. These are personal observations, not a scientific inventory, but they are enough to show that this place is alive — and that it deserves to be properly studied before anything irreversible happens.</p>
+              <p>The official PP-PDA reserves about <strong>74.4 hectares</strong> of UE-2 for an 18-hole golf course. UE-1 and UE-2 together provide for <strong>2,722 homes</strong>, which could bring thousands of new residents to this area. And the project itself has roots going back almost <strong>30 years</strong>.</p>
+              <p>That is exactly why I think it should be looked at again. Aveiro has changed. What we know about biodiversity, water, heat, ecological connectivity and the value of everyday access to nature has changed too.</p>
+              <p>With this petition I am asking for a different future for UE-2: to preserve a large, continuous public natural area, with no golf course, housing, tourist, commercial or industrial construction inside the protected area — only the minimum needed for conservation and low-impact walking access.</p>
               <div class="petition-actions">
                 <a class="petition-button" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Sign the petition ↗</a>
-                <a class="petition-secondary" href="https://www.cm-aveiro.pt/cmaveiro/uploads/document/file/21406/1_2_planta_de_implantacao_parte_2.pdf" target="_blank" rel="noopener noreferrer">Official UE-2 plan ↗</a>
+                <a class="petition-secondary" href="https://www.cm-aveiro.pt/cmaveiro/uploads/document/file/21406/1_2_planta_de_implantacao_parte_2.pdf" target="_blank" rel="noopener noreferrer">See the official UE-2 plan ↗</a>
               </div>
-              <p class="petition-note">The wildlife observations are local field observations, not a substitute for a scientific inventory. The petition expressly asks for an updated seasonal ecological survey before irreversible intervention.</p>
+              <p class="petition-note">The petition also asks for an updated seasonal ecological survey before any irreversible intervention.</p>
             </div>
 
             <div class="lang-pt">
-              <span class="petition-kicker">PETIÇÃO ABERTA · ASSEMBLEIA DA REPÚBLICA</span>
-              <h2>Salvar a natureza de Taboeira–Azurva</h2>
-              <p class="petition-lead">Uma nova petição pública pede que o destino previsto para a UE-2 seja reavaliado e que uma área natural ampla e contínua seja protegida de forma permanente, em vez de ser transformada em campo de golfe e outros usos construtivos incompatíveis.</p>
-              <p>A UE-2 não é simplesmente “terreno vazio” nem uma mancha de eucaliptos. A paisagem é um mosaico agroflorestal de prados, carvalhos, sobreiros, pinheiros, orlas de bosque e vegetação em regeneração. Nas observações locais foram também registados noitibós, muitas espécies de aves e mamíferos silvestres.</p>
-              <ul class="petition-points">
-                <li><strong>74,4 ha</strong> estão destinados ao campo de golfe de 18 buracos previsto.</li>
-                <li>O PP-PDA prevê <strong>2.722 fogos</strong> no conjunto da UE-1 e UE-2, podendo trazer milhares de novos residentes para esta zona.</li>
-                <li>O processo de planeamento tem raízes com quase <strong>30 anos</strong>; a petição pede que esta opção seja reavaliada à luz das necessidades atuais de biodiversidade, água, clima e acesso público à natureza.</li>
-                <li>O objetivo é uma proteção duradoura: sem nova habitação, golfe, turismo, comércio ou indústria dentro da área natural a delimitar, salvo infraestrutura mínima de conservação e percursos pedonais de baixo impacto.</li>
-              </ul>
+              <span class="petition-kicker">UMA PETIÇÃO PARA SALVAR ESTE LUGAR</span>
+              <h2>Eu caminho aqui. E não quero ver esta paisagem desaparecer.</h2>
+              <p class="petition-lead">Vivo perto de Taboeira–Azurva e volto muitas vezes a estes campos e bosques. Há prados abertos, carvalhos, sobreiros, pinheiros, orlas de bosque e zonas que estão a regenerar-se sozinhas. Isto não é um terreno vazio à espera de um projeto.</p>
+              <p>No verão vi noitibós a voar sobre o bosque ao anoitecer. Num passeio de novembro, o Merlin Bird ID sugeriu 18 espécies de aves ao longo de várias gravações. E nestes campos fotografei uma vara de javalis. São observações pessoais, não um inventário científico, mas mostram uma coisa muito simples: este lugar está vivo — e merece ser estudado a sério antes de qualquer transformação irreversível.</p>
+              <p>O PP-PDA oficial reserva cerca de <strong>74,4 hectares</strong> da UE-2 para um campo de golfe de 18 buracos. No conjunto da UE-1 e UE-2 estão previstos <strong>2.722 fogos</strong>, o que poderá trazer milhares de novos moradores para esta zona. E este projeto tem raízes com quase <strong>30 anos</strong>.</p>
+              <p>É precisamente por isso que acho que devemos voltar a olhar para ele. Aveiro mudou. E também mudou aquilo que sabemos sobre biodiversidade, água, calor, conectividade ecológica e a importância de ter natureza perto de casa.</p>
+              <p>Com esta petição peço um futuro diferente para a UE-2: preservar uma grande área natural pública e contínua, sem campo de golfe, habitação, empreendimentos turísticos, comércio ou indústria dentro da área protegida — apenas o mínimo necessário para conservação e percursos pedonais de baixo impacto.</p>
               <div class="petition-actions">
                 <a class="petition-button" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Assinar a petição ↗</a>
-                <a class="petition-secondary" href="https://www.cm-aveiro.pt/cmaveiro/uploads/document/file/21406/1_2_planta_de_implantacao_parte_2.pdf" target="_blank" rel="noopener noreferrer">Planta oficial da UE-2 ↗</a>
+                <a class="petition-secondary" href="https://www.cm-aveiro.pt/cmaveiro/uploads/document/file/21406/1_2_planta_de_implantacao_parte_2.pdf" target="_blank" rel="noopener noreferrer">Ver a planta oficial da UE-2 ↗</a>
               </div>
-              <p class="petition-note">As observações de fauna são registos locais de campo e não substituem um inventário científico. A própria petição pede uma caracterização ecológica atualizada e sazonal antes de qualquer intervenção irreversível.</p>
+              <p class="petition-note">A petição pede também uma caracterização ecológica atualizada e sazonal antes de qualquer intervenção irreversível.</p>
             </div>
           </div>
 
