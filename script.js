@@ -85,11 +85,11 @@ const translations={"pt":{"navhome":"Início","navlota":"Antiga Lota","navnature
               <figcaption><span class="lang-en">Agroforestry mosaic: meadow, oaks and pines in the UE-2 landscape · author's photograph</span><span class="lang-pt">Mosaico agroflorestal: prado, carvalhos e pinheiros na paisagem da UE-2 · fotografia da autora</span></figcaption>
             </figure>
             <figure>
-              <img src="assets/taboeira-wild-boar-1-v2.jpg" loading="lazy" alt="Wild boar observed in the fields of the UE-2 landscape">
+              <img id="tab-boar-1" loading="lazy" alt="Wild boar observed in the fields of the UE-2 landscape">
               <figcaption><span class="lang-en">Wild boar observed in the fields of the UE-2 landscape · author's photograph</span><span class="lang-pt">Javalis observados nos campos da paisagem da UE-2 · fotografia da autora</span></figcaption>
             </figure>
             <figure>
-              <img src="assets/taboeira-wild-boar-2-v2.jpg" loading="lazy" alt="Wild boar crossing the meadow at dusk in the UE-2 landscape">
+              <img id="tab-boar-2" loading="lazy" alt="Wild boar crossing the meadow at dusk in the UE-2 landscape">
               <figcaption><span class="lang-en">Wild boar crossing the meadow at dusk · author's photograph</span><span class="lang-pt">Javalis a atravessar o prado ao entardecer · fotografia da autora</span></figcaption>
             </figure>
             <figure class="plan">
@@ -103,6 +103,23 @@ const translations={"pt":{"navhome":"Início","navlota":"Antiga Lota","navnature
       </div>
     `;
     anchor.insertAdjacentElement('afterend',s);
+
+    const loadEmbeddedJpeg = async (selector, dataUrl) => {
+      const img=s.querySelector(selector);
+      if(!img) return;
+      try{
+        const res=await fetch(dataUrl,{cache:'no-store'});
+        if(!res.ok) throw new Error('HTTP '+res.status);
+        const b64=(await res.text()).trim();
+        if(!b64.startsWith('/9j/') || b64.length<8000) throw new Error('Invalid JPEG data');
+        img.src='data:image/jpeg;base64,'+b64;
+      }catch(err){
+        console.error('Could not load petition photo',selector,err);
+        img.style.display='none';
+      }
+    };
+    loadEmbeddedJpeg('#tab-boar-1','assets/taboeira-boar-1-v4.b64?v=4');
+    loadEmbeddedJpeg('#tab-boar-2','assets/taboeira-boar-2-v4.b64?v=4');
 
     const heroJumpEn=document.querySelector('.tab-hero .lang-en .tab-jump');
     const heroJumpPt=document.querySelector('.tab-hero .lang-pt .tab-jump');
