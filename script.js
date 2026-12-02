@@ -30,6 +30,8 @@ const translations={"pt":{"navhome":"Início","navlota":"Antiga Lota","navnature
       .tab-petition-7528 figure.plan img{object-fit:contain;background:#fbfbf8}
       .tab-petition-7528 figcaption{padding:11px 14px;font-size:.86rem;line-height:1.5;color:#59665e}
       .tab-petition-7528 .petition-note{font-size:.87rem!important;color:#646e68!important;margin-top:16px}
+      .tab-hero .tab-jump a.tab-petition-hero{background:#3f684f!important;border-color:#3f684f!important;color:#fff!important;box-shadow:0 6px 18px rgba(49,87,62,.18)!important;font-weight:800!important}
+      .tab-hero .tab-jump a.tab-petition-hero:hover,.tab-hero .tab-jump a.tab-petition-hero:focus-visible{background:#31573f!important;border-color:#31573f!important}
       @media(max-width:800px){
         .tab-petition-7528 .petition-shell{padding:0 30px}
         .tab-petition-7528 .petition-grid{grid-template-columns:1fr}
@@ -101,10 +103,10 @@ const translations={"pt":{"navhome":"Início","navlota":"Antiga Lota","navnature
     const heroJumpEn=document.querySelector('.tab-hero .lang-en .tab-jump');
     const heroJumpPt=document.querySelector('.tab-hero .lang-pt .tab-jump');
     if(heroJumpEn && !heroJumpEn.querySelector('[href="#tab-petition-7528"]')){
-      heroJumpEn.insertAdjacentHTML('afterbegin','<a class="tab-key-jump" href="#tab-petition-7528">Sign the petition ↓</a>');
+      heroJumpEn.insertAdjacentHTML('afterbegin','<a class="tab-key-jump tab-petition-hero" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Sign the petition ↗</a>');
     }
     if(heroJumpPt && !heroJumpPt.querySelector('[href="#tab-petition-7528"]')){
-      heroJumpPt.insertAdjacentHTML('afterbegin','<a class="tab-key-jump" href="#tab-petition-7528">Assinar a petição ↓</a>');
+      heroJumpPt.insertAdjacentHTML('afterbegin','<a class="tab-key-jump tab-petition-hero" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Assinar a petição ↗</a>');
     }
   }
   if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',injectTaboeiraPetition);
