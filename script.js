@@ -84,10 +84,6 @@ const translations={"pt":{"navhome":"Início","navlota":"Antiga Lota","navnature
               <img src="assets/taboeira-oak-meadow-2026-12.webp" loading="lazy" alt="Meadow with mature trees in the Taboeira–Azurva landscape">
               <figcaption><span class="lang-en">Agroforestry mosaic: meadow, oaks and pines in the UE-2 landscape · author's photograph</span><span class="lang-pt">Mosaico agroflorestal: prado, carvalhos e pinheiros na paisagem da UE-2 · fotografia da autora</span></figcaption>
             </figure>
-            <figure>
-              <img src="assets/taboeira-wild-boar-fixed.svg" loading="lazy" alt="Wild boar observed in fields near Taboeira and Azurva">
-              <figcaption><span class="lang-en">Wild boar observed in the fields of this landscape · author's photograph</span><span class="lang-pt">Javalis observados nos campos desta paisagem · fotografia da autora</span></figcaption>
-            </figure>
             <figure class="plan">
               <a href="https://www.cm-aveiro.pt/cmaveiro/uploads/document/file/21406/1_2_planta_de_implantacao_parte_2.pdf" target="_blank" rel="noopener noreferrer">
                 <img src="assets/taboeira-approved-plan-2025-preview.webp" loading="lazy" alt="Official PP-PDA implantation plan showing UE-2 and the golf course area">
