@@ -70,7 +70,47 @@ html{scroll-behavior:smooth}
 .taboeira-help-summary .petition-lead{font-size:clamp(1.1rem,1.8vw,1.3rem);line-height:1.7;max-width:900px}
 .taboeira-help-summary p{max-width:920px;font-size:1.05rem;line-height:1.72}
 @media(max-width:760px){.help-choice-grid{grid-template-columns:1fr}.help-choice-card{padding:22px}.help-choice-actions{align-items:stretch;flex-direction:column}.help-choice-actions a{display:block;width:100%;text-align:left}.help-choice-primary{text-align:center!important}}
-</style></head><body><span id="site-page-top" aria-hidden="true" style="position:absolute;top:0"></span>
+</style>
+<style id="petition-forest-visual-v1">
+.petition-forest-visual{
+  background:
+    linear-gradient(180deg,rgba(12,31,24,.46),rgba(12,31,24,.68)),
+    url('assets/taboeira-oak-meadow-2026-12.webp') center 54%/cover no-repeat !important;
+  color:#fff;
+}
+.petition-forest-visual > .container,
+.petition-forest-visual > .tab-content{
+  background:rgba(12,31,24,.70);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:24px;
+  box-shadow:0 18px 50px rgba(0,0,0,.18);
+  padding:clamp(24px,4vw,48px);
+}
+.petition-forest-visual h2,
+.petition-forest-visual h3,
+.petition-forest-visual p,
+.petition-forest-visual .section-kicker,
+.petition-forest-visual .tab-kicker,
+.petition-forest-visual .petition-lead{
+  color:#fff !important;
+}
+.petition-forest-visual .petition-small{
+  color:rgba(255,255,255,.84) !important;
+}
+.petition-forest-visual .tab-inline-link,
+.petition-forest-visual .help-choice-actions a:not(.help-choice-primary){
+  color:#fff !important;
+  text-decoration-color:rgba(255,255,255,.6);
+}
+@media (max-width:700px){
+  .petition-forest-visual > .container,
+  .petition-forest-visual > .tab-content{
+    border-radius:18px;
+    padding:22px 18px;
+  }
+}
+</style>
+</head><body><span id="site-page-top" aria-hidden="true" style="position:absolute;top:0"></span>
 <header class="header"><div class="nav-shell"><a class="brand" href="index.html"><img class="brand-mark" src="assets/aveiro-cidade-ria-mark.svg" width="44" height="40" alt=""/><span>Aveiro Cidade–Ria</span></a><nav class="menu" id="menu"><a class="lang-en" href="index.html">Home</a><a class="lang-pt" href="index.html?lang=pt">Início</a><a href="antiga-lota.html">Antiga Lota</a><a href="a25.html">A25 &amp; Ria</a><a class="lang-en" href="taboeira.html?lang=en">Forest</a><a class="lang-pt" href="taboeira.html?lang=pt">Floresta</a><a class="lang-en" href="about.html?lang=en">About</a><a class="lang-pt" href="about.html?lang=pt">Sobre mim</a><a href="declaracao.html?lang=en" class="lang-en">My Statement</a><a href="declaracao.html?lang=pt" class="lang-pt">A minha declaração</a><a class="lang-en" href="natureza.html?lang=en">Nature &amp; Birds</a><a class="lang-pt" href="natureza.html?lang=pt">Natureza &amp; Aves</a><a class="lang-en" href="acoes-civicas.html?lang=en">Civic Guides</a><a class="lang-pt" href="acoes-civicas.html?lang=pt">Guias cívicos</a><a class="lang-en" href="acoes.html?lang=en">Our Actions</a><a class="lang-pt" href="acoes.html?lang=pt">As nossas ações</a><a class="lang-en" href="ajudar.html?lang=en#petition">How to Help</a><a class="lang-pt" href="ajudar.html?lang=pt#petition">Como ajudar</a><a class="lang-en petition-direct-nav" href="ajudar.html?lang=en#petition">Petitions</a><a class="lang-pt petition-direct-nav" href="ajudar.html?lang=pt#petition">Petições</a></nav><div class="languages" role="group" aria-label="Language"><button id="en" type="button" aria-pressed="true">EN</button><span>/</span><button id="pt" type="button" aria-pressed="false">PT</button></div><button class="mobile-menu" id="mobile-menu" aria-label="Open menu" aria-expanded="false">☰</button></div></header><main id="home"><section class="reader-hero"><div class="container">
 <div class="lang-en"><span class="section-kicker">HOW TO HELP</span><h1>Two places<br>two petitions</h1><p>There are now two official parliamentary petitions connected to this project. Choose the place you want to support: <strong>Antiga Lota</strong>, beside the Ria de Aveiro, or the <strong>Taboeira–Azurva natural area</strong>, threatened by the long-planned UE-2 golf-course development.</p></div>
 <div class="lang-pt"><span class="section-kicker">COMO AJUDAR</span><h1>Dois lugares<br>duas petições</h1><p>Existem agora duas petições parlamentares oficiais ligadas a este projeto. Escolha o lugar que quer apoiar: a <strong>Antiga Lota</strong>, junto à Ria de Aveiro, ou a <strong>área natural de Taboeira–Azurva</strong>, ameaçada pelo antigo projeto do campo de golfe da UE-2.</p></div>
@@ -112,9 +152,9 @@ html{scroll-behavior:smooth}
   </div>
 </div></section>
 
-<section class="reader-section taboeira-help-summary" id="taboeira-petition"><div class="container">
+<section class="reader-section taboeira-help-summary petition-forest-visual" id="taboeira-petition"><div class="container">
   <div class="lang-en">
-    <span class="section-kicker">TABOEIRA–AZURVA · PETITION 7528</span>
+    <span class="section-kicker">TABOEIRA–AZURVA · PETITION 7528 · OPEN</span>
     <h2>Save the natural landscape before it is transformed</h2>
     <p class="petition-lead">This petition asks for a large, continuous and ecologically functional public natural area to be preserved in UE-2, with no golf course, housing, tourist, commercial or industrial construction inside the protected area.</p>
     <p>It also asks for an updated seasonal ecological survey, transparent comparison of alternatives, stronger long-term protection, restrictions on hunting and unauthorised vehicles in the future protected area, and a specific participation process for residents of Azurva, Taboeira and Eixo.</p>
@@ -126,7 +166,7 @@ html{scroll-behavior:smooth}
     <p class="petition-small">The signing process uses the same official Assembleia da República platform as petition 7304. If you already have an account, you can sign directly from the link above.</p>
   </div>
   <div class="lang-pt">
-    <span class="section-kicker">TABOEIRA–AZURVA · PETIÇÃO 7528</span>
+    <span class="section-kicker">TABOEIRA–AZURVA · PETIÇÃO 7528 · ABERTA</span>
     <h2>Salvar a paisagem natural antes que seja transformada</h2>
     <p class="petition-lead">Esta petição pede que seja preservada na UE-2 uma grande área natural pública, contínua e ecologicamente funcional, sem campo de golfe, habitação, empreendimentos turísticos, comércio ou indústria dentro da área protegida.</p>
     <p>Pede também uma caracterização ecológica atualizada e sazonal, comparação transparente de alternativas, proteção duradoura, restrições à caça e à circulação automóvel não autorizada na futura área protegida e um processo específico de participação para os moradores de Azurva, Taboeira e Eixo.</p>
