@@ -600,8 +600,10 @@ body .tab-loss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-wid
   flex-wrap:wrap;
   gap:12px;
   margin:22px 0 6px;
+  align-items:flex-start;
 }
-.tab-hero .hero-petition-cta a{
+.tab-hero .hero-petition-cta a,
+.tab-hero .hero-petition-full>summary{
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -610,6 +612,7 @@ body .tab-loss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-wid
   border-radius:999px;
   font-weight:800;
   text-decoration:none;
+  box-sizing:border-box;
 }
 .tab-hero .hero-petition-cta .sign{
   background:#356a4d;
@@ -617,11 +620,51 @@ body .tab-loss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-wid
   border:1px solid #356a4d;
   box-shadow:0 6px 18px rgba(49,87,62,.18);
 }
-.tab-hero .hero-petition-cta .read{
-  background:rgba(255,255,255,.82);
+.tab-hero .hero-petition-full{
+  margin:0;
+}
+.tab-hero .hero-petition-full>summary{
+  cursor:pointer;
+  background:rgba(255,255,255,.86);
   color:#315a43!important;
   border:1px solid rgba(49,90,67,.28);
+  list-style:none;
 }
+.tab-hero .hero-petition-full>summary::-webkit-details-marker{display:none}
+.tab-hero .hero-petition-full>summary::after{
+  content:"↓";
+  margin-left:8px;
+  font-weight:700;
+}
+.tab-hero .hero-petition-full[open]{
+  flex:1 0 100%;
+}
+.tab-hero .hero-petition-full[open]>summary{
+  border-radius:14px 14px 0 0;
+}
+.tab-hero .hero-petition-full[open]>summary::after{content:"↑"}
+.tab-hero .hero-petition-full-body{
+  max-height:68vh;
+  overflow:auto;
+  padding:20px 22px 24px;
+  border:1px solid rgba(49,90,67,.20);
+  border-top:0;
+  border-radius:0 14px 14px 14px;
+  background:rgba(255,255,255,.97);
+  color:#26352e;
+  text-align:left;
+}
+.tab-hero .hero-petition-full-body p,
+.tab-hero .hero-petition-full-body li{
+  font-size:.95rem;
+  line-height:1.68;
+}
+.tab-hero .hero-petition-full-body h4{
+  margin:22px 0 8px;
+  font-family:'Libre Baskerville',Georgia,serif;
+  color:#315a43;
+}
+.tab-hero .hero-petition-full-body ol{padding-left:22px}
 .tab-hero .hero-petition-status{
   display:inline-block;
   margin-top:10px;
@@ -630,6 +673,11 @@ body .tab-loss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-wid
   letter-spacing:.08em;
   text-transform:uppercase;
   color:#315a43;
+}
+@media(max-width:700px){
+  .tab-hero .hero-petition-full{flex:1 0 100%}
+  .tab-hero .hero-petition-full>summary{width:100%}
+  .tab-hero .hero-petition-full-body{padding:18px 16px 20px}
 }
 </style>
 <style id="taboeira-petition-fulltext-v1">
@@ -671,7 +719,195 @@ body .tab-loss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-wid
 #tab-petition-7528 .petition-full-inline-body ol{padding-left:22px}
 </style>
 </head><body><span id="top" aria-hidden="true"></span><header class="header"><div class="nav-shell"><a aria-label="Aveiro Cidade Ria" class="brand" href="index.html"><img class="brand-mark" src="assets/aveiro-cidade-ria-mark.svg?v=original-waves" width="44" height="40" alt="" aria-hidden="true"/><span>Aveiro Cidade–Ria</span></a><nav class="menu" id="menu"><a href="index.html" class="lang-en">Home</a><a href="index.html?lang=pt" class="lang-pt">Início</a><a href="antiga-lota.html">Antiga Lota</a><a href="a25.html">A25 &amp; Ria</a><a class="lang-en" href="taboeira.html?lang=en">Forest</a><a class="lang-pt" href="taboeira.html?lang=pt">Floresta</a><a class="lang-en" href="about.html?lang=en">About</a><a class="lang-pt" href="about.html?lang=pt">Sobre mim</a><a href="declaracao.html?lang=en" class="lang-en">My Statement</a><a href="declaracao.html?lang=pt" class="lang-pt">A minha declaração</a><a href="natureza.html?lang=en" class="lang-en">Nature &amp; Birds</a><a href="natureza.html?lang=pt" class="lang-pt">Natureza &amp; Aves</a><a href="acoes.html?lang=en" class="lang-en">Our Actions</a><a href="acoes.html?lang=pt" class="lang-pt">As nossas ações</a><a href="ajudar.html?lang=en#petition" class="lang-en">How to Help</a><a href="ajudar.html?lang=pt#petition" class="lang-pt">Como ajudar</a><a class="lang-en petition-direct-nav" href="ajudar.html?lang=en#petition">Petitions</a><a class="lang-pt petition-direct-nav" href="ajudar.html?lang=pt#petition">Petições</a></nav><div aria-label="Language" class="languages" role="group"><button aria-pressed="true" id="en" type="button">EN</button><span>/</span><button aria-pressed="false" id="pt" type="button">PT</button></div><button aria-expanded="false" aria-label="Open menu" class="mobile-menu" id="mobile-menu">☰</button></div></header><main id="home">
-<section class="tab-hero"><div class="tab-content"><div class="lang-en"><span class="tab-kicker">AZURVA · TABOEIRA · AVEIRO</span><h1>The forest is already here<br>Why lose it for a golf course?</h1><p>Near Taboeira and Azurva, a real woodland is still here, with birds, trees and paths where people walk. <strong>But the approved plan also includes a golf course, homes and new roads in the wider area.</strong> I have seen trees cleared nearby, apparently in another part of the plan. <strong>How much of the existing woodland can still be saved?</strong></p><span class="hero-petition-status">Petition 7528 · open for signatures</span><div class="hero-petition-cta"><a class="sign" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Sign petition 7528 ↗</a><a class="read" href="#tab-petition-7528">Read the full petition text ↓</a></div><nav class="tab-jump" aria-label="Explore the forest"><a class="tab-key-jump" href="#tab-plans">What is planned? ↓</a><a class="tab-key-jump" href="#tab-where">Meet the forest ↓</a><a class="tab-key-jump" href="#tab-forest-alternative">Three possible futures ↓</a><a href="#tab-actions">What I’ve done ↓</a><a href="#tab-maps">Maps and documents ↓</a><a href="ue1.html?lang=en">UE-1: daily life in the new neighbourhood ↗</a><a href="taboeira-decision.html?lang=en">How was it approved? ↗</a></nav></div><div class="lang-pt"><span class="tab-kicker">AZURVA · TABOEIRA · AVEIRO</span><h1>Esta floresta já existe<br>Porquê perdê-la para um campo de golfe?</h1><p>Entre a Taboeira e a Azurva ainda existe um bosque verdadeiro, com aves, árvores e caminhos onde as pessoas passeiam. <strong>Mas o plano aprovado também prevê um campo de golfe, casas e novas estradas nesta zona.</strong> Vi árvores removidas nas proximidades, aparentemente noutra parte do plano. <strong>Quanto do bosque que já existe ainda podemos conservar?</strong></p><span class="hero-petition-status">Petição 7528 · aberta a assinaturas</span><div class="hero-petition-cta"><a class="sign" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Assinar a petição 7528 ↗</a><a class="read" href="#tab-petition-7528">Ler o texto integral da petição ↓</a></div><nav class="tab-jump" aria-label="Conhecer o bosque"><a class="tab-key-jump" href="#tab-plans">O que está previsto? ↓</a><a class="tab-key-jump" href="#tab-where">Conhecer o bosque ↓</a><a class="tab-key-jump" href="#tab-forest-alternative">Três futuros possíveis ↓</a><a href="#tab-actions">O que já fiz ↓</a><a href="#tab-maps">Mapas e documentos ↓</a><a href="ue1.html?lang=pt">UE-1: viver no novo bairro ↗</a><a href="taboeira-decision.html?lang=pt">Como foi aprovado? ↗</a></nav></div></div></section>
+<section class="tab-hero"><div class="tab-content"><div class="lang-en"><span class="tab-kicker">AZURVA · TABOEIRA · AVEIRO</span><h1>The forest is already here<br>Why lose it for a golf course?</h1><p>Near Taboeira and Azurva, a real woodland is still here, with birds, trees and paths where people walk. <strong>But the approved plan also includes a golf course, homes and new roads in the wider area.</strong> I have seen trees cleared nearby, apparently in another part of the plan. <strong>How much of the existing woodland can still be saved?</strong></p><span class="hero-petition-status">Petition 7528 · open for signatures</span><div class="hero-petition-cta"><a class="sign" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Sign petition 7528 ↗</a><details class="hero-petition-full"><summary>Read the full petition text</summary><div class="hero-petition-full-body">
+<div class="lang-en">
+<p class="petition-full-inline-note"><em>English translation of the petition submitted to the Assembleia da República.</em></p>
+<p>Mr President of the Assembly of the Republic,</p>
+<p>The purpose of this petition is to permanently preserve a large and continuous natural area between Taboeira, Azurva and Eixo, within UE-2 of the Detailed Plan for the Aveiro Sports Park (PP-PDA), removing the natural area to be delimited from uses intended for the golf course, urbanisation, tourist, commercial or industrial developments or other uses incompatible with nature conservation.</p>
+<p>No new construction should be permitted within this area, except for the minimum infrastructure strictly necessary for nature conservation, safety, inspection and low-impact pedestrian access.</p>
+<h4>Why preserve this area</h4>
+<p>The PP-PDA provides for 2,722 new dwellings, of which 2,038 are in UE-1 and 684 in UE-2. There is no official demographic forecast corresponding to these dwellings, but even a purely illustrative scenario of two people per dwelling would mean more than 5,400 new residents, in addition to the population already living in Azurva, Taboeira, Eixo and nearby areas.</p>
+<p>UE-2 also includes a tourist village with up to 380 accommodation units and 756 beds and an 18-hole golf course covering 744,150 m², approximately 74.4 hectares.</p>
+<p>The official UE-2 table provides for 7,030 m² specifically classified as Public Green Spaces and 10,413 m² for parking. The Plan contains other green and natural categories, including 95,384 m² of Natural and Landscape Space, privately owned green areas for public use and landscaping green areas. We therefore do not claim that the PP-PDA contains no green areas.</p>
+<p>The issue is different: these categories do not, by themselves, guarantee a large, continuous, wooded, quiet public natural area that is accessible on foot in a zone intended to receive thousands of new inhabitants. It is particularly revealing that the area specifically classified as Public Green Spaces in UE-2 is smaller than the area allocated to parking.</p>
+<h4>Nature is already here</h4>
+<p>The PP-PDA Environmental Report itself identifies forest uses, oaks, cork oaks, maritime pines, riparian galleries, willows, alders, ash trees, watercourses and wetlands in the area. It considers wetlands particularly important because they act as buffer areas during floods and help maintain ecological corridors used by wildlife. It also identifies an ecological corridor in the eastern part of the Plan.</p>
+<p>There are also meadows, mature and young trees and areas of natural regeneration. Local observations made in 2026 recorded, among others, nightjars, fire salamanders, wild boar, meadow pipits and other bird species. Residents' observations do not replace a scientific inventory. They are precisely a reason to carry out an updated and seasonal ecological survey before any irreversible transformation.</p>
+<p>The value of this area is therefore not limited to providing a pleasant place to walk. Its conservation and restoration can contribute to biodiversity, connectivity between habitats, protection of watercourses, natural flood regulation, climate resilience and the maintenance of wildlife habitat. A degraded or previously exploited area does not necessarily have to be artificialised. It can be restored.</p>
+<h4>Agricultural fields do not replace a public natural area</h4>
+<p>Azurva, Taboeira and Eixo may appear to be surrounded by green, but much of this landscape consists of private property, agricultural holdings and fragmented forest parcels. Agricultural paths have their own value, but they are not equivalent to a public natural space.</p>
+<p>There are long stretches without trees or shade, particularly exposed to summer heat. Rain or irrigation can create mud and standing water. Paths are used by tractors and other agricultural machinery, and many cross extensive agricultural areas without forming a continuous and diverse natural network.</p>
+<p>Walking between agricultural fields, using a landscaping green strip or crossing an area associated with a tourist development is not the same as being able to leave home and walk among trees in a public natural area. This difference is especially relevant for children, older people, people with lower physical endurance and people who do not have a car.</p>
+<h4>Water and the golf course</h4>
+<p>The PP-PDA Strategic Environmental Assessment itself states that the golf course will be a major water consumer. The same report states that the area is associated with the Aveiro Cretaceous groundwater body, classified as having poor quantitative status. It therefore recommends water reuse, rainwater harvesting, reducing irrigation needs and, if abstraction is necessary, avoiding use of the Aveiro Cretaceous aquifer system.</p>
+<p>In view of these factors, we consider it necessary to transparently compare the public interest of dedicating around 74 hectares to a golf course with the alternative of conserving and restoring a large natural area for the current and future population.</p>
+<h4>Environmental Impact Assessment</h4>
+<p>During the PP-PDA procedure, the Portuguese Environment Agency pointed out the need to coordinate the Plan with a new Environmental Impact Assessment for the golf course. Before any irreversible intervention, the applicable EIA procedure should be publicly clarified and compliance with the corresponding environmental obligations guaranteed.</p>
+<h4>An old project can be reassessed</h4>
+<p>The Municipality of Aveiro itself describes the PP-PDA as the result of a process with almost 30 years of preparation. In the meantime, scientific knowledge, conservation policies, environmental conditions and the legal framework have changed profoundly.</p>
+<p>The Legal Regime for Territorial Management Instruments expressly provides for the possibility of amending territorial plans as a result of changes in environmental, economic, social and cultural conditions or the entry into force of new laws and regulations. In 2026, the National Strategy for Nature Conservation and Biodiversity 2030 was also revised, strengthening ecosystem restoration, ecological connectivity, urban and rural ecological corridors and the integration of biodiversity into spatial planning instruments, in conjunction with the European Nature Restoration Regulation.</p>
+<p>These instruments do not automatically prohibit the project in this area. They do show, however, that a territorial option conceived over decades can and should be assessed in the light of current environmental and legal conditions.</p>
+<h4>Public participation</h4>
+<p>The final public consultation on the PP-PDA took place over 20 days in September 2025 and received only nine submissions. We do not question the legal validity of that procedure. But a public consultation on an already prepared plan does not necessarily replace a specific process in which directly affected residents can compare alternatives for the future of the territory.</p>
+<p>The populations of Azurva, Taboeira and Eixo should be able to express their views on concrete issues such as preservation of the natural and rural landscape, intensity of urbanisation, traffic, noise, lighting, tourism and the creation of a large public natural area.</p>
+<h4>What we ask of the Assembly of the Republic</h4>
+<ol>
+<li>Promote a formal assessment of an alternative that preserves and restores a substantial part of UE-2 as a large, continuous and ecologically functional public natural area.</li>
+<li>Request reasoned information and positions from the Government, the Municipality of Aveiro and the competent environmental authorities on the current ecological conditions, the golf-course project, water, applicable environmental assessment and feasible conservation alternatives.</li>
+<li>Assess the legal, land and financial feasibility of permanently protecting a sufficiently large and continuous natural area that is accessible to current and future residents.</li>
+<li>Recommend the study of amendments to the applicable territorial planning instruments, including the PP-PDA, so that the protected area is durably excluded from urban, tourist, commercial, industrial and other uses incompatible with nature conservation.</li>
+<li>Assess classification of the area as an Área Protegida de Âmbito Local, or another equivalent or stronger form of protection.</li>
+<li>Ensure an independent, transparent, updated and seasonal ecological characterisation before any irreversible intervention.</li>
+<li>Provide for a hunting ban within the future protected/public natural area, except for exceptional wildlife-management interventions that are technically justified and legally ordered by the competent authorities.</li>
+<li>Restrict unauthorised motor-vehicle access to the protected natural area and install suitable physical barriers at access points, while preserving access for emergency, inspection and ecological-management services, together with measures against illegal dumping, including construction waste.</li>
+<li>Promote a specific participation process for residents of Azurva, Taboeira and Eixo so they can compare alternatives and express preferences concerning the rural and natural character of the area, quietness, noise, traffic, lighting, tourism and the intensity of urbanisation.</li>
+<li>Consider whether national planning rules for major residential expansions should assess not only formal quantities of green space but also the real availability of continuous, walkable and ecologically functional public natural areas close to people's homes.</li>
+</ol>
+<p>This petition does not seek to deny the need for housing, investment or economic activity. It asks that these objectives be reconciled with something that cannot simply be recreated after it has disappeared: a continuous natural landscape, functioning habitats and the possibility of everyday access to nature close to home.</p>
+<p>We therefore ask that this alternative be seriously assessed before irreversible transformations occur in the area.</p>
+</div>
+<div class="lang-pt">
+<p>Exmo. Senhor Presidente da Assembleia da República,</p>
+<p>O objetivo desta petição é preservar de forma permanente uma área natural ampla e contínua entre Taboeira, Azurva e Eixo, abrangida pela UE-2 do Plano de Pormenor do Parque Desportivo de Aveiro (PP-PDA), retirando a área natural a delimitar dos usos destinados ao campo de golfe, urbanização, empreendimentos turísticos, comerciais, industriais ou outros usos incompatíveis com a conservação da natureza.</p>
+<p>Pretende-se que nessa área não seja permitida nova construção, salvo infraestruturas mínimas estritamente necessárias à conservação da natureza, segurança, fiscalização e fruição pedonal de baixo impacto.</p>
+<h4>Porquê preservar esta área</h4>
+<p>O PP-PDA prevê 2.722 novos fogos, dos quais 2.038 na UE-1 e 684 na UE-2. Não existe uma previsão demográfica oficial correspondente a estes fogos, mas mesmo um cenário meramente ilustrativo de duas pessoas por habitação significaria mais de 5.400 novos residentes, além da população que já vive em Azurva, Taboeira, Eixo e zonas próximas.</p>
+<p>Na UE-2 estão também previstos um aldeamento turístico com até 380 unidades de alojamento e 756 camas e um campo de golfe de 18 buracos com 744.150 m², cerca de 74,4 hectares.</p>
+<p>O quadro oficial da UE-2 prevê 7.030 m² classificados especificamente como Espaços Verdes de uso público e 10.413 m² de área destinada a estacionamento. O Plano contém outras categorias verdes e naturais, incluindo 95.384 m² de Espaço Natural e Paisagístico, áreas verdes privadas de utilização pública e áreas verdes de enquadramento. Não afirmamos, por isso, que o PP-PDA não tenha espaços verdes.</p>
+<p>A questão é outra: estas categorias não garantem, por si só, um grande espaço natural público, contínuo, arborizado, tranquilo e acessível a pé para uma zona destinada a receber milhares de novos habitantes. É particularmente revelador que a área especificamente classificada como Espaços Verdes de uso público na UE-2 seja inferior à área destinada a estacionamento.</p>
+<h4>A natureza já existe</h4>
+<p>O próprio Relatório Ambiental do PP-PDA identifica na área usos florestais, carvalhos, sobreiros, pinheiro-bravo, galerias ripícolas, salgueiros, amieiros, freixos, linhas de água e zonas húmidas. O relatório considera as zonas húmidas particularmente importantes porque funcionam como áreas tampão em períodos de cheia e contribuem para a manutenção de corredores ecológicos utilizados pela fauna. Identifica também um corredor ecológico na parte oriental do Plano.</p>
+<p>Existem ainda prados, árvores adultas e jovens e áreas em regeneração natural. Em observações locais realizadas em 2026 foram registados, entre outros, noitibós, salamandras-de-pintas-amarelas, javalis, petinhas-dos-prados e outras espécies de aves. Estas observações de residentes não substituem um inventário científico. São precisamente uma razão para realizar uma caracterização ecológica atualizada e sazonal antes de qualquer transformação irreversível.</p>
+<p>O valor desta área não se limita, portanto, a proporcionar um local agradável para passear. A sua conservação e recuperação podem contribuir para a biodiversidade, a conectividade entre habitats, a proteção das linhas de água, a regulação natural das cheias, a resiliência climática e a manutenção de habitat para a fauna. Uma área degradada ou anteriormente explorada não tem necessariamente de ser artificializada. Pode ser restaurada.</p>
+<h4>Ter campos à volta não substitui um espaço natural público</h4>
+<p>Azurva, Taboeira e Eixo parecem rodeadas de verde, mas grande parte dessa paisagem é constituída por propriedades privadas, explorações agrícolas e parcelas florestais fragmentadas. Os caminhos agrícolas têm valor próprio, mas não são equivalentes a um espaço natural público.</p>
+<p>Existem longos troços sem árvores e sem sombra, particularmente expostos ao calor no verão. Com chuva ou rega podem surgir lama e água acumulada. Os caminhos são utilizados por tratores e outras máquinas agrícolas e muitos atravessam extensas áreas agrícolas sem formar uma rede natural contínua e diversificada.</p>
+<p>Caminhar entre campos agrícolas, utilizar uma faixa verde de enquadramento ou atravessar um espaço associado a um empreendimento turístico não é o mesmo que poder sair de casa e caminhar entre árvores num espaço natural público. Esta diferença é especialmente relevante para crianças, pessoas idosas, pessoas com menor resistência física e pessoas que não dispõem de automóvel.</p>
+<h4>Água e campo de golfe</h4>
+<p>A própria Avaliação Ambiental Estratégica do PP-PDA afirma que o campo de golfe será um grande consumidor de água. O mesmo relatório refere que a área está associada à massa de água subterrânea do Cretácico de Aveiro, classificada com estado medíocre em termos quantitativos.</p>
+<p>Por essa razão, são recomendadas medidas de reutilização de água, aproveitamento de águas pluviais, redução das necessidades de rega e, caso sejam necessárias captações, a não utilização do sistema aquífero do Cretácico de Aveiro.</p>
+<p>Perante estes fatores, consideramos necessário comparar de forma transparente o interesse público de dedicar cerca de 74 hectares a um campo de golfe com a alternativa de conservar e restaurar uma área natural de grande dimensão para a população atual e futura.</p>
+<h4>Avaliação de Impacte Ambiental</h4>
+<p>Durante o procedimento do PP-PDA, a Agência Portuguesa do Ambiente assinalou a necessidade de articular o Plano com uma nova Avaliação de Impacte Ambiental do campo de golfe. Antes de qualquer intervenção irreversível, deve ser esclarecido publicamente o procedimento de AIA aplicável e garantido o cumprimento das obrigações ambientais correspondentes.</p>
+<h4>Um projeto antigo pode ser reavaliado</h4>
+<p>O próprio Município de Aveiro descreve o PP-PDA como resultado de um processo com quase 30 anos de preparação. Entretanto, alteraram-se profundamente o conhecimento científico, as políticas de conservação, as condições ambientais e o enquadramento jurídico.</p>
+<p>O Regime Jurídico dos Instrumentos de Gestão Territorial prevê expressamente a possibilidade de alteração dos planos territoriais em resultado da evolução das condições ambientais, económicas, sociais e culturais ou da entrada em vigor de novas leis e regulamentos.</p>
+<p>Em 2026 foi também revista a Estratégia Nacional de Conservação da Natureza e Biodiversidade 2030, reforçando o restauro de ecossistemas, a conectividade ecológica, os corredores ecológicos urbanos e rurais e a integração da biodiversidade nos instrumentos de ordenamento do território, em articulação com o Regulamento Europeu do Restauro da Natureza.</p>
+<p>Estes instrumentos não determinam automaticamente a proibição do projeto nesta área. Demonstram, contudo, que uma opção territorial concebida ao longo de décadas pode e deve ser avaliada à luz das condições ambientais e jurídicas atuais.</p>
+<h4>Participação da população</h4>
+<p>A discussão pública final do PP-PDA decorreu durante 20 dias em setembro de 2025 e recebeu apenas nove participações. Não questionamos a validade legal desse procedimento.</p>
+<p>Mas uma consulta pública sobre um plano já elaborado não substitui necessariamente um processo específico em que os habitantes diretamente afetados possam comparar alternativas para o futuro do território. As populações de Azurva, Taboeira e Eixo devem poder pronunciar-se sobre questões concretas como preservação da paisagem natural e rural, intensidade da urbanização, tráfego, ruído, iluminação, turismo e criação de um grande espaço natural público.</p>
+<h4>O que solicitamos à Assembleia da República</h4>
+<ol>
+<li>Promover a avaliação formal de uma alternativa que preserve e restaure uma parte substancial da UE-2 como uma área natural pública ampla, contínua e ecologicamente funcional.</li>
+<li>Solicitar ao Governo, ao Município de Aveiro e às entidades ambientais competentes informação e posições fundamentadas sobre as condições ecológicas atuais, o projeto do campo de golfe, a água, a avaliação ambiental aplicável e as alternativas de conservação viáveis.</li>
+<li>Avaliar a viabilidade jurídica, fundiária e financeira de proteger permanentemente uma área natural suficientemente ampla e contínua, acessível à população atual e futura.</li>
+<li>Recomendar o estudo de alterações aos instrumentos territoriais aplicáveis, incluindo o PP-PDA, para que a área protegida fique duradouramente excluída de usos urbanísticos, turísticos, comerciais, industriais e de outros usos incompatíveis com a conservação da natureza.</li>
+<li>Avaliar a classificação da área como Área Protegida de Âmbito Local, ou outra figura de proteção equivalente ou mais forte.</li>
+<li>Garantir uma caracterização ecológica independente, transparente, atualizada e sazonal antes de qualquer intervenção irreversível.</li>
+<li>Prever a interdição da caça na futura área natural protegida/pública, salvo intervenções excecionais de gestão da fauna tecnicamente justificadas e legalmente determinadas pelas autoridades competentes.</li>
+<li>Restringir a circulação de veículos motorizados não autorizados na área natural protegida e instalar barreiras físicas adequadas nos acessos, mantendo o acesso de emergência, fiscalização e gestão ecológica, bem como adotar medidas contra a deposição ilegal de resíduos, incluindo resíduos de construção.</li>
+<li>Promover um processo específico de participação dos moradores de Azurva, Taboeira e Eixo, permitindo comparar alternativas e pronunciar-se sobre o caráter rural e natural da zona, tranquilidade, ruído, tráfego, iluminação, turismo e intensidade da urbanização.</li>
+<li>Ponderar, a nível nacional, se grandes expansões residenciais devem avaliar não apenas quantidades formais de espaços verdes, mas também a disponibilidade real de áreas naturais públicas contínuas, pedonais e ecologicamente funcionais perto das habitações.</li>
+</ol>
+<p>Esta petição não pretende negar a necessidade de habitação, investimento ou atividade económica. Pretende que esses objetivos sejam conciliados com algo que não pode ser simplesmente recriado depois de desaparecer: uma paisagem natural contínua, habitats funcionais e a possibilidade de aceder quotidianamente à natureza perto de casa.</p>
+<p>Por isso, pedimos que esta alternativa seja seriamente avaliada antes de ocorrerem transformações irreversíveis da área.</p>
+</div>
+</div></details></div><nav class="tab-jump" aria-label="Explore the forest"><a class="tab-key-jump" href="#tab-plans">What is planned? ↓</a><a class="tab-key-jump" href="#tab-where">Meet the forest ↓</a><a class="tab-key-jump" href="#tab-forest-alternative">Three possible futures ↓</a><a href="#tab-actions">What I’ve done ↓</a><a href="#tab-maps">Maps and documents ↓</a><a href="ue1.html?lang=en">UE-1: daily life in the new neighbourhood ↗</a><a href="taboeira-decision.html?lang=en">How was it approved? ↗</a></nav></div><div class="lang-pt"><span class="tab-kicker">AZURVA · TABOEIRA · AVEIRO</span><h1>Esta floresta já existe<br>Porquê perdê-la para um campo de golfe?</h1><p>Entre a Taboeira e a Azurva ainda existe um bosque verdadeiro, com aves, árvores e caminhos onde as pessoas passeiam. <strong>Mas o plano aprovado também prevê um campo de golfe, casas e novas estradas nesta zona.</strong> Vi árvores removidas nas proximidades, aparentemente noutra parte do plano. <strong>Quanto do bosque que já existe ainda podemos conservar?</strong></p><span class="hero-petition-status">Petição 7528 · aberta a assinaturas</span><div class="hero-petition-cta"><a class="sign" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer">Assinar a petição 7528 ↗</a><details class="hero-petition-full"><summary>Ler o texto integral da petição</summary><div class="hero-petition-full-body">
+<div class="lang-en">
+<p class="petition-full-inline-note"><em>English translation of the petition submitted to the Assembleia da República.</em></p>
+<p>Mr President of the Assembly of the Republic,</p>
+<p>The purpose of this petition is to permanently preserve a large and continuous natural area between Taboeira, Azurva and Eixo, within UE-2 of the Detailed Plan for the Aveiro Sports Park (PP-PDA), removing the natural area to be delimited from uses intended for the golf course, urbanisation, tourist, commercial or industrial developments or other uses incompatible with nature conservation.</p>
+<p>No new construction should be permitted within this area, except for the minimum infrastructure strictly necessary for nature conservation, safety, inspection and low-impact pedestrian access.</p>
+<h4>Why preserve this area</h4>
+<p>The PP-PDA provides for 2,722 new dwellings, of which 2,038 are in UE-1 and 684 in UE-2. There is no official demographic forecast corresponding to these dwellings, but even a purely illustrative scenario of two people per dwelling would mean more than 5,400 new residents, in addition to the population already living in Azurva, Taboeira, Eixo and nearby areas.</p>
+<p>UE-2 also includes a tourist village with up to 380 accommodation units and 756 beds and an 18-hole golf course covering 744,150 m², approximately 74.4 hectares.</p>
+<p>The official UE-2 table provides for 7,030 m² specifically classified as Public Green Spaces and 10,413 m² for parking. The Plan contains other green and natural categories, including 95,384 m² of Natural and Landscape Space, privately owned green areas for public use and landscaping green areas. We therefore do not claim that the PP-PDA contains no green areas.</p>
+<p>The issue is different: these categories do not, by themselves, guarantee a large, continuous, wooded, quiet public natural area that is accessible on foot in a zone intended to receive thousands of new inhabitants. It is particularly revealing that the area specifically classified as Public Green Spaces in UE-2 is smaller than the area allocated to parking.</p>
+<h4>Nature is already here</h4>
+<p>The PP-PDA Environmental Report itself identifies forest uses, oaks, cork oaks, maritime pines, riparian galleries, willows, alders, ash trees, watercourses and wetlands in the area. It considers wetlands particularly important because they act as buffer areas during floods and help maintain ecological corridors used by wildlife. It also identifies an ecological corridor in the eastern part of the Plan.</p>
+<p>There are also meadows, mature and young trees and areas of natural regeneration. Local observations made in 2026 recorded, among others, nightjars, fire salamanders, wild boar, meadow pipits and other bird species. Residents' observations do not replace a scientific inventory. They are precisely a reason to carry out an updated and seasonal ecological survey before any irreversible transformation.</p>
+<p>The value of this area is therefore not limited to providing a pleasant place to walk. Its conservation and restoration can contribute to biodiversity, connectivity between habitats, protection of watercourses, natural flood regulation, climate resilience and the maintenance of wildlife habitat. A degraded or previously exploited area does not necessarily have to be artificialised. It can be restored.</p>
+<h4>Agricultural fields do not replace a public natural area</h4>
+<p>Azurva, Taboeira and Eixo may appear to be surrounded by green, but much of this landscape consists of private property, agricultural holdings and fragmented forest parcels. Agricultural paths have their own value, but they are not equivalent to a public natural space.</p>
+<p>There are long stretches without trees or shade, particularly exposed to summer heat. Rain or irrigation can create mud and standing water. Paths are used by tractors and other agricultural machinery, and many cross extensive agricultural areas without forming a continuous and diverse natural network.</p>
+<p>Walking between agricultural fields, using a landscaping green strip or crossing an area associated with a tourist development is not the same as being able to leave home and walk among trees in a public natural area. This difference is especially relevant for children, older people, people with lower physical endurance and people who do not have a car.</p>
+<h4>Water and the golf course</h4>
+<p>The PP-PDA Strategic Environmental Assessment itself states that the golf course will be a major water consumer. The same report states that the area is associated with the Aveiro Cretaceous groundwater body, classified as having poor quantitative status. It therefore recommends water reuse, rainwater harvesting, reducing irrigation needs and, if abstraction is necessary, avoiding use of the Aveiro Cretaceous aquifer system.</p>
+<p>In view of these factors, we consider it necessary to transparently compare the public interest of dedicating around 74 hectares to a golf course with the alternative of conserving and restoring a large natural area for the current and future population.</p>
+<h4>Environmental Impact Assessment</h4>
+<p>During the PP-PDA procedure, the Portuguese Environment Agency pointed out the need to coordinate the Plan with a new Environmental Impact Assessment for the golf course. Before any irreversible intervention, the applicable EIA procedure should be publicly clarified and compliance with the corresponding environmental obligations guaranteed.</p>
+<h4>An old project can be reassessed</h4>
+<p>The Municipality of Aveiro itself describes the PP-PDA as the result of a process with almost 30 years of preparation. In the meantime, scientific knowledge, conservation policies, environmental conditions and the legal framework have changed profoundly.</p>
+<p>The Legal Regime for Territorial Management Instruments expressly provides for the possibility of amending territorial plans as a result of changes in environmental, economic, social and cultural conditions or the entry into force of new laws and regulations. In 2026, the National Strategy for Nature Conservation and Biodiversity 2030 was also revised, strengthening ecosystem restoration, ecological connectivity, urban and rural ecological corridors and the integration of biodiversity into spatial planning instruments, in conjunction with the European Nature Restoration Regulation.</p>
+<p>These instruments do not automatically prohibit the project in this area. They do show, however, that a territorial option conceived over decades can and should be assessed in the light of current environmental and legal conditions.</p>
+<h4>Public participation</h4>
+<p>The final public consultation on the PP-PDA took place over 20 days in September 2025 and received only nine submissions. We do not question the legal validity of that procedure. But a public consultation on an already prepared plan does not necessarily replace a specific process in which directly affected residents can compare alternatives for the future of the territory.</p>
+<p>The populations of Azurva, Taboeira and Eixo should be able to express their views on concrete issues such as preservation of the natural and rural landscape, intensity of urbanisation, traffic, noise, lighting, tourism and the creation of a large public natural area.</p>
+<h4>What we ask of the Assembly of the Republic</h4>
+<ol>
+<li>Promote a formal assessment of an alternative that preserves and restores a substantial part of UE-2 as a large, continuous and ecologically functional public natural area.</li>
+<li>Request reasoned information and positions from the Government, the Municipality of Aveiro and the competent environmental authorities on the current ecological conditions, the golf-course project, water, applicable environmental assessment and feasible conservation alternatives.</li>
+<li>Assess the legal, land and financial feasibility of permanently protecting a sufficiently large and continuous natural area that is accessible to current and future residents.</li>
+<li>Recommend the study of amendments to the applicable territorial planning instruments, including the PP-PDA, so that the protected area is durably excluded from urban, tourist, commercial, industrial and other uses incompatible with nature conservation.</li>
+<li>Assess classification of the area as an Área Protegida de Âmbito Local, or another equivalent or stronger form of protection.</li>
+<li>Ensure an independent, transparent, updated and seasonal ecological characterisation before any irreversible intervention.</li>
+<li>Provide for a hunting ban within the future protected/public natural area, except for exceptional wildlife-management interventions that are technically justified and legally ordered by the competent authorities.</li>
+<li>Restrict unauthorised motor-vehicle access to the protected natural area and install suitable physical barriers at access points, while preserving access for emergency, inspection and ecological-management services, together with measures against illegal dumping, including construction waste.</li>
+<li>Promote a specific participation process for residents of Azurva, Taboeira and Eixo so they can compare alternatives and express preferences concerning the rural and natural character of the area, quietness, noise, traffic, lighting, tourism and the intensity of urbanisation.</li>
+<li>Consider whether national planning rules for major residential expansions should assess not only formal quantities of green space but also the real availability of continuous, walkable and ecologically functional public natural areas close to people's homes.</li>
+</ol>
+<p>This petition does not seek to deny the need for housing, investment or economic activity. It asks that these objectives be reconciled with something that cannot simply be recreated after it has disappeared: a continuous natural landscape, functioning habitats and the possibility of everyday access to nature close to home.</p>
+<p>We therefore ask that this alternative be seriously assessed before irreversible transformations occur in the area.</p>
+</div>
+<div class="lang-pt">
+<p>Exmo. Senhor Presidente da Assembleia da República,</p>
+<p>O objetivo desta petição é preservar de forma permanente uma área natural ampla e contínua entre Taboeira, Azurva e Eixo, abrangida pela UE-2 do Plano de Pormenor do Parque Desportivo de Aveiro (PP-PDA), retirando a área natural a delimitar dos usos destinados ao campo de golfe, urbanização, empreendimentos turísticos, comerciais, industriais ou outros usos incompatíveis com a conservação da natureza.</p>
+<p>Pretende-se que nessa área não seja permitida nova construção, salvo infraestruturas mínimas estritamente necessárias à conservação da natureza, segurança, fiscalização e fruição pedonal de baixo impacto.</p>
+<h4>Porquê preservar esta área</h4>
+<p>O PP-PDA prevê 2.722 novos fogos, dos quais 2.038 na UE-1 e 684 na UE-2. Não existe uma previsão demográfica oficial correspondente a estes fogos, mas mesmo um cenário meramente ilustrativo de duas pessoas por habitação significaria mais de 5.400 novos residentes, além da população que já vive em Azurva, Taboeira, Eixo e zonas próximas.</p>
+<p>Na UE-2 estão também previstos um aldeamento turístico com até 380 unidades de alojamento e 756 camas e um campo de golfe de 18 buracos com 744.150 m², cerca de 74,4 hectares.</p>
+<p>O quadro oficial da UE-2 prevê 7.030 m² classificados especificamente como Espaços Verdes de uso público e 10.413 m² de área destinada a estacionamento. O Plano contém outras categorias verdes e naturais, incluindo 95.384 m² de Espaço Natural e Paisagístico, áreas verdes privadas de utilização pública e áreas verdes de enquadramento. Não afirmamos, por isso, que o PP-PDA não tenha espaços verdes.</p>
+<p>A questão é outra: estas categorias não garantem, por si só, um grande espaço natural público, contínuo, arborizado, tranquilo e acessível a pé para uma zona destinada a receber milhares de novos habitantes. É particularmente revelador que a área especificamente classificada como Espaços Verdes de uso público na UE-2 seja inferior à área destinada a estacionamento.</p>
+<h4>A natureza já existe</h4>
+<p>O próprio Relatório Ambiental do PP-PDA identifica na área usos florestais, carvalhos, sobreiros, pinheiro-bravo, galerias ripícolas, salgueiros, amieiros, freixos, linhas de água e zonas húmidas. O relatório considera as zonas húmidas particularmente importantes porque funcionam como áreas tampão em períodos de cheia e contribuem para a manutenção de corredores ecológicos utilizados pela fauna. Identifica também um corredor ecológico na parte oriental do Plano.</p>
+<p>Existem ainda prados, árvores adultas e jovens e áreas em regeneração natural. Em observações locais realizadas em 2026 foram registados, entre outros, noitibós, salamandras-de-pintas-amarelas, javalis, petinhas-dos-prados e outras espécies de aves. Estas observações de residentes não substituem um inventário científico. São precisamente uma razão para realizar uma caracterização ecológica atualizada e sazonal antes de qualquer transformação irreversível.</p>
+<p>O valor desta área não se limita, portanto, a proporcionar um local agradável para passear. A sua conservação e recuperação podem contribuir para a biodiversidade, a conectividade entre habitats, a proteção das linhas de água, a regulação natural das cheias, a resiliência climática e a manutenção de habitat para a fauna. Uma área degradada ou anteriormente explorada não tem necessariamente de ser artificializada. Pode ser restaurada.</p>
+<h4>Ter campos à volta não substitui um espaço natural público</h4>
+<p>Azurva, Taboeira e Eixo parecem rodeadas de verde, mas grande parte dessa paisagem é constituída por propriedades privadas, explorações agrícolas e parcelas florestais fragmentadas. Os caminhos agrícolas têm valor próprio, mas não são equivalentes a um espaço natural público.</p>
+<p>Existem longos troços sem árvores e sem sombra, particularmente expostos ao calor no verão. Com chuva ou rega podem surgir lama e água acumulada. Os caminhos são utilizados por tratores e outras máquinas agrícolas e muitos atravessam extensas áreas agrícolas sem formar uma rede natural contínua e diversificada.</p>
+<p>Caminhar entre campos agrícolas, utilizar uma faixa verde de enquadramento ou atravessar um espaço associado a um empreendimento turístico não é o mesmo que poder sair de casa e caminhar entre árvores num espaço natural público. Esta diferença é especialmente relevante para crianças, pessoas idosas, pessoas com menor resistência física e pessoas que não dispõem de automóvel.</p>
+<h4>Água e campo de golfe</h4>
+<p>A própria Avaliação Ambiental Estratégica do PP-PDA afirma que o campo de golfe será um grande consumidor de água. O mesmo relatório refere que a área está associada à massa de água subterrânea do Cretácico de Aveiro, classificada com estado medíocre em termos quantitativos.</p>
+<p>Por essa razão, são recomendadas medidas de reutilização de água, aproveitamento de águas pluviais, redução das necessidades de rega e, caso sejam necessárias captações, a não utilização do sistema aquífero do Cretácico de Aveiro.</p>
+<p>Perante estes fatores, consideramos necessário comparar de forma transparente o interesse público de dedicar cerca de 74 hectares a um campo de golfe com a alternativa de conservar e restaurar uma área natural de grande dimensão para a população atual e futura.</p>
+<h4>Avaliação de Impacte Ambiental</h4>
+<p>Durante o procedimento do PP-PDA, a Agência Portuguesa do Ambiente assinalou a necessidade de articular o Plano com uma nova Avaliação de Impacte Ambiental do campo de golfe. Antes de qualquer intervenção irreversível, deve ser esclarecido publicamente o procedimento de AIA aplicável e garantido o cumprimento das obrigações ambientais correspondentes.</p>
+<h4>Um projeto antigo pode ser reavaliado</h4>
+<p>O próprio Município de Aveiro descreve o PP-PDA como resultado de um processo com quase 30 anos de preparação. Entretanto, alteraram-se profundamente o conhecimento científico, as políticas de conservação, as condições ambientais e o enquadramento jurídico.</p>
+<p>O Regime Jurídico dos Instrumentos de Gestão Territorial prevê expressamente a possibilidade de alteração dos planos territoriais em resultado da evolução das condições ambientais, económicas, sociais e culturais ou da entrada em vigor de novas leis e regulamentos.</p>
+<p>Em 2026 foi também revista a Estratégia Nacional de Conservação da Natureza e Biodiversidade 2030, reforçando o restauro de ecossistemas, a conectividade ecológica, os corredores ecológicos urbanos e rurais e a integração da biodiversidade nos instrumentos de ordenamento do território, em articulação com o Regulamento Europeu do Restauro da Natureza.</p>
+<p>Estes instrumentos não determinam automaticamente a proibição do projeto nesta área. Demonstram, contudo, que uma opção territorial concebida ao longo de décadas pode e deve ser avaliada à luz das condições ambientais e jurídicas atuais.</p>
+<h4>Participação da população</h4>
+<p>A discussão pública final do PP-PDA decorreu durante 20 dias em setembro de 2025 e recebeu apenas nove participações. Não questionamos a validade legal desse procedimento.</p>
+<p>Mas uma consulta pública sobre um plano já elaborado não substitui necessariamente um processo específico em que os habitantes diretamente afetados possam comparar alternativas para o futuro do território. As populações de Azurva, Taboeira e Eixo devem poder pronunciar-se sobre questões concretas como preservação da paisagem natural e rural, intensidade da urbanização, tráfego, ruído, iluminação, turismo e criação de um grande espaço natural público.</p>
+<h4>O que solicitamos à Assembleia da República</h4>
+<ol>
+<li>Promover a avaliação formal de uma alternativa que preserve e restaure uma parte substancial da UE-2 como uma área natural pública ampla, contínua e ecologicamente funcional.</li>
+<li>Solicitar ao Governo, ao Município de Aveiro e às entidades ambientais competentes informação e posições fundamentadas sobre as condições ecológicas atuais, o projeto do campo de golfe, a água, a avaliação ambiental aplicável e as alternativas de conservação viáveis.</li>
+<li>Avaliar a viabilidade jurídica, fundiária e financeira de proteger permanentemente uma área natural suficientemente ampla e contínua, acessível à população atual e futura.</li>
+<li>Recomendar o estudo de alterações aos instrumentos territoriais aplicáveis, incluindo o PP-PDA, para que a área protegida fique duradouramente excluída de usos urbanísticos, turísticos, comerciais, industriais e de outros usos incompatíveis com a conservação da natureza.</li>
+<li>Avaliar a classificação da área como Área Protegida de Âmbito Local, ou outra figura de proteção equivalente ou mais forte.</li>
+<li>Garantir uma caracterização ecológica independente, transparente, atualizada e sazonal antes de qualquer intervenção irreversível.</li>
+<li>Prever a interdição da caça na futura área natural protegida/pública, salvo intervenções excecionais de gestão da fauna tecnicamente justificadas e legalmente determinadas pelas autoridades competentes.</li>
+<li>Restringir a circulação de veículos motorizados não autorizados na área natural protegida e instalar barreiras físicas adequadas nos acessos, mantendo o acesso de emergência, fiscalização e gestão ecológica, bem como adotar medidas contra a deposição ilegal de resíduos, incluindo resíduos de construção.</li>
+<li>Promover um processo específico de participação dos moradores de Azurva, Taboeira e Eixo, permitindo comparar alternativas e pronunciar-se sobre o caráter rural e natural da zona, tranquilidade, ruído, tráfego, iluminação, turismo e intensidade da urbanização.</li>
+<li>Ponderar, a nível nacional, se grandes expansões residenciais devem avaliar não apenas quantidades formais de espaços verdes, mas também a disponibilidade real de áreas naturais públicas contínuas, pedonais e ecologicamente funcionais perto das habitações.</li>
+</ol>
+<p>Esta petição não pretende negar a necessidade de habitação, investimento ou atividade económica. Pretende que esses objetivos sejam conciliados com algo que não pode ser simplesmente recriado depois de desaparecer: uma paisagem natural contínua, habitats funcionais e a possibilidade de aceder quotidianamente à natureza perto de casa.</p>
+<p>Por isso, pedimos que esta alternativa seja seriamente avaliada antes de ocorrerem transformações irreversíveis da área.</p>
+</div>
+</div></details></div><nav class="tab-jump" aria-label="Conhecer o bosque"><a class="tab-key-jump" href="#tab-plans">O que está previsto? ↓</a><a class="tab-key-jump" href="#tab-where">Conhecer o bosque ↓</a><a class="tab-key-jump" href="#tab-forest-alternative">Três futuros possíveis ↓</a><a href="#tab-actions">O que já fiz ↓</a><a href="#tab-maps">Mapas e documentos ↓</a><a href="ue1.html?lang=pt">UE-1: viver no novo bairro ↗</a><a href="taboeira-decision.html?lang=pt">Como foi aprovado? ↗</a></nav></div></div></section>
 <div class="tab-photo-credit"><span class="lang-en">A woodland path near Taboeira · Author’s photograph</span><span class="lang-pt">Caminho entre árvores na Taboeira · Fotografia da autora</span></div>
 
 
