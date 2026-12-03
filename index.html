@@ -125,21 +125,24 @@ html{scroll-behavior:smooth}
   position:absolute;
   inset:0;
   z-index:-1;
-  background:linear-gradient(180deg,var(--petition-overlay-top),var(--petition-overlay-bottom));
+  background:
+    linear-gradient(180deg,var(--petition-overlay-top) 0%,var(--petition-overlay-mid) 48%,var(--petition-overlay-bottom) 100%);
 }
 .petition-lota-theme{
   --petition-photo:url('assets/antiga-lota-2026-IMG_2823.jpeg');
-  --petition-overlay-top:rgba(90,35,53,.18);
-  --petition-overlay-bottom:rgba(91,35,54,.82);
-  --petition-accent:#a24f69;
+  --petition-overlay-top:rgba(78,26,43,.08);
+  --petition-overlay-mid:rgba(78,26,43,.44);
+  --petition-overlay-bottom:rgba(74,25,41,.93);
+  --petition-accent:#d86584;
   --petition-soft:#fbf0f3;
   --petition-ink:#663548;
 }
 .petition-forest-theme{
   --petition-photo:url('assets/taboeira-oak-meadow-2026-12.webp');
-  --petition-overlay-top:rgba(24,65,48,.10);
-  --petition-overlay-bottom:rgba(27,72,52,.78);
-  --petition-accent:#356a4d;
+  --petition-overlay-top:rgba(15,35,27,.02);
+  --petition-overlay-mid:rgba(15,35,27,.42);
+  --petition-overlay-bottom:rgba(14,39,29,.94);
+  --petition-accent:#f5ead7;
   --petition-soft:#eef6ef;
   --petition-ink:#315a43;
 }
@@ -152,17 +155,18 @@ html{scroll-behavior:smooth}
 .petition-card-cover h3{
   margin-top:8px!important;
   margin-bottom:12px!important;
-  text-shadow:0 2px 10px rgba(0,0,0,.18);
+  text-shadow:0 2px 12px rgba(0,0,0,.36);
 }
 .petition-card-cover p{
   margin-bottom:18px!important;
   line-height:1.55!important;
-  text-shadow:0 1px 8px rgba(0,0,0,.20);
+  text-shadow:0 2px 8px rgba(0,0,0,.48);
 }
 .petition-card-cover .home-petition-number,
 .petition-card-cover .help-choice-label{
-  opacity:.92;
+  opacity:.98;
   letter-spacing:.12em;
+  text-shadow:0 2px 8px rgba(0,0,0,.38);
 }
 .petition-card-cover .home-petition-actions,
 .petition-card-cover .help-choice-actions{
@@ -172,19 +176,22 @@ html{scroll-behavior:smooth}
 .petition-card-cover .home-petition-actions>a:not(.home-petition-sign),
 .petition-card-cover .help-choice-actions>a:not(.help-choice-primary){
   color:#fff!important;
-  text-decoration-color:rgba(255,255,255,.65)!important;
+  text-decoration-color:rgba(255,255,255,.82)!important;
+  text-shadow:0 1px 5px rgba(0,0,0,.45);
 }
 .petition-lota-theme .home-petition-sign,
 .petition-lota-theme .help-choice-primary{
-  background:#a24f69!important;
-  border-color:#a24f69!important;
+  background:#d86584!important;
+  border-color:#d86584!important;
   color:#fff!important;
+  box-shadow:0 4px 14px rgba(86,24,44,.28);
 }
 .petition-forest-theme .home-petition-sign,
 .petition-forest-theme .help-choice-primary{
-  background:#356a4d!important;
-  border-color:#356a4d!important;
-  color:#fff!important;
+  background:#f5ead7!important;
+  border-color:#f5ead7!important;
+  color:#244c38!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.18);
 }
 .petition-full-inline{
   margin:0;
@@ -229,7 +236,7 @@ html{scroll-behavior:smooth}
 }
 @media(max-width:700px){
   .petition-card-cover{
-    min-height:290px;
+    min-height:300px;
     padding:24px 20px 22px;
   }
   .petition-full-inline-body{
@@ -253,8 +260,8 @@ html{scroll-behavior:smooth}
       <div class="petition-card-cover">
         <span class="home-petition-number">7304</span>
         <h3>Antiga Lota</h3>
-        <p class="lang-en">Reassess the planned development beside the Ria and seriously study ecological restoration and a public natural waterfront as an alternative.</p>
-        <p class="lang-pt">Reavaliar a urbanização prevista junto à Ria e estudar seriamente a recuperação ecológica e uma frente de água natural e pública como alternativa.</p>
+        <p class="lang-en">A hotel, housing and new construction are planned beside the Ria. This petition asks for a real alternative: restore the waterfront for nature and public access.</p>
+        <p class="lang-pt">Está prevista habitação, hotelaria e nova construção junto à Ria. Esta petição pede uma alternativa real: recuperar a frente de água para a natureza e para o acesso público.</p>
         <div class="home-petition-actions">
           <a class="home-petition-sign" href="https://participacao.parlamento.pt/initiatives/7304" target="_blank" rel="noopener noreferrer"><span class="lang-en">Sign petition 7304 ↗</span><span class="lang-pt">Assinar a petição 7304 ↗</span></a>
           <a href="antiga-lota.html"><span class="lang-en">Read the case →</span><span class="lang-pt">Conhecer o caso →</span></a>
@@ -308,8 +315,8 @@ html{scroll-behavior:smooth}
       <div class="petition-card-cover">
         <span class="home-petition-number">7528</span>
         <h3>Taboeira–Azurva</h3>
-        <p class="lang-en">Preserve and restore a large, continuous public natural area in UE-2 instead of converting it into a golf course or other incompatible construction.</p>
-        <p class="lang-pt">Preservar e recuperar uma grande área natural pública e contínua na UE-2, em vez de a transformar num campo de golfe ou noutras construções incompatíveis.</p>
+        <p class="lang-en">A golf course and tourist development are planned across UE-2. This petition asks to keep a large, continuous natural area for wildlife and the people who live here.</p>
+        <p class="lang-pt">Na UE-2 estão previstos um campo de golfe e desenvolvimento turístico. Esta petição pede a preservação de uma grande área natural contínua para a fauna e para quem vive aqui.</p>
         <div class="home-petition-actions">
           <a class="home-petition-sign" href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer"><span class="lang-en">Sign petition 7528 ↗</span><span class="lang-pt">Assinar a petição 7528 ↗</span></a>
           <a href="taboeira.html"><span class="lang-en">Read the forest case →</span><span class="lang-pt">Conhecer o caso da floresta →</span></a>
