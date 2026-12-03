@@ -75,7 +75,7 @@ html{scroll-behavior:smooth}
 .petition-forest-visual{
   background:
     linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.10)),
-    url('assets/taboeira-oak-meadow-2026-12.webp') center 54%/cover no-repeat !important;
+    url('assets/taboeira-forest-hero-2026.webp') center 50%/cover no-repeat !important;
   color:#18372f;
 }
 .petition-forest-visual > .container,
@@ -147,21 +147,24 @@ html{scroll-behavior:smooth}
   position:absolute;
   inset:0;
   z-index:-1;
-  background:linear-gradient(180deg,var(--petition-overlay-top),var(--petition-overlay-bottom));
+  background:
+    linear-gradient(180deg,var(--petition-overlay-top) 0%,var(--petition-overlay-mid) 48%,var(--petition-overlay-bottom) 100%);
 }
 .petition-lota-theme{
   --petition-photo:url('assets/antiga-lota-2026-IMG_2823.jpeg');
-  --petition-overlay-top:rgba(90,35,53,.18);
-  --petition-overlay-bottom:rgba(91,35,54,.82);
-  --petition-accent:#a24f69;
+  --petition-overlay-top:rgba(78,26,43,.08);
+  --petition-overlay-mid:rgba(78,26,43,.44);
+  --petition-overlay-bottom:rgba(74,25,41,.93);
+  --petition-accent:#d86584;
   --petition-soft:#fbf0f3;
   --petition-ink:#663548;
 }
 .petition-forest-theme{
   --petition-photo:url('assets/taboeira-oak-meadow-2026-12.webp');
-  --petition-overlay-top:rgba(24,65,48,.10);
-  --petition-overlay-bottom:rgba(27,72,52,.78);
-  --petition-accent:#356a4d;
+  --petition-overlay-top:rgba(15,35,27,.02);
+  --petition-overlay-mid:rgba(15,35,27,.42);
+  --petition-overlay-bottom:rgba(14,39,29,.94);
+  --petition-accent:#f5ead7;
   --petition-soft:#eef6ef;
   --petition-ink:#315a43;
 }
@@ -174,17 +177,18 @@ html{scroll-behavior:smooth}
 .petition-card-cover h3{
   margin-top:8px!important;
   margin-bottom:12px!important;
-  text-shadow:0 2px 10px rgba(0,0,0,.18);
+  text-shadow:0 2px 12px rgba(0,0,0,.36);
 }
 .petition-card-cover p{
   margin-bottom:18px!important;
   line-height:1.55!important;
-  text-shadow:0 1px 8px rgba(0,0,0,.20);
+  text-shadow:0 2px 8px rgba(0,0,0,.48);
 }
 .petition-card-cover .home-petition-number,
 .petition-card-cover .help-choice-label{
-  opacity:.92;
+  opacity:.98;
   letter-spacing:.12em;
+  text-shadow:0 2px 8px rgba(0,0,0,.38);
 }
 .petition-card-cover .home-petition-actions,
 .petition-card-cover .help-choice-actions{
@@ -194,19 +198,22 @@ html{scroll-behavior:smooth}
 .petition-card-cover .home-petition-actions>a:not(.home-petition-sign),
 .petition-card-cover .help-choice-actions>a:not(.help-choice-primary){
   color:#fff!important;
-  text-decoration-color:rgba(255,255,255,.65)!important;
+  text-decoration-color:rgba(255,255,255,.82)!important;
+  text-shadow:0 1px 5px rgba(0,0,0,.45);
 }
 .petition-lota-theme .home-petition-sign,
 .petition-lota-theme .help-choice-primary{
-  background:#a24f69!important;
-  border-color:#a24f69!important;
+  background:#d86584!important;
+  border-color:#d86584!important;
   color:#fff!important;
+  box-shadow:0 4px 14px rgba(86,24,44,.28);
 }
 .petition-forest-theme .home-petition-sign,
 .petition-forest-theme .help-choice-primary{
-  background:#356a4d!important;
-  border-color:#356a4d!important;
-  color:#fff!important;
+  background:#f5ead7!important;
+  border-color:#f5ead7!important;
+  color:#244c38!important;
+  box-shadow:0 4px 14px rgba(0,0,0,.18);
 }
 .petition-full-inline{
   margin:0;
@@ -251,7 +258,7 @@ html{scroll-behavior:smooth}
 }
 @media(max-width:700px){
   .petition-card-cover{
-    min-height:290px;
+    min-height:300px;
     padding:24px 20px 22px;
   }
   .petition-full-inline-body{
