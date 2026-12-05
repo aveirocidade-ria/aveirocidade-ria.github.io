@@ -115,6 +115,12 @@ html{scroll-behavior:smooth}
   border:1px solid rgba(57,69,62,.13)!important;
   border-radius:20px!important;
   box-shadow:0 12px 30px rgba(49,58,53,.08);
+  display:flex;
+  flex-direction:column;
+}
+.home-petition-grid>article .petition-card-cover,
+.help-choice-card .petition-card-cover{
+  flex:1 1 auto;
 }
 .petition-card-cover{
   position:relative;
@@ -177,6 +183,21 @@ html{scroll-behavior:smooth}
   margin-bottom:18px!important;
   line-height:1.55!important;
   text-shadow:0 2px 8px rgba(0,0,0,.48);
+}
+.petition-card-cover .petition-signing-note{
+  align-self:flex-start;
+  max-width:100%;
+  margin:0 0 11px!important;
+  padding:8px 11px;
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:10px;
+  background:rgba(14,39,29,.78);
+  color:#fff!important;
+  font-size:.79rem!important;
+  line-height:1.42!important;
+  font-weight:650;
+  text-shadow:none!important;
+  box-shadow:0 3px 12px rgba(0,0,0,.14);
 }
 .petition-card-cover .home-petition-number,
 .petition-card-cover .help-choice-label{
@@ -254,6 +275,10 @@ html{scroll-behavior:smooth}
   .petition-card-cover{
     min-height:300px;
     padding:24px 20px 22px;
+  }
+  .petition-card-cover .petition-signing-note{
+    font-size:.78rem!important;
+    padding:8px 10px;
   }
   .petition-full-inline-body{
     padding:18px 18px 22px;
@@ -402,8 +427,8 @@ html{scroll-behavior:smooth}
         <h3 class="lang-pt">Preservar a UE-2 como área natural pública</h3>
         <p class="lang-en">A golf course and tourist development are planned across UE-2. This petition asks to keep a large, continuous natural area for wildlife and the people who live here.</p>
         <p class="lang-pt">Na UE-2 estão previstos um campo de golfe e desenvolvimento turístico. Esta petição pede a preservação de uma grande área natural contínua para a fauna e para quem vive aqui.</p>
-        <p class="lang-en" style="font-size:.86rem;line-height:1.55;margin:0 0 10px">The easiest way to sign is through Petição Pública. This is a complementary signature collection for the official initiative no. 7528 in the Assembleia da República.</p>
-        <p class="lang-pt" style="font-size:.86rem;line-height:1.55;margin:0 0 10px">A forma mais simples de assinar é através da Petição Pública. Esta é uma recolha complementar de assinaturas para a iniciativa oficial n.º 7528 na Assembleia da República.</p>
+        <p class="lang-en petition-signing-note">Sign on Petição Pública. Signatures collected there will be added to official initiative no. 7528.</p>
+        <p class="lang-pt petition-signing-note">Assine na Petição Pública. As assinaturas recolhidas aí serão adicionadas à iniciativa oficial n.º 7528.</p>
         <div class="help-choice-actions">
           <a class="help-choice-primary" href="https://peticaopublica.com/pview.aspx?pi=PT134127" target="_blank" rel="noopener noreferrer"><span class="lang-en">Sign on Petição Pública ↗</span><span class="lang-pt">Assinar na Petição Pública ↗</span></a>
           <a href="https://participacao.parlamento.pt/initiatives/7528" target="_blank" rel="noopener noreferrer"><span class="lang-en">Official initiative 7528 ↗</span><span class="lang-pt">Iniciativa oficial 7528 ↗</span></a>
