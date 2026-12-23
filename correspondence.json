@@ -347,7 +347,7 @@
       "id": "housing-transparency-2026-12-02",
       "html": "<tr id=\"housing-transparency-2026-12-02\"><td><time datetime=\"2026-12-02\">2 Dec 2026</time></td><td><strong><span class=\"lang-en\">Aveiro City Council · housing transparency</span><span class=\"lang-pt\">Câmara de Aveiro · transparência na habitação</span></strong></td><td><span class=\"lang-en\">Asked about empty homes, the municipal housing strategy and legally required housing reports.</span><span class=\"lang-pt\">Pedi informação sobre imóveis devolutos, a estratégia municipal de habitação e os relatórios municipais previstos na lei.</span></td><td><span class=\"log-status ack\"><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registados</span></span></td><td><span class=\"lang-en\"><strong>79036 · 79037 · 79038</strong>. Waiting for substantive replies.</span><span class=\"lang-pt\"><strong>79036 · 79037 · 79038</strong>. Aguardam-se respostas de mérito.</span></td></tr>",
       "topics": [
-        "parks"
+        "civic"
       ]
     },
     {
@@ -377,6 +377,13 @@
       "html": "<tr id=\"peti-eu-antiga-lota-3503-2026\"><td><time datetime=\"2026-11-25\">25 Nov 2026</time></td><td><span class=\"lang-en\">European Parliament</span><span class=\"lang-pt\">Parlamento Europeu</span></td><td><span class=\"lang-en\">Asked the European Parliament to help protect the wetlands near Antiga Lota.</span><span class=\"lang-pt\">Pedi ao Parlamento Europeu ajuda para proteger as zonas húmidas junto à Antiga Lota.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registada</span></td><td><span class=\"lang-en\">The petition was forwarded to the petitions committee. It has not yet been accepted for examination.</span><span class=\"lang-pt\">A petição foi encaminhada à comissão competente. Ainda não foi admitida para apreciação.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">European Parliament · Antiga Lota petition</span><span class=\"lang-pt\">Parlamento Europeu · petição Antiga Lota</span></strong></div><div><span class=\"lang-en\">Petition submitted on 4 November requesting protection of Ria de Aveiro wetlands in the context of Antiga Lota redevelopment.</span><span class=\"lang-pt\">Petição apresentada em 4 de novembro sobre a proteção das zonas húmidas da Ria de Aveiro perante os planos para a Antiga Lota.</span></div><div><span class=\"log-status ack\"><span class=\"lang-en\">Registered · 3503/2026</span><span class=\"lang-pt\">Registada · 3503/2026</span></span></div><div><span class=\"lang-en\">Formal acknowledgement dated 24 November, received 25 November. Forwarded to the Committee on Petitions; admissibility decision still pending.</span><span class=\"lang-pt\">Confirmação formal de 24 de novembro, recebida em 25 de novembro. Encaminhada à Comissão das Petições; decisão de admissibilidade ainda pendente.</span></div></details></td></tr>",
       "topics": [
         "lota"
+      ]
+    },
+    {
+      "id": "taboeira-docs-77840",
+      "html": "<tr id=\"taboeira-docs-77840\"><td><time datetime=\"2026-11-25\">25 Nov 2026</time></td><td><strong><span class=\"lang-en\">Aveiro City Council · Taboeira documents</span><span class=\"lang-pt\">Câmara de Aveiro · documentos da Taboeira</span></strong></td><td><span class=\"lang-en\">Requested planning documents, authorisations, environmental material and georeferenced maps for the PP-PDA / Rua da Taboeira area.</span><span class=\"lang-pt\">Pedi documentos de planeamento, autorizações, elementos ambientais e cartografia georreferenciada da área PP-PDA / Rua da Taboeira.</span></td><td><span class=\"log-status ack\"><span class=\"lang-en\">Registered · 77840</span><span class=\"lang-pt\">Registado · 77840</span></span></td><td><span class=\"lang-en\">The request is pending. If the reply is missing or incomplete, the next step can be CADA.</span><span class=\"lang-pt\">O pedido está pendente. Se a resposta faltar ou vier incompleta, o passo seguinte poderá ser a CADA.</span></td></tr>",
+      "topics": [
+        "forest"
       ]
     },
     {
@@ -411,6 +418,7 @@
       "id": "entry-57",
       "html": "<tr id=\"entry-57\"><td><time>20 Nov 2026</time></td><td><strong><span class=\"lang-en\">Local environmental education association</span><span class=\"lang-pt\">Associação local de educação ambiental</span></strong></td><td><span class=\"lang-en\">Shared concerns about nature and green spaces in Aveiro, including the ongoing civic work.</span><span class=\"lang-pt\">Partilhei preocupações sobre a natureza e os espaços verdes de Aveiro, incluindo a iniciativa cívica em curso.</span></td><td><span class=\"log-status sent\"><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></span></td><td><span class=\"lang-en\">Contact acknowledged; no formal support or joint action confirmed.</span><span class=\"lang-pt\">Contacto reconhecido; sem apoio formal nem ação conjunta confirmados.</span></td></tr>",
       "topics": [
+        "parks",
         "civic"
       ]
     },
@@ -436,17 +444,10 @@
       ]
     },
     {
-      "id": "taboeira-docs-77840",
-      "html": "<tr id=\"taboeira-docs-77840\"><td><time datetime=\"2026-11-25\">25 Nov 2026</time></td><td><strong><span class=\"lang-en\">Aveiro City Council · Taboeira documents</span><span class=\"lang-pt\">Câmara de Aveiro · documentos da Taboeira</span></strong></td><td><span class=\"lang-en\">Requested planning documents, authorisations, environmental material and georeferenced maps for the PP-PDA / Rua da Taboeira area.</span><span class=\"lang-pt\">Pedi documentos de planeamento, autorizações, elementos ambientais e cartografia georreferenciada da área PP-PDA / Rua da Taboeira.</span></td><td><span class=\"log-status ack\"><span class=\"lang-en\">Registered · 77840</span><span class=\"lang-pt\">Registado · 77840</span></span></td><td><span class=\"lang-en\">The request is pending. If the reply is missing or incomplete, the next step can be CADA.</span><span class=\"lang-pt\">O pedido está pendente. Se a resposta faltar ou vier incompleta, o passo seguinte poderá ser a CADA.</span></td></tr>",
-      "topics": [
-        "forest"
-      ]
-    },
-    {
       "id": "entry-62",
       "html": "<tr id=\"entry-62\"><td><time>18 Nov 2026</time></td><td><strong><span class=\"lang-en\">Ombudsman · CADA email delivery</span><span class=\"lang-pt\">Provedor de Justiça · entrega de emails à CADA</span></strong></td><td><span class=\"lang-en\">Reported two rejected emails addressed to CADA, submitted delivery-error evidence and asked for a functioning electronic submission channel.</span><span class=\"lang-pt\">Comuniquei a rejeição de dois emails dirigidos à CADA, juntei provas da falha e pedi um canal eletrónico de apresentação que funcione.</span></td><td><span class=\"log-status sent\"><span class=\"lang-en\">Email sent; receipt not confirmed</span><span class=\"lang-pt\">Email enviado; receção por confirmar</span></span></td><td><span class=\"lang-en\">Awaiting acknowledgement from the Ombudsman</span><span class=\"lang-pt\">Aguarda confirmação do Provedor</span></td></tr>",
       "topics": [
-        "civic"
+        "lota"
       ]
     },
     {
@@ -532,7 +533,7 @@
       "id": "entry-74",
       "html": "<tr id=\"entry-74\"><td><time datetime=\"2026-11-08\">08 Nov 2026</time></td><td><strong><span class=\"lang-en\">Portuguese Parliament · petition inquiry</span><span class=\"lang-pt\">Assembleia da República · petição</span></strong></td><td><span class=\"lang-en\">I asked whether I can register a public petition as a foreign resident, or whether a Portuguese citizen must be the first petitioner.</span><span class=\"lang-pt\">Perguntei se posso apresentar uma petição como residente estrangeira ou se será necessário um primeiro peticionário português.</span></td><td><span class=\"log-status sent\"><span class=\"lang-en\">Inquiry sent · 8 Nov</span><span class=\"lang-pt\">Pedido enviado · 8 nov.</span></span></td><td><span class=\"lang-en\">At that date I was waiting for guidance. <strong>The petition was subsequently published on 13 November.</strong> <a href=\"ajudar.html?lang=en#petition\">Sign it here</a>.</span><span class=\"lang-pt\">Naquela data aguardava esclarecimento. <strong>A petição foi posteriormente publicada em 13 de novembro.</strong> <a href=\"ajudar.html?lang=pt#petition\">Assinar aqui</a>.</span></td></tr>",
       "topics": [
-        "civic"
+        "lota"
       ]
     },
     {
