@@ -2,6 +2,14 @@
   "version": 1,
   "entries": [
     {
+      "id": "parks-mobility-2026-12-23",
+      "topics": [
+        "parks",
+        "civic"
+      ],
+      "html": "<tr id=\"parks-mobility-2026-12-23\"><td><time datetime=\"2026-12-23\">23 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">I proposed continuous, safe walking and cycling links between Azurva, Eixo, Taboeira and Aveiro, coordinated with road investment and public transport.</span><span class=\"lang-pt\">Propus ligações pedonais e cicláveis contínuas e seguras entre Azurva, Eixo, Taboeira e Aveiro, articuladas com o investimento rodoviário e os transportes públicos.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Registered on 23 December. Waiting for assessment, priorities and an implementation timetable.</span><span class=\"lang-pt\">Registado a 23 de dezembro. Aguardo apreciação, prioridades e calendário de execução.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Entry 84626; PDM notice 29487/2026/2; related entries 78577, 81675, 78635 and 84482. Requested assessment of barriers created by the Aveiro–Águeda road and safe crossings.</span><span class=\"lang-pt\">Entrada 84626; Aviso 29487/2026/2; registos relacionados 78577, 81675, 78635 e 84482. Pedi avaliação do efeito de barreira do Eixo Aveiro–Águeda e atravessamentos seguros.</span></div></details></td></tr>"
+    },
+    {
       "id": "forest-petition-2026-12-21",
       "topics": [
         "forest"
@@ -16,11 +24,49 @@
       "html": "<tr id=\"forest-ccdr-2026-12-21\"><td><time datetime=\"2026-12-21\">21 Dec 2026</time></td><td><span class=\"lang-en\">CCDR Centro</span><span class=\"lang-pt\">CCDR Centro</span></td><td><span class=\"lang-en\">Received a further letter about environmental monitoring.</span><span class=\"lang-pt\">Recebi um novo ofício sobre a monitorização ambiental.</span></td><td><span class=\"lang-en\">Letter received</span><span class=\"lang-pt\">Ofício recebido</span></td><td><span class=\"lang-en\">The attached official letter still needs review. No inspection outcome is asserted.</span><span class=\"lang-pt\">O ofício anexo ainda está por analisar. Não se afirma qualquer resultado da fiscalização.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">UOT-DOT 614/2026; PPO-AV.05.00/2-23; participation 40173/26.</span><span class=\"lang-pt\">UOT-DOT 614/2026; PPO-AV.05.00/2-23; participação 40173/26.</span></div></details></td></tr>"
     },
     {
+      "id": "parks-noise-2026-12-19",
+      "topics": [
+        "parks"
+      ],
+      "html": "<tr id=\"parks-noise-2026-12-19\"><td><time datetime=\"2026-12-19\">19 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council, APA and Ascendi</span><span class=\"lang-pt\">Câmara de Aveiro, APA e Ascendi</span></td><td><span class=\"lang-en\">I asked for an assessment of road noise around Azurva homes, green spaces, school and childcare centre.</span><span class=\"lang-pt\">Pedi uma avaliação do ruído rodoviário junto às habitações, espaços verdes, escola e centro social de Azurva.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Waiting for assessment of combined noise from the A17, EN230 and local streets. Videos illustrate the concern but do not establish legal exceedances.</span><span class=\"lang-pt\">Aguardo avaliação do ruído conjunto da A17, EN230 e vias locais. Os vídeos ilustram a situação, mas não demonstram ultrapassagens legais.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Supplement to entry 83119; separate requests to APA and Ascendi on 19 December. Requested noise maps, representative measurements and assessment of mitigation.</span><span class=\"lang-pt\">Complemento ao registo 83119; pedidos separados à APA e Ascendi a 19 de dezembro. Pedi mapas de ruído, medições representativas e avaliação de medidas de redução.</span></div></details></td></tr>"
+    },
+    {
       "id": "forest-finance-2026-12-18",
       "topics": [
         "forest"
       ],
       "html": "<tr id=\"forest-finance-2026-12-18\"><td><time datetime=\"2026-12-18\">18 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">I requested documents on public funding, infrastructure and financial viability.</span><span class=\"lang-pt\">Pedi documentos sobre financiamento público, infraestruturas e viabilidade económica.</span></td><td><span class=\"lang-en\">Replies received</span><span class=\"lang-pt\">Respostas recebidas</span></td><td><span class=\"lang-en\">Two official letters arrived. Their substantive contents remain to be reviewed.</span><span class=\"lang-pt\">Recebi dois ofícios, cujo conteúdo ainda está por analisar.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Letters 29922 and 29929 of 18 December 2026, concerning UE-1 and UE-2 of PP-PDA.</span><span class=\"lang-pt\">Ofícios 29922 e 29929 de 18 de dezembro de 2026, relativos às UE-1 e UE-2 do PP-PDA.</span></div></details></td></tr>"
+    },
+    {
+      "id": "parks-transparency-2026-12-18",
+      "topics": [
+        "parks",
+        "civic"
+      ],
+      "html": "<tr id=\"parks-transparency-2026-12-18\"><td><time datetime=\"2026-12-18\">18 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">I asked for public consultation calendars, clear responses to proposals and email alerts for residents.</span><span class=\"lang-pt\">Pedi calendários das consultas públicas, respostas claras às propostas e avisos por email para os moradores.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Registered on 18 December. No commitment to publish these materials yet.</span><span class=\"lang-pt\">Registado a 18 de dezembro. Ainda sem compromisso de publicação destes elementos.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Entry 83709, supplement to 82026. Requested a public table of proposals, decisions, reasons and changes, without personal data, and a dedicated participation page.</span><span class=\"lang-pt\">Entrada 83709, complemento ao registo 82026. Pedi uma tabela pública de propostas, decisões, fundamentos e alterações, sem dados pessoais, e uma página dedicada à participação.</span></div></details></td></tr>"
+    },
+    {
+      "id": "parks-azurva-2026-12-16",
+      "topics": [
+        "parks"
+      ],
+      "html": "<tr id=\"parks-azurva-2026-12-16\"><td><time datetime=\"2026-12-16\">16 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">I proposed studying the expansion of Parque dos Montes de Azurva, preserving adjacent woodland and creating community gardens.</span><span class=\"lang-pt\">Propus estudar a ampliação do Parque dos Montes de Azurva, preservar terrenos arborizados adjacentes e criar hortas comunitárias.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Registered on 17 December. No land acquisition or park expansion has been approved.</span><span class=\"lang-pt\">Registado a 17 de dezembro. Não foi aprovada a aquisição de terrenos nem a ampliação do parque.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Entry 83119, supplement to 78577 and 81675. A nearby plot advertised as 2,440 m² was identified as a possible opportunity, subject to feasibility and ownership.</span><span class=\"lang-pt\">Entrada 83119, complemento aos registos 78577 e 81675. Foi identificado um terreno próximo anunciado com 2 440 m² como possível oportunidade, sujeita à viabilidade e à disponibilidade dos proprietários.</span></div></details></td></tr>"
+    },
+    {
+      "id": "parks-accessible-participation-2026-12-12",
+      "topics": [
+        "parks",
+        "civic"
+      ],
+      "html": "<tr id=\"parks-accessible-participation-2026-12-12\"><td><time datetime=\"2026-12-12\">12 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council, DGT and Municipal Assembly</span><span class=\"lang-pt\">Câmara de Aveiro, DGT e Assembleia Municipal</span></td><td><span class=\"lang-en\">I asked for public consultations to be understandable without specialist knowledge, with practical examples and guidance.</span><span class=\"lang-pt\">Pedi consultas públicas compreensíveis sem conhecimentos especializados, com exemplos práticos e orientação.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Aveiro registered the submission on 14 December. Waiting for substantive responses.</span><span class=\"lang-pt\">Aveiro registou o contributo a 14 de dezembro. Aguardo respostas de fundo.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Entry 82026. Requested plain-language explanations, exact deadlines, accessible support, routing of out-of-scope proposals and national guidance. Related municipal assembly letter sent on 12 December.</span><span class=\"lang-pt\">Entrada 82026. Pedi explicações em linguagem simples, prazos exatos, apoio acessível, encaminhamento de propostas fora do âmbito e orientações nacionais. Comunicação à Assembleia Municipal enviada a 12 de dezembro.</span></div></details></td></tr>"
+    },
+    {
+      "id": "parks-ilhavo-participation-2026-12-12",
+      "topics": [
+        "parks",
+        "civic"
+      ],
+      "html": "<tr id=\"parks-ilhavo-participation-2026-12-12\"><td><time datetime=\"2026-12-12\">12 Dec 2026</time></td><td><span class=\"lang-en\">Ílhavo City Council, DGT and Municipal Assembly</span><span class=\"lang-pt\">Câmara de Ílhavo, DGT e Assembleia Municipal</span></td><td><span class=\"lang-en\">I asked how residents can participate in the revision of the Ílhavo municipal plan and requested accessible instructions.</span><span class=\"lang-pt\">Perguntei como os moradores podem participar na revisão do PDM de Ílhavo e pedi instruções acessíveis.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Registration NIPG 33249/26 confirmed on 14 December; referred for assessment. No substantive decision yet.</span><span class=\"lang-pt\">Registo NIPG 33249/26 confirmado a 14 de dezembro; remetido para apreciação. Ainda sem decisão de fundo.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">PCGT procedure 1233; notice 7043/2025/2. Requested guidance on participation during plan preparation and the next public discussion. <a href=\"https://pcgt.dgterritorio.gov.pt/node/33887\">Official procedure</a>.</span><span class=\"lang-pt\">Procedimento PCGT 1233; Aviso 7043/2025/2. Pedi orientação sobre a participação durante a elaboração do plano e a próxima discussão pública. <a href=\"https://pcgt.dgterritorio.gov.pt/node/33887\">Procedimento oficial</a>.</span></div></details></td></tr>"
     },
     {
       "id": "forest-monitoring-2026-12-11",
