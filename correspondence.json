@@ -2,6 +2,22 @@
   "version": 1,
   "entries": [
     {
+      "id": "parks-mobility-cooperation-2026-12-23",
+      "topics": [
+        "parks",
+        "civic"
+      ],
+      "html": "<tr id=\"parks-mobility-cooperation-2026-12-23\"><td><time datetime=\"2026-12-23\">23 Dec 2026</time></td><td><span class=\"lang-en\">Public participation contacts</span><span class=\"lang-pt\">Contactos de participação pública</span></td><td><span class=\"lang-en\">Asked whether we could work together to promote safe walking and cycling links between localities.</span><span class=\"lang-pt\">Perguntei se poderíamos colaborar na defesa de ligações pedonais e cicláveis seguras entre localidades.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Awaiting feedback on existing initiatives and possible cooperation.</span><span class=\"lang-pt\">Aguardo informação sobre iniciativas existentes e eventual colaboração.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Follow-up to 7 December correspondence on PDM participation. Referred to the announced 2027 road transport investment and requested coordination rather than duplication of efforts.</span><span class=\"lang-pt\">Seguimento da correspondência de 7 de dezembro sobre participação no PDM. Referi o investimento anunciado em transportes rodoviários para 2027 e pedi articulação para evitar duplicar esforços.</span></div></details></td></tr>"
+    },
+    {
+      "id": "parks-parish-mobility-2026-12-23",
+      "topics": [
+        "parks",
+        "civic"
+      ],
+      "html": "<tr id=\"parks-parish-mobility-2026-12-23\"><td><time datetime=\"2026-12-23\">23 Dec 2026</time></td><td><span class=\"lang-en\">Parish council and assembly (Eixo and Eirol)</span><span class=\"lang-pt\">Junta e Assembleia de Freguesia</span></td><td><span class=\"lang-en\">Asked the parish to advocate for safe walking and cycling links between Azurva, Eixo, Taboeira and Aveiro, and better weekend buses.</span><span class=\"lang-pt\">Pedi à freguesia que defenda ligações pedonais e cicláveis seguras entre Azurva, Eixo, Taboeira e Aveiro e melhores autocarros ao fim de semana.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Asked for discussion in the parish assembly and an institutional position to the municipality. Awaiting reply.</span><span class=\"lang-pt\">Pedi discussão na Assembleia de Freguesia e uma posição institucional junto do Município. Aguardo resposta.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Related municipal registrations: 78577, 81675, 78635 and 84482. Asked for monitoring of the new Aveiro–Águeda road effects on local connections.</span><span class=\"lang-pt\">Registos municipais relacionados: 78577, 81675, 78635 e 84482. Pedi acompanhamento dos efeitos do novo Eixo Rodoviário Aveiro–Águeda nas ligações locais.</span></div></details></td></tr>"
+    },
+    {
       "id": "a25-icnf-2026-12-24",
       "topics": [
         "a25"
