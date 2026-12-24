@@ -231,6 +231,13 @@
       "html": "<tr id=\"parks-transparency-2026-12-18\"><td><time datetime=\"2026-12-18\">18 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">I asked for public consultation calendars, clear responses to proposals and email alerts for residents.</span><span class=\"lang-pt\">Pedi calendários das consultas públicas, respostas claras às propostas e avisos por email para os moradores.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Registered on 18 December. No commitment to publish these materials yet.</span><span class=\"lang-pt\">Registado a 18 de dezembro. Ainda sem compromisso de publicação destes elementos.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Entry 83709, supplement to 82026. Requested a public table of proposals, decisions, reasons and changes, without personal data, and a dedicated participation page.</span><span class=\"lang-pt\">Entrada 83709, complemento ao registo 82026. Pedi uma tabela pública de propostas, decisões, fundamentos e alterações, sem dados pessoais, e uma página dedicada à participação.</span></div></details></td></tr>"
     },
     {
+      "id": "lota-maw-2026-12-17",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-maw-2026-12-17\"><td><time datetime=\"2026-12-17\">17 Dec 2026</time></td><td><span class=\"lang-en\">Mediterranean Alliance for Wetlands</span><span class=\"lang-pt\">Mediterranean Alliance for Wetlands</span></td><td><span class=\"lang-en\">Asked for international support to protect the Ria.</span><span class=\"lang-pt\">Pedi apoio internacional para proteger a Ria.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">The alliance put me in direct contact with a GEOTA project manager to explore a Red Alert application. No application approval yet.</span><span class=\"lang-pt\">A aliança pôs-me em contacto direto com uma coordenadora de projetos da GEOTA para explorar uma candidatura ao Red Alert. Ainda sem aprovação.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Reply of 17 December; applications open. <a href=\"https://medallianceforwetlands.org/applicationform/\">Application form</a>.</span><span class=\"lang-pt\">Resposta de 17 de dezembro; candidaturas abertas. <a href=\"https://medallianceforwetlands.org/applicationform/\">Formulário de candidatura</a>.</span></div></details></td></tr>"
+    },
+    {
       "id": "parks-azurva-2026-12-16",
       "topics": [
         "parks"
@@ -569,11 +576,25 @@
       ]
     },
     {
+      "id": "lota-university-2026-11-30",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-university-2026-11-30\"><td><time datetime=\"2026-11-30\">30 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro</span><span class=\"lang-pt\">Universidade de Aveiro</span></td><td><span class=\"lang-en\">Asked about research and student involvement in nature restoration.</span><span class=\"lang-pt\">Pedi apoio à investigação e ao envolvimento de estudantes na recuperação da natureza.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">Researchers directed me to the Biology Department. One offered advice on planning and environmental management; no research project was confirmed.</span><span class=\"lang-pt\">As investigadoras encaminharam-me para o Departamento de Biologia. Uma disponibilizou-se para orientar questões de ordenamento e gestão ambiental; não foi confirmado nenhum projeto de investigação.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Replies from Filomena Martins and Rosa Pinho, 30 November, following the 19 November request.</span><span class=\"lang-pt\">Respostas de Filomena Martins e Rosa Pinho, de 30 de novembro, na sequência do pedido de 19 de novembro.</span></div></details></td></tr>"
+    },
+    {
       "id": "icnf-antiga-lota-2026-11-26",
       "html": "<tr id=\"icnf-antiga-lota-2026-11-26\"><td><time datetime=\"2026-11-26\">26 Nov 2026</time></td><td><span class=\"lang-en\">Nature conservation institute (ICNF)</span><span class=\"lang-pt\">Instituto da Conservação da Natureza e das Florestas (ICNF)</span></td><td><span class=\"lang-en\">Asked whether the planned development had been assessed for its effects on nature.</span><span class=\"lang-pt\">Perguntei se os efeitos do projeto sobre a natureza tinham sido avaliados.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">The institute sent its official reply to the Public Prosecutor and sent me a copy.</span><span class=\"lang-pt\">O instituto enviou a resposta oficial ao Ministério Público e enviou-me uma cópia.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">ICNF · Antiga Lota</span><span class=\"lang-pt\">ICNF · Antiga Lota</span></strong></div><div><span class=\"lang-en\">Asked about Natura 2000, environmental assessment and the planned redevelopment.</span><span class=\"lang-pt\">Pedi esclarecimentos sobre a Rede Natura 2000, avaliação ambiental e o projeto previsto.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">Official follow-up</span><span class=\"lang-pt\">Seguimento oficial</span></span></div><div><span class=\"lang-en\">After my request, ICNF sent official letter <strong>S-038010/2026</strong> directly to the Public Prosecutor at TAF Aveiro in case <strong>62/26.0BXAVR</strong> and sent me a copy.</span><span class=\"lang-pt\">Na sequência do meu pedido, o ICNF enviou o ofício <strong>S-038010/2026</strong> diretamente ao Ministério Público junto do TAF de Aveiro, no processo <strong>62/26.0BXAVR</strong>, e enviou-me uma cópia.</span></div></details></td></tr>",
       "topics": [
         "lota"
       ]
+    },
+    {
+      "id": "lota-il-2026-11-26",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-il-2026-11-26\"><td><time datetime=\"2026-11-26\">26 Nov 2026</time></td><td><span class=\"lang-en\">Municipal representative, Iniciativa Liberal</span><span class=\"lang-pt\">Deputada municipal, Iniciativa Liberal</span></td><td><span class=\"lang-en\">Asked for transparency and alternatives to the planned development.</span><span class=\"lang-pt\">Pedi transparência e alternativas à urbanização prevista.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">Cláudia Rocha described her party’s alternative with green and leisure areas alongside commercial and cultural uses, and supported transparency about studies and costs. No change to the municipal project was confirmed.</span><span class=\"lang-pt\">Cláudia Rocha apresentou a alternativa do partido, com zonas verdes e de lazer, comércio e cultura, e defendeu transparência sobre estudos e custos. Não foi confirmada qualquer alteração ao projeto municipal.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Reply of 26 November; LOTA proposal in the 2025 municipal election programme.</span><span class=\"lang-pt\">Resposta de 26 de novembro; proposta LOTA no programa autárquico de 2025.</span></div></details></td></tr>"
     },
     {
       "id": "peti-eu-antiga-lota-3503-2026",
@@ -588,6 +609,15 @@
       "topics": [
         "forest"
       ]
+    },
+    {
+      "id": "causas-de-raiz-2026-11-25",
+      "topics": [
+        "lota",
+        "forest",
+        "a25"
+      ],
+      "html": "<tr id=\"causas-de-raiz-2026-11-25\"><td><time datetime=\"2026-11-25\">25 Nov 2026</time></td><td><span class=\"lang-en\">Causas de Raiz</span><span class=\"lang-pt\">Causas de Raiz</span></td><td><span class=\"lang-en\">Shared documentation on three environmental concerns in Aveiro.</span><span class=\"lang-pt\">Partilhei documentação sobre três preocupações ambientais em Aveiro.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">All three cases were included in the environmental conflict map, and the initiative began publicising them.</span><span class=\"lang-pt\">Os três casos foram incluídos no mapa de conflitos ambientais e a iniciativa começou a divulgá-los.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\"><a href=\"https://causasderaiz.org/urbanizacao-antiga-lota-aveiro.html\">Antiga Lota</a> · <a href=\"https://causasderaiz.org/golfe-floresta-taboeira-aveiro.html\">Taboeira</a> · <a href=\"https://causasderaiz.org/a25-ruido-salinas-aveiro.html\">A25</a></span><span class=\"lang-pt\"><a href=\"https://causasderaiz.org/urbanizacao-antiga-lota-aveiro.html\">Antiga Lota</a> · <a href=\"https://causasderaiz.org/golfe-floresta-taboeira-aveiro.html\">Taboeira</a> · <a href=\"https://causasderaiz.org/a25-ruido-salinas-aveiro.html\">A25</a></span></div></details></td></tr>"
     },
     {
       "id": "cada-antiga-lota-03099-2026",
