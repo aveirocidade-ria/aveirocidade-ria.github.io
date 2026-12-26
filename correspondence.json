@@ -2,11 +2,25 @@
   "version": 1,
   "entries": [
     {
+      "id": "lota-dec23-3",
+      "html": "<tr id=\"lota-dec23-3\"><td><time datetime=\"2026-12-25\">25 Dec 2026</time></td><td><span class=\"lang-en\">Iniciativa Liberal · national MP</span><span class=\"lang-pt\">Iniciativa Liberal · deputado nacional</span></td><td><span class=\"lang-en\">Asked on 23 December for the number and status of the promised question to the Government.</span><span class=\"lang-pt\">Em 23 de dezembro pedi o número e o estado da pergunta ao Governo anunciada.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">On 25 December the MP said the question had remained pending during the budget process and would be submitted the following week. No submission yet confirmed.</span><span class=\"lang-pt\">Em 25 de dezembro, o deputado informou que a pergunta ficara pendente durante o processo orçamental e seria apresentada na semana seguinte. Ainda não há submissão confirmada.</span></td></tr>",
+      "topics": [
+        "lota"
+      ]
+    },
+    {
       "id": "a25-icnf-2026-12-24",
       "topics": [
         "a25"
       ],
       "html": "<tr id=\"a25-icnf-2026-12-24\"><td><time datetime=\"2026-12-24\">24 Dec 2026</time></td><td><span class=\"lang-en\">Nature conservation institute (ICNF)</span><span class=\"lang-pt\">Instituto da Conservação da Natureza e das Florestas (ICNF)</span></td><td><span class=\"lang-en\">Asked how the authority monitors the effects of the existing A25 on protected birds and habitats, and requested supporting documents.</span><span class=\"lang-pt\">Pedi esclarecimentos sobre o acompanhamento dos efeitos da A25 existente nas aves e habitats protegidos e acesso aos documentos de suporte.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Awaiting registration and a substantive reply on monitoring, noise, lighting and possible additional measures.</span><span class=\"lang-pt\">Aguardo registo e resposta concreta sobre monitorização, ruído, iluminação e eventuais medidas adicionais.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Follow-up to requests of 7 November, 7 December and clarification of 11 December. Attached APA and Ascendi replies of 22 and 23 December. Requested ICNF opinions, mortality data, biodiversity action plans, inspection and effectiveness reports, under Law 26/2016; requested assessment under Articles 6(2) and 7 of Directive 92/43/EEC. No infringement presumed.</span><span class=\"lang-pt\">Seguimento dos pedidos de 7 de novembro, 7 de dezembro e esclarecimento de 11 de dezembro. Juntei as respostas da APA e da Ascendi de 22 e 23 de dezembro. Pedi pareceres do ICNF, dados de mortalidade, planos de ação para a biodiversidade e relatórios de fiscalização e eficácia, ao abrigo da Lei n.º 26/2016; pedi apreciação nos termos dos artigos 6.º, n.º 2, e 7.º da Diretiva 92/43/CEE. Sem presumir uma infração.</span></div></details></td></tr>"
+    },
+    {
+      "id": "lota-audit-rl-birdlist",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-rl-birdlist\"><td><time datetime=\"2026-12-24\">24 Dec 2026</time></td><td><span class=\"lang-en\">Red Alert preparation group</span><span class=\"lang-pt\">Grupo de preparação Red Alert</span></td><td><span class=\"lang-en\">Shared the recorded bird species list, maps and source links with the preparation group.</span><span class=\"lang-pt\">Partilhei com o grupo a lista de espécies de aves registadas, mapas e ligações às fontes.</span></td><td><span class=\"lang-en\">Material sent</span><span class=\"lang-pt\">Material enviado</span></td><td><span class=\"lang-en\">Preparation ongoing; no submitted or approved application confirmed.</span><span class=\"lang-pt\">Preparação em curso; não há candidatura submetida ou aprovada confirmada.</span></td></tr>"
     },
     {
       "id": "civic-glicinias-reply-2026-12-23",
@@ -33,7 +47,7 @@
     },
     {
       "id": "lota-redalert-2026-12-23",
-      "html": "<tr id=\"lota-redalert-2026-12-23\"><td><time datetime=\"2026-12-23\">23 Dec 2026</time></td><td><span class=\"lang-en\">Environmental association and researchers</span><span class=\"lang-pt\">Associação ambiental e investigadores</span></td><td><span class=\"lang-en\">Met with a team to prepare a Red Alert application and asked a researcher for local bird records.</span><span class=\"lang-pt\">Reuni com uma equipa para preparar uma candidatura Red Alert e pedi a um investigador registos locais de aves.</span></td><td><span class=\"lang-en\">Preparation underway</span><span class=\"lang-pt\">Em preparação</span></td><td><span class=\"lang-en\">The team requested a list of bird species using the area. No application approval yet.</span><span class=\"lang-pt\">A equipa pediu uma lista das espécies de aves que utilizam a zona. A candidatura ainda não foi aprovada.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">The assistance is through another association, not an official GEOTA commitment. The follow-up email requested evidence for Antiga Lota, Troncalhada, Noeirinha and nearby salt pans.</span><span class=\"lang-pt\">O apoio é prestado através de outra associação, não constituindo um compromisso oficial da GEOTA. O email de seguimento pediu dados sobre a Antiga Lota, Troncalhada, Noeirinha e salinas próximas.</span></div></details></td></tr>",
+      "html": "<tr id=\"lota-redalert-2026-12-23\"><td><time datetime=\"2026-12-23\">23 Dec 2026</time></td><td><span class=\"lang-en\">Red Alert preparation group · separate association</span><span class=\"lang-pt\">Grupo de preparação Red Alert · outra associação</span></td><td><span class=\"lang-en\">21–22 Dec: arranged a meeting and shared draft application, maps, documents and ICNF letter. 23 Dec: shared briefing and document folder; met with the team.</span><span class=\"lang-pt\">21–22 dez.: organizei uma reunião e enviei formulário em preparação, mapas, documentos e ofício do ICNF. 23 dez.: partilhei documento de apoio e pasta de documentos; reuni com a equipa.</span></td><td><span class=\"lang-en\">Preparation underway</span><span class=\"lang-pt\">Em preparação</span></td><td><span class=\"lang-en\">The group requested local bird records. Assistance comes through another association, not an official GEOTA commitment. No approved or submitted application confirmed.</span><span class=\"lang-pt\">O grupo pediu registos locais de aves. O apoio é prestado através de outra associação, não constituindo compromisso oficial da GEOTA. Não há candidatura submetida ou aprovada confirmada.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -82,13 +96,6 @@
       ]
     },
     {
-      "id": "lota-dec23-3",
-      "html": "<tr id=\"lota-dec23-3\"><td>23 Dec 2026</td><td><span class=\"lang-en\">Mário Amorim Lopes · MP</span><span class=\"lang-pt\">Mário Amorim Lopes · deputado</span></td><td><span class=\"lang-en\">Asked whether he has submitted his promised question to the Government.</span><span class=\"lang-pt\">Perguntei se já apresentou a pergunta ao Governo que tinha anunciado.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Waiting for a reply.</span><span class=\"lang-pt\">Aguardo resposta.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div>Mário Amorim Lopes</div><div><span class=\"lang-en\">Asked for the number and status of the promised parliamentary question.</span><span class=\"lang-pt\">Pedi o número e estado da pergunta parlamentar anunciada.</span></div><div><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></div><div><span class=\"lang-en\">Registration / reply pending</span><span class=\"lang-pt\">Aguarda registo / resposta</span></div></details></td></tr>",
-      "topics": [
-        "lota"
-      ]
-    },
-    {
       "id": "lota-participation-2026-12-23",
       "html": "<tr id=\"lota-participation-2026-12-23\"><td><time datetime=\"2026-12-23\">23 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">Asked to see all public consultations and how the 25 public submissions were considered.</span><span class=\"lang-pt\">Pedi acesso a todas as consultas públicas e à forma como foram consideradas as 25 participações.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Waiting for a reply.</span><span class=\"lang-pt\">Aguardo resposta.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Antiga Lota · Aveiro City Council</span><span class=\"lang-pt\">Antiga Lota · Câmara de Aveiro</span></strong></div><div><span class=\"lang-en\">Access request under Law 26/2016: consultation notices since 2022, full report and anonymised copies of the 25 submissions, records of their consideration, and records or planned dates of subsequent participation stages.</span><span class=\"lang-pt\">Pedido de acesso ao abrigo da Lei n.º 26/2016: avisos de consulta desde 2022, relatório integral e cópias anonimizadas das 25 participações, documentos sobre a sua consideração e documentos ou datas previstas das fases posteriores de participação.</span></div><div><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></div><div><span class=\"lang-en\">Awaiting registration number and written reply.</span><span class=\"lang-pt\">Aguardo número de registo e resposta escrita.</span></div></details></td></tr>",
       "topics": [
@@ -101,6 +108,13 @@
       "topics": [
         "civic"
       ]
+    },
+    {
+      "id": "lota-audit-research-birds",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-research-birds\"><td><time datetime=\"2026-12-23\">23 Dec 2026</time></td><td><span class=\"lang-en\">University of Aveiro · shorebird researcher</span><span class=\"lang-pt\">Universidade de Aveiro · investigador de limícolas</span></td><td><span class=\"lang-en\">3 Nov and 13 Nov (two follow-ups): asked about shorebird habitats and contacts. 23 Dec: requested local bird records for Red Alert.</span><span class=\"lang-pt\">3 e 13 nov. (dois seguimentos): pedi orientação sobre habitats de limícolas e contactos. 23 dez.: pedi registos locais de aves para Red Alert.</span></td><td><span class=\"lang-en\">Guidance received</span><span class=\"lang-pt\">Orientação recebida</span></td><td><span class=\"lang-en\">13 Nov: advised checking the SPA plan and contacts at the reserve and SPEA; possible tracking data between nearby salt pans. No reply to latest request found.</span><span class=\"lang-pt\">13 nov.: recomendou consultar o plano da ZPE e contactar a reserva e a SPEA; possíveis dados de seguimento entre salinas próximas. Não encontrei resposta ao último pedido.</span></td></tr>"
     },
     {
       "id": "lota-petition-extension-2026-12-22",
@@ -131,8 +145,15 @@
       ]
     },
     {
+      "id": "lota-audit-causas-outreach",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-causas-outreach\"><td><time datetime=\"2026-12-22\">22 Dec 2026</time></td><td><span class=\"lang-en\">Causas de Raiz</span><span class=\"lang-pt\">Causas de Raiz</span></td><td><span class=\"lang-en\">25–26 Nov: discussed documentation, lack of municipal replies and Red Alert. 21–22 Dec: asked for help finding residents for a local group.</span><span class=\"lang-pt\">25–26 nov.: partilhei documentação, falta de respostas da Câmara e questões sobre Red Alert. 21–22 dez.: pedi ajuda para encontrar moradores para um grupo local.</span></td><td><span class=\"lang-en\">Support offered</span><span class=\"lang-pt\">Apoio oferecido</span></td><td><span class=\"lang-en\">26–27 Nov: advice and publicity, possible contact with Brava. 22 Dec: offered to join a group and help with a sign-up form/post. No formal leadership confirmed.</span><span class=\"lang-pt\">26–27 nov.: orientação e divulgação, possível contacto com a Brava. 22 dez.: disponibilidade para integrar grupo e ajudar com formulário/publicação. Sem liderança formal confirmada.</span></td></tr>"
+    },
+    {
       "id": "lota-pmus-2026-12-21",
-      "html": "<tr id=\"lota-pmus-2026-12-21\"><td><time datetime=\"2026-12-21\">21 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">Proposed safer continuous walking routes linking the canals, salt pans and Antiga Lota.</span><span class=\"lang-pt\">Propus percursos pedonais contínuos e seguros entre os canais, as salinas e a Antiga Lota.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Waiting for a response on measures and timing.</span><span class=\"lang-pt\">Aguardo resposta sobre medidas e prazos.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Contribution sent 18 December to the sustainable urban mobility plan (PMUS), registered 21 December as 83787.</span><span class=\"lang-pt\">Contributo enviado em 18 de dezembro para o Plano de Mobilidade Urbana Sustentável (PMUS), registado em 21 de dezembro com o n.º 83787.</span></div></details></td></tr>",
+      "html": "<tr id=\"lota-pmus-2026-12-21\"><td><time datetime=\"2026-12-21\">21 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara Municipal de Aveiro</span></td><td><span class=\"lang-en\">18 December: proposed safe continuous walking connections between canals, salt pans and Antiga Lota.</span><span class=\"lang-pt\">18 de dezembro: propus ligações pedonais contínuas e seguras entre canais, salinas e Antiga Lota.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">21 December: registration 83787. No measures or timing confirmed.</span><span class=\"lang-pt\">21 de dezembro: registo 83787. Sem medidas ou prazos confirmados.</span></td></tr>",
       "topics": [
         "lota",
         "civic"
@@ -140,7 +161,7 @@
     },
     {
       "id": "lota-zero-2026-12-21",
-      "html": "<tr id=\"lota-zero-2026-12-21\"><td><time datetime=\"2026-12-21\">21 Dec 2026</time></td><td><span class=\"lang-en\">ZERO · environmental association</span><span class=\"lang-pt\">ZERO · associação ambiental</span></td><td><span class=\"lang-en\">Asked for help protecting the lagoon landscape.</span><span class=\"lang-pt\">Pedi ajuda para proteger a paisagem lagunar.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">ZERO requested the project boundary and information about Natura 2000. I sent a follow-up; no commitment confirmed.</span><span class=\"lang-pt\">A ZERO pediu a delimitação do projeto e informação sobre a Rede Natura 2000. Enviei uma resposta; sem compromisso confirmado.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">ZERO asked specifically about the ZEC and ZPE Ria de Aveiro.</span><span class=\"lang-pt\">A ZERO perguntou especificamente pela ZEC e ZPE Ria de Aveiro.</span></div></details></td></tr>",
+      "html": "<tr id=\"lota-zero-2026-12-21\"><td><time datetime=\"2026-12-21\">21 Dec 2026</time></td><td><span class=\"lang-en\">ZERO</span><span class=\"lang-pt\">ZERO</span></td><td><span class=\"lang-en\">Asked for support on 30 October; on 21 December sent the official 11.8 ha boundary and Natura 2000 information.</span><span class=\"lang-pt\">Pedi apoio em 30 de outubro; em 21 de dezembro enviei a delimitação oficial de 11,8 ha e informação sobre Natura 2000.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">21 December: ZERO asked for project boundary and SPA/SAC coverage. No further answer or commitment confirmed.</span><span class=\"lang-pt\">21 dez.: a ZERO pediu delimitação do projeto e informação sobre ZPE/ZEC. Sem resposta posterior ou compromisso confirmado.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -186,6 +207,13 @@
       "topics": [
         "civic"
       ]
+    },
+    {
+      "id": "lota-audit-aspea",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-aspea\"><td><time datetime=\"2026-12-21\">21 Dec 2026</time></td><td><span class=\"lang-en\">ASPEA · Aveiro</span><span class=\"lang-pt\">ASPEA · Aveiro</span></td><td><span class=\"lang-en\">19 November: sought local guidance. 21 December: suggested a potential nature education walk/activity.</span><span class=\"lang-pt\">19 nov.: pedi orientação local. 21 dez.: sugeri uma possível caminhada ou atividade de educação ambiental.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">20 Nov: advised checking approvals, consulting advocacy NGOs, and offered possible awareness/education assistance. No joint activity confirmed.</span><span class=\"lang-pt\">20 nov.: recomendou verificar autorizações, contactar associações de intervenção ambiental e ofereceu possível apoio em sensibilização/educação. Sem atividade conjunta confirmada.</span></td></tr>"
     },
     {
       "id": "civic-forum-noise-2026-12-19",
@@ -235,7 +263,7 @@
       "topics": [
         "lota"
       ],
-      "html": "<tr id=\"lota-maw-2026-12-17\"><td><time datetime=\"2026-12-17\">17 Dec 2026</time></td><td><span class=\"lang-en\">Mediterranean Alliance for Wetlands</span><span class=\"lang-pt\">Mediterranean Alliance for Wetlands</span></td><td><span class=\"lang-en\">Asked for international support to protect the Ria.</span><span class=\"lang-pt\">Pedi apoio internacional para proteger a Ria.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">The alliance put me in direct contact with a GEOTA project manager to explore a Red Alert application. No application approval yet.</span><span class=\"lang-pt\">A aliança pôs-me em contacto direto com uma coordenadora de projetos da GEOTA para explorar uma candidatura ao Red Alert. Ainda sem aprovação.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Reply of 17 December; applications open. <a href=\"https://medallianceforwetlands.org/applicationform/\">Application form</a>.</span><span class=\"lang-pt\">Resposta de 17 de dezembro; candidaturas abertas. <a href=\"https://medallianceforwetlands.org/applicationform/\">Formulário de candidatura</a>.</span></div></details></td></tr>"
+      "html": "<tr id=\"lota-maw-2026-12-17\"><td><time datetime=\"2026-12-17\">17 Dec 2026</time></td><td><span class=\"lang-en\">Mediterranean Alliance for Wetlands / Tour du Valat</span><span class=\"lang-pt\">Mediterranean Alliance for Wetlands / Tour du Valat</span></td><td><span class=\"lang-en\">30 Oct (two emails) and 1 Nov: requested Red Alert support and asked for a local lead; updated the Alliance on 17 December.</span><span class=\"lang-pt\">30 out. (dois emails) e 1 nov.: pedi apoio Red Alert e articulação com uma entidade local; atualizei a Aliança em 17 de dezembro.</span></td><td><span class=\"lang-en\">Guidance received</span><span class=\"lang-pt\">Orientação recebida</span></td><td><span class=\"lang-en\">30 Oct: Portugal eligible geographically; local leadership needed. 17 Dec: introduced a project manager from GEOTA and confirmed applications were open. No application approval.</span><span class=\"lang-pt\">30 out.: Portugal é elegível geograficamente; é necessária liderança local. 17 dez.: contacto com uma coordenadora de projetos da GEOTA e confirmação de candidaturas abertas. Sem aprovação da candidatura.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\"><a href=\"https://medallianceforwetlands.org/applicationform/\">Application form</a></span><span class=\"lang-pt\"><a href=\"https://medallianceforwetlands.org/applicationform/\">Formulário de candidatura</a></span></div></details></td></tr>"
     },
     {
       "id": "parks-azurva-2026-12-16",
@@ -252,6 +280,13 @@
         "lota"
       ],
       "html": "<tr id=\"bridge-imt-reply-2026-12-16\"><td><time datetime=\"2026-12-16\">16 Dec 2026</time></td><td><span class=\"lang-en\">Transport authority (IMT)</span><span class=\"lang-pt\">Instituto da Mobilidade e dos Transportes (IMT)</span></td><td><span class=\"lang-en\">Asked about safe walking routes and accessibility in the proposed bridge widening.</span><span class=\"lang-pt\">Pedi esclarecimentos sobre percursos pedonais seguros e acessibilidade no alargamento previsto da ponte.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">The authority said it does not assess this municipal design and suggested raising the concerns through the city's mobility plan and funding authority. No design change confirmed.</span><span class=\"lang-pt\">O instituto explicou que não avalia esta solução municipal e sugeriu apresentar as preocupações no plano de mobilidade da cidade e à entidade financiadora. Nenhuma alteração ao projeto confirmada.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Reply of 16 December: the GPMA mandate ended on 31 December 2025; annual pedestrian strategy monitoring reports were not available for consultation.</span><span class=\"lang-pt\">Resposta de 16 de dezembro: o mandato do GPMA terminou a 31 de dezembro de 2025; os relatórios anuais de monitorização da estratégia pedonal não estavam disponíveis para consulta.</span></div></details></td></tr>"
+    },
+    {
+      "id": "lota-audit-participatory-planning",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-participatory-planning\"><td><time datetime=\"2026-12-16\">16 Dec 2026</time></td><td><span class=\"lang-en\">University of Aveiro · participatory planning researcher</span><span class=\"lang-pt\">Universidade de Aveiro · investigador de planeamento participativo</span></td><td><span class=\"lang-en\">1 November and 16 December: asked how to mobilise residents and facilitate meaningful public participation.</span><span class=\"lang-pt\">1 nov. e 16 dez.: pedi orientação para mobilizar moradores e facilitar uma participação pública efetiva.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
     },
     {
       "id": "a25-cada-2026-12-15",
@@ -349,8 +384,57 @@
       ]
     },
     {
+      "id": "lota-audit-cma-pdm",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-cma-pdm\"><td><time datetime=\"2026-12-10\">10 Dec 2026</time></td><td><span class=\"lang-en\">Aveiro City Council · PDM</span><span class=\"lang-pt\">Câmara Municipal de Aveiro · PDM</span></td><td><span class=\"lang-en\">27 November and 10 December: proposed protection of the salt pan and Lota landscape and a public natural park instead of intensive building.</span><span class=\"lang-pt\">27 nov. e 10 dez.: propus a proteção da paisagem das salinas e da Lota e um parque público natural em vez de construção intensiva.</span></td><td><span class=\"lang-en\">Registered</span><span class=\"lang-pt\">Registado</span></td><td><span class=\"lang-en\">Registration 78577 and 81675. No decision on the Lota proposal confirmed.</span><span class=\"lang-pt\">Registos 78577 e 81675. Sem decisão confirmada sobre a proposta para a Lota.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-cabeco",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-cabeco\"><td><time datetime=\"2026-12-10\">10 Dec 2026</time></td><td><span class=\"lang-en\">Associação Cabeço Santo</span><span class=\"lang-pt\">Associação Cabeço Santo</span></td><td><span class=\"lang-en\">Shared Antiga Lota petition and conservation initiative.</span><span class=\"lang-pt\">Partilhei a petição da Antiga Lota e a iniciativa de conservação.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-club-canoe",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-club-canoe\"><td><time datetime=\"2026-12-10\">10 Dec 2026</time></td><td><span class=\"lang-en\">Sport Club de Aveiro · canoeing contact</span><span class=\"lang-pt\">Sport Club de Aveiro · contacto de canoagem</span></td><td><span class=\"lang-en\">Shared the petition and alternative preserving natural landscape and nautical activities.</span><span class=\"lang-pt\">Partilhei a petição e alternativa de preservação da paisagem natural e atividades náuticas.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-avela",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-avela\"><td><time datetime=\"2026-12-10\">10 Dec 2026</time></td><td><span class=\"lang-en\">AVELA</span><span class=\"lang-pt\">AVELA</span></td><td><span class=\"lang-en\">Asked the sailing community to share the petition.</span><span class=\"lang-pt\">Pedi à comunidade de vela a divulgação da petição.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-galitos",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-galitos\"><td><time datetime=\"2026-12-10\">10 Dec 2026</time></td><td><span class=\"lang-en\">Clube dos Galitos · nautical section</span><span class=\"lang-pt\">Clube dos Galitos · secção náutica</span></td><td><span class=\"lang-en\">Asked the nautical community to share the petition.</span><span class=\"lang-pt\">Pedi à comunidade náutica a divulgação da petição.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-naval",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-naval\"><td><time datetime=\"2026-12-10\">10 Dec 2026</time></td><td><span class=\"lang-en\">Clube Naval de Aveiro</span><span class=\"lang-pt\">Clube Naval de Aveiro</span></td><td><span class=\"lang-en\">Shared petition for a public natural space and asked for dissemination.</span><span class=\"lang-pt\">Partilhei a petição por um espaço natural público e pedi divulgação.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-cvcn",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-cvcn\"><td><time datetime=\"2026-12-10\">10 Dec 2026</time></td><td><span class=\"lang-en\">CVCN · sailing club</span><span class=\"lang-pt\">CVCN · clube de vela</span></td><td><span class=\"lang-en\">Asked the sailing community to share the petition.</span><span class=\"lang-pt\">Pedi à comunidade de vela a divulgação da petição.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
       "id": "lota-external-petition-2026-12-09",
-      "html": "<tr id=\"lota-external-petition-2026-12-09\"><td><time datetime=\"2026-12-09\">9 Dec 2026</time></td><td><span class=\"lang-en\">Petição Pública</span><span class=\"lang-pt\">Petição Pública</span></td><td><span class=\"lang-en\">Opened another way for people to sign the petition.</span><span class=\"lang-pt\">Criei outra forma de as pessoas assinarem a petição.</span></td><td><span class=\"lang-en\">Created</span><span class=\"lang-pt\">Criada</span></td><td><span class=\"lang-en\">Parliament confirmed on 21 December that these signatures may be submitted in Excel with valid identification, subject to verification.</span><span class=\"lang-pt\">Em 21 de dezembro, a Assembleia confirmou que estas assinaturas podem ser entregues em Excel com identificação válida, sujeitas a verificação.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong>Petição Pública · Antiga Lota</strong></div><div><span class=\"lang-en\">Created an additional signature collection to support the existing parliamentary petition 7304.</span><span class=\"lang-pt\">Criei uma recolha complementar de assinaturas para apoiar a petição parlamentar n.º 7304, já existente.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">Created</span><span class=\"lang-pt\">Criada</span></span></div><div><span class=\"lang-en\">Parliament confirmed on 21 December that external signatures may be submitted, subject to verification. <a href=\"https://peticaopublica.com/pview.aspx?pi=PT134163\" target=\"_blank\" rel=\"noopener noreferrer\">Petição Pública ↗</a> · <a href=\"https://participacao.parlamento.pt/initiatives/7304\" target=\"_blank\" rel=\"noopener noreferrer\">Official initiative ↗</a></span><span class=\"lang-pt\">Em 21 de dezembro, a Assembleia confirmou que as assinaturas externas podem ser entregues, sujeitas a verificação. <a href=\"https://peticaopublica.com/pview.aspx?pi=PT134163\" target=\"_blank\" rel=\"noopener noreferrer\">Petição Pública ↗</a> · <a href=\"https://participacao.parlamento.pt/initiatives/7304\" target=\"_blank\" rel=\"noopener noreferrer\">Iniciativa oficial ↗</a></span></div></details></td></tr>",
+      "html": "<tr id=\"lota-external-petition-2026-12-09\"><td><time datetime=\"2026-12-09\">9 Dec 2026</time></td><td><span class=\"lang-en\">Petição Pública / Portuguese Parliament petitions service</span><span class=\"lang-pt\">Petição Pública / serviço de petições da Assembleia da República</span></td><td><span class=\"lang-en\">4 and 14 December: asked Parliament how to merge external signatures for petition 7304. 9 December: created complementary petition.</span><span class=\"lang-pt\">4 e 14 dez.: perguntei à Assembleia como juntar assinaturas externas à petição 7304. 9 dez.: criei a petição complementar.</span></td><td><span class=\"lang-en\">Guidance received</span><span class=\"lang-pt\">Orientação recebida</span></td><td><span class=\"lang-en\">4 and 21 December: Parliament confirmed that external signatures can be sent in Excel or scanned paper, subject to verification. Creation confirmed on 9 Dec.</span><span class=\"lang-pt\">4 e 21 dez.: a Assembleia confirmou que as assinaturas externas podem ser enviadas em Excel ou papel digitalizado, sujeitas a verificação. Criação confirmada em 9 dez.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -382,6 +466,13 @@
         "forest"
       ],
       "html": "<tr id=\"forest-municipal-groups-2026-12-08\"><td><time datetime=\"2026-12-08\">8 Dec 2026</time></td><td><span class=\"lang-en\">Municipal political groups</span><span class=\"lang-pt\">Grupos políticos municipais</span></td><td><span class=\"lang-en\">Asked elected representatives to propose studying a public natural area instead of the golf course.</span><span class=\"lang-pt\">Pedi aos eleitos que propusessem o estudo de um espaço natural público em alternativa ao campo de golfe.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Requested a public discussion and written positions. No recommendation adopted was identified.</span><span class=\"lang-pt\">Pedi debate público e posições por escrito. Não identifiquei qualquer recomendação aprovada.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Proposal concerning UE2, existing development rights, costs, legal options and prevention of irreversible habitat loss. Petition <a href=\"https://participacao.parlamento.pt/initiatives/7528\">7528</a>.</span><span class=\"lang-pt\">Proposta relativa à UE2, aos direitos urbanísticos existentes, custos, possibilidades legais e prevenção da perda irreversível de habitats. Petição <a href=\"https://participacao.parlamento.pt/initiatives/7528\">7528</a>.</span></div></details></td></tr>"
+    },
+    {
+      "id": "lota-audit-cedoua",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-cedoua\"><td><time datetime=\"2026-12-08\">8 Dec 2026</time></td><td><span class=\"lang-en\">CEDOUA · University of Coimbra</span><span class=\"lang-pt\">CEDOUA · Universidade de Coimbra</span></td><td><span class=\"lang-en\">Asked for guidance on urban planning and related road decisions affecting the Ria and Antiga Lota.</span><span class=\"lang-pt\">Pedi orientação sobre decisões urbanísticas e rodoviárias relacionadas com a Ria e a Antiga Lota.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
     },
     {
       "id": "bridge-gpma-2026-12-07",
@@ -604,7 +695,7 @@
       "topics": [
         "lota"
       ],
-      "html": "<tr id=\"lota-university-2026-11-30\"><td><time datetime=\"2026-11-30\">30 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro</span><span class=\"lang-pt\">Universidade de Aveiro</span></td><td><span class=\"lang-en\">Asked about research and student involvement in nature restoration.</span><span class=\"lang-pt\">Pedi apoio à investigação e ao envolvimento de estudantes na recuperação da natureza.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">Researchers directed me to the Biology Department. One offered advice on planning and environmental management; no research project was confirmed.</span><span class=\"lang-pt\">As investigadoras encaminharam-me para o Departamento de Biologia. Uma disponibilizou-se para orientar questões de ordenamento e gestão ambiental; não foi confirmado nenhum projeto de investigação.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Replies from Filomena Martins and Rosa Pinho, 30 November, following the 19 November request.</span><span class=\"lang-pt\">Respostas de Filomena Martins e Rosa Pinho, de 30 de novembro, na sequência do pedido de 19 de novembro.</span></div></details></td></tr>"
+      "html": "<tr id=\"lota-university-2026-11-30\"><td><time datetime=\"2026-11-30\">30 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro · coastal planning and herbarium researchers</span><span class=\"lang-pt\">Universidade de Aveiro · investigadoras de ordenamento costeiro e herbário</span></td><td><span class=\"lang-en\">Asked on 19 November about academic research and student involvement in nature restoration; followed up twice on 30 November.</span><span class=\"lang-pt\">Em 19 de novembro pedi apoio para investigação e envolvimento de estudantes na recuperação da natureza; enviei dois seguimentos em 30 de novembro.</span></td><td><span class=\"lang-en\">Replies received</span><span class=\"lang-pt\">Respostas recebidas</span></td><td><span class=\"lang-en\">Directed to the Biology Department. One offered planning/environmental management advice; the other had no availability to participate. No study confirmed.</span><span class=\"lang-pt\">Encaminhamento para o Departamento de Biologia. Uma investigadora ofereceu orientação em ordenamento e gestão ambiental; a outra não tinha disponibilidade. Sem estudo confirmado.</span></td></tr>"
     },
     {
       "id": "station-documents-2026-11-29",
@@ -612,6 +703,34 @@
         "civic"
       ],
       "html": "<tr id=\"station-documents-2026-11-29\"><td><time datetime=\"2026-11-29\">29 Nov 2026</time></td><td><span class=\"lang-en\">Aveiro City Council</span><span class=\"lang-pt\">Câmara de Aveiro</span></td><td><span class=\"lang-en\">Asked to see approved architectural documents for two developments near the station.</span><span class=\"lang-pt\">Pedi acesso aos documentos de arquitetura aprovados para dois empreendimentos junto à estação.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">Registered on 30 November. Access difficulties led to a complaint on 23 December.</span><span class=\"lang-pt\">Registado a 30 de novembro. As dificuldades de acesso levaram a uma queixa a 23 de dezembro.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Request 78579; permits 27/2026 and 233/2026.</span><span class=\"lang-pt\">Pedido 78579; alvarás 27/2026 e 233/2026.</span></div></details></td></tr>"
+    },
+    {
+      "id": "lota-audit-agora",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-agora\"><td><time datetime=\"2026-11-28\">28 Nov 2026</time></td><td><span class=\"lang-en\">Agora Aveiro</span><span class=\"lang-pt\">Agora Aveiro</span></td><td><span class=\"lang-en\">Invited the group to share the initiative and petition and explore collaboration.</span><span class=\"lang-pt\">Convidei a associação a partilhar a iniciativa e petição e a explorar colaboração.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">30 Nov: declined to disseminate the initiative/petition; offered to share future volunteer activities.</span><span class=\"lang-pt\">30 nov.: não se associou à divulgação da iniciativa/petição; ofereceu-se para divulgar futuras ações de voluntariado.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-aauav",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-aauav\"><td><time datetime=\"2026-11-28\">28 Nov 2026</time></td><td><span class=\"lang-en\">AAUAv · Academic Association</span><span class=\"lang-pt\">AAUAv · Associação Académica</span></td><td><span class=\"lang-en\">Asked to share the initiative and petition with students.</span><span class=\"lang-pt\">Pedi divulgação da iniciativa e petição junto dos estudantes.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-esn",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-esn\"><td><time datetime=\"2026-11-28\">28 Nov 2026</time></td><td><span class=\"lang-en\">ESN Aveiro</span><span class=\"lang-pt\">ESN Aveiro</span></td><td><span class=\"lang-en\">Asked to share the initiative with international students and explore collaboration.</span><span class=\"lang-pt\">Pedi divulgação da iniciativa junto de estudantes internacionais e eventual colaboração.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-physics",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-physics\"><td><time datetime=\"2026-11-28\">28 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro · Physics Department</span><span class=\"lang-pt\">Universidade de Aveiro · Departamento de Física</span></td><td><span class=\"lang-en\">Asked to share the initiative with student groups and potential scientific contributors.</span><span class=\"lang-pt\">Pedi divulgação da iniciativa junto de núcleos de estudantes e potenciais contributos científicos.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
     },
     {
       "id": "icnf-antiga-lota-2026-11-26",
@@ -625,7 +744,7 @@
       "topics": [
         "lota"
       ],
-      "html": "<tr id=\"lota-il-2026-11-26\"><td><time datetime=\"2026-11-26\">26 Nov 2026</time></td><td><span class=\"lang-en\">Municipal representative, Iniciativa Liberal</span><span class=\"lang-pt\">Deputada municipal, Iniciativa Liberal</span></td><td><span class=\"lang-en\">Asked for transparency and alternatives to the planned development.</span><span class=\"lang-pt\">Pedi transparência e alternativas à urbanização prevista.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">Cláudia Rocha described her party’s alternative with green and leisure areas alongside commercial and cultural uses, and supported transparency about studies and costs. No change to the municipal project was confirmed.</span><span class=\"lang-pt\">Cláudia Rocha apresentou a alternativa do partido, com zonas verdes e de lazer, comércio e cultura, e defendeu transparência sobre estudos e custos. Não foi confirmada qualquer alteração ao projeto municipal.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\">Reply of 26 November; LOTA proposal in the 2025 municipal election programme.</span><span class=\"lang-pt\">Resposta de 26 de novembro; proposta LOTA no programa autárquico de 2025.</span></div></details></td></tr>"
+      "html": "<tr id=\"lota-il-2026-11-26\"><td><time datetime=\"2026-11-26\">26 Nov 2026</time></td><td><span class=\"lang-en\">Iniciativa Liberal · Aveiro municipal group</span><span class=\"lang-pt\">Iniciativa Liberal · grupo municipal de Aveiro</span></td><td><span class=\"lang-en\">Wrote on 19 November about transparency and ecological alternatives; followed up on 27 November.</span><span class=\"lang-pt\">Escrevi em 19 de novembro sobre transparência e alternativas ecológicas; respondi em 27 de novembro.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">26 November: representative described the party's alternative, with green and leisure areas alongside commercial, cultural and nautical uses, and supported transparency on studies and costs. No formal measure confirmed.</span><span class=\"lang-pt\">26 nov.: a representante apresentou a alternativa do partido, com zonas verdes e de lazer, comércio, cultura e atividades náuticas, e defendeu transparência sobre estudos e custos. Sem medida formal confirmada.</span></td></tr>"
     },
     {
       "id": "peti-eu-antiga-lota-3503-2026",
@@ -651,6 +770,13 @@
       "html": "<tr id=\"causas-de-raiz-2026-11-25\"><td><time datetime=\"2026-11-25\">25 Nov 2026</time></td><td><span class=\"lang-en\">Causas de Raiz</span><span class=\"lang-pt\">Causas de Raiz</span></td><td><span class=\"lang-en\">Shared documentation on three environmental concerns in Aveiro.</span><span class=\"lang-pt\">Partilhei documentação sobre três preocupações ambientais em Aveiro.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">All three cases were included in the environmental conflict map, and the initiative began publicising them.</span><span class=\"lang-pt\">Os três casos foram incluídos no mapa de conflitos ambientais e a iniciativa começou a divulgá-los.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><span class=\"lang-en\"><a href=\"https://causasderaiz.org/urbanizacao-antiga-lota-aveiro.html\">Antiga Lota</a> · <a href=\"https://causasderaiz.org/golfe-floresta-taboeira-aveiro.html\">Taboeira</a> · <a href=\"https://causasderaiz.org/a25-ruido-salinas-aveiro.html\">A25</a></span><span class=\"lang-pt\"><a href=\"https://causasderaiz.org/urbanizacao-antiga-lota-aveiro.html\">Antiga Lota</a> · <a href=\"https://causasderaiz.org/golfe-floresta-taboeira-aveiro.html\">Taboeira</a> · <a href=\"https://causasderaiz.org/a25-ruido-salinas-aveiro.html\">A25</a></span></div></details></td></tr>"
     },
     {
+      "id": "lota-audit-ua-ecosystem",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-ua-ecosystem\"><td><time datetime=\"2026-11-25\">25 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro · ecosystem services researcher</span><span class=\"lang-pt\">Universidade de Aveiro · investigador de serviços dos ecossistemas</span></td><td><span class=\"lang-en\">19 and 25 November: asked about studying an ecological restoration alternative.</span><span class=\"lang-pt\">19 e 25 nov.: perguntei sobre estudar uma alternativa de recuperação ecológica.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">25 November: considered it relevant as a dissertation topic and offered a meeting. No study commissioned.</span><span class=\"lang-pt\">25 nov.: considerou o tema relevante para dissertação e propôs reunião. Sem estudo encomendado.</span></td></tr>"
+    },
+    {
       "id": "cada-antiga-lota-03099-2026",
       "html": "<tr id=\"cada-antiga-lota-03099-2026\"><td><time datetime=\"2026-11-24\">24 Nov 2026</time></td><td><span class=\"lang-en\">Public document access commission (CADA)</span><span class=\"lang-pt\">Comissão de Acesso aos Documentos Administrativos (CADA)</span></td><td><span class=\"lang-en\">Complained because the Council had not answered my requests for documents.</span><span class=\"lang-pt\">Apresentei queixa porque a Câmara não respondeu aos meus pedidos de documentos.</span></td><td><span class=\"lang-en\">Case opened</span><span class=\"lang-pt\">Processo aberto</span></td><td><span class=\"lang-en\">The commission will ask the Council to respond. No documents have been received yet.</span><span class=\"lang-pt\">A comissão vai pedir uma resposta à Câmara. Ainda não recebi os documentos.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">CADA · Antiga Lota documents</span><span class=\"lang-pt\">CADA · documentos da Antiga Lota</span></strong></div><div><span class=\"lang-en\">Complaint regarding Aveiro City Council's lack of response to document requests of 24 October and 1 November, submitted by iCloud on 19 November.</span><span class=\"lang-pt\">Queixa por falta de resposta da Câmara aos pedidos de documentos de 24 de outubro e 1 de novembro, apresentada pelo iCloud em 19 de novembro.</span></div><div><span class=\"log-status ack\"><span class=\"lang-en\">Case opened · 03099.2026</span><span class=\"lang-pt\">Processo aberto · 03099.2026</span></span></div><div><span class=\"lang-en\">CADA's 24 November letter (S09372-202611) confirms registration and says the Council will be asked to comment. No documents or opinion issued yet.</span><span class=\"lang-pt\">O ofício da CADA de 24 de novembro (S09372-202611) confirma o registo e informa que a Câmara será notificada para se pronunciar. Ainda sem documentos ou parecer.</span></div></details></td></tr>",
       "topics": [
@@ -666,14 +792,14 @@
     },
     {
       "id": "geota-antiga-lota-2026-11-24",
-      "html": "<tr id=\"geota-antiga-lota-2026-11-24\"><td><time datetime=\"2026-11-24\">24 Nov 2026</time></td><td><span class=\"lang-en\">GEOTA · environmental association</span><span class=\"lang-pt\">GEOTA · associação ambiental</span></td><td><span class=\"lang-en\">Asked for advice and help protecting the Ria.</span><span class=\"lang-pt\">Pedi orientação e ajuda para proteger a Ria.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">GEOTA advised me to request official documents from the Council, which I have already done.</span><span class=\"lang-pt\">A GEOTA aconselhou-me a pedir documentos oficiais à Câmara, o que já fiz.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Environmental association · Antiga Lota</span><span class=\"lang-pt\">Associação ambiental · Antiga Lota</span></strong></div><div><span class=\"lang-en\">Asked for guidance and possible cooperation on protecting the Ria de Aveiro landscape.</span><span class=\"lang-pt\">Pedi orientação e eventual colaboração na proteção da paisagem da Ria de Aveiro.</span></div><div><span class=\"log-status ack\"><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></span></div><div><span class=\"lang-en\">GEOTA recommended obtaining formal information and relevant planning documents from Aveiro City Council. Requests to the municipality have already been made.</span><span class=\"lang-pt\">A GEOTA recomendou obter informações oficiais e documentos de planeamento junto da Câmara Municipal de Aveiro. Os pedidos ao Município já foram apresentados.</span></div></details></td></tr>",
+      "html": "<tr id=\"geota-antiga-lota-2026-11-24\"><td><time datetime=\"2026-11-24\">24 Nov 2026</time></td><td><span class=\"lang-en\">GEOTA</span><span class=\"lang-pt\">GEOTA</span></td><td><span class=\"lang-en\">Followed up on appeals of 30 October (two emails) and 16 November; asked for the basis of GEOTA's assessment on 25 November.</span><span class=\"lang-pt\">Seguimento dos apelos de 30 de outubro (dois emails) e 16 de novembro; em 25 de novembro pedi a base da avaliação da GEOTA.</span></td><td><span class=\"lang-en\">Organisation declined intervention for now</span><span class=\"lang-pt\">Organização não intervém por agora</span></td><td><span class=\"lang-en\">16 Nov: examining case. 24 Nov: saw no reason to intervene, based on local information that no concrete project was underway. 25 Nov: described information as unofficial and recommended municipal requests and CADA. On 18 Dec a project manager confirmed this was GEOTA's official position; separate private help does not constitute GEOTA support.</span><span class=\"lang-pt\">16 nov.: a situação estava em análise. 24 nov.: não viu motivo para intervir, com base em informação local de que não existia projeto concreto em curso. 25 nov.: indicou que a informação era oficiosa e recomendou pedidos à Câmara e queixa à CADA. Em 18 dez. foi confirmado que esta era a posição oficial da GEOTA; a ajuda a título privado não constitui apoio da GEOTA.</span></td></tr>",
       "topics": [
         "lota"
       ]
     },
     {
       "id": "entry-56",
-      "html": "<tr id=\"entry-56\"><td><time>22 Nov 2026</time></td><td><span class=\"lang-en\">Municipal Assembly</span><span class=\"lang-pt\">Assembleia Municipal</span></td><td><span class=\"lang-en\">Corrected the signature on my request for a public debate.</span><span class=\"lang-pt\">Corrigi a assinatura do meu pedido de debate público.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No debate confirmed.</span><span class=\"lang-pt\">Ainda não há debate confirmado.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Municipal Assembly · correction</span><span class=\"lang-pt\">Assembleia Municipal · correção</span></strong></div><div><span class=\"lang-en\">Clarified the signature on the 19 November Antiga Lota public-debate request.</span><span class=\"lang-pt\">Corrigi a assinatura do pedido de debate público sobre a Antiga Lota de 19 de novembro.</span></div><div><span class=\"log-status sent\"><span class=\"lang-en\">Clarification sent</span><span class=\"lang-pt\">Esclarecimento enviado</span></span></div><div><span class=\"lang-en\">No new decision or debate confirmed.</span><span class=\"lang-pt\">Sem nova decisão ou debate confirmado.</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-56\"><td><time datetime=\"2026-11-22\">22 Nov 2026</time></td><td><span class=\"lang-en\">Aveiro Municipal Assembly</span><span class=\"lang-pt\">Assembleia Municipal de Aveiro</span></td><td><span class=\"lang-en\">19 November: requested a public debate on restoration alternatives; 22 November: corrected signature in follow-up.</span><span class=\"lang-pt\">19 nov.: pedi debate público sobre alternativas de recuperação; 22 nov.: corrigi a assinatura em seguimento.</span></td><td><span class=\"lang-en\">Follow-up sent</span><span class=\"lang-pt\">Seguimento enviado</span></td><td><span class=\"lang-en\">No dedicated debate or formal decision confirmed.</span><span class=\"lang-pt\">Sem debate específico ou decisão formal confirmada.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -702,14 +828,14 @@
     },
     {
       "id": "entry-58",
-      "html": "<tr id=\"entry-58\"><td><time datetime=\"2026-11-19\">19 Nov 2026</time></td><td><span class=\"lang-en\">Municipal political groups</span><span class=\"lang-pt\">Grupos políticos municipais</span></td><td><span class=\"lang-en\">Asked for more nature, access to documents and a public debate.</span><span class=\"lang-pt\">Pedi mais espaço para a natureza, acesso a documentos e um debate público.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">Iniciativa Liberal supported more green space and public access to the Ria. No formal measure has followed.</span><span class=\"lang-pt\">A Iniciativa Liberal apoiou mais espaço verde e acesso público à Ria. Ainda não houve uma medida formal.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Municipal political groups · Antiga Lota</span><span class=\"lang-pt\">Grupos políticos municipais · Antiga Lota</span></strong></div><div><span class=\"lang-en\">Asked three groups about restoration alternatives, documents and public debate.</span><span class=\"lang-pt\">Perguntei a três grupos sobre alternativas de recuperação, documentos e debate público.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">One substantive reply received</span><span class=\"lang-pt\">Uma resposta de conteúdo recebida</span></span></div><div><span class=\"lang-en\">Iniciativa Liberal Aveiro replied on 26 November and expressed support for more green space and public access to the Ria. No formal municipal measure resulted from that exchange; other replies remain unconfirmed.</span><span class=\"lang-pt\">A Iniciativa Liberal Aveiro respondeu em 26 de novembro e manifestou apoio a mais espaço verde e acesso público à Ria. Dessa troca não resultou, até agora, uma medida municipal formal; não estão confirmadas respostas dos restantes grupos.</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-58\"><td><time datetime=\"2026-11-19\">19 Nov 2026</time></td><td><span class=\"lang-en\">Municipal political groups · IL, PS and LIVRE</span><span class=\"lang-pt\">Grupos municipais · IL, PS e LIVRE</span></td><td><span class=\"lang-en\">Sent separate requests to the three groups about nature restoration, access to documents and public debate.</span><span class=\"lang-pt\">Enviei pedidos separados aos três grupos sobre recuperação da natureza, acesso a documentos e debate público.</span></td><td><span class=\"lang-en\">One direct reply</span><span class=\"lang-pt\">Uma resposta direta</span></td><td><span class=\"lang-en\">Iniciativa Liberal replied on 26 November; no direct replies from PS or LIVRE found in the respective threads. No formal measure confirmed.</span><span class=\"lang-pt\">A Iniciativa Liberal respondeu em 26 de novembro; não encontrei respostas diretas do PS ou do LIVRE nas respetivas conversas. Sem medida formal confirmada.</span></td></tr>",
       "topics": [
         "lota"
       ]
     },
     {
       "id": "entry-59",
-      "html": "<tr id=\"entry-59\"><td><time datetime=\"2026-11-19\">19 Nov 2026</time></td><td><span class=\"lang-en\">University researchers</span><span class=\"lang-pt\">Investigadores universitários</span></td><td><span class=\"lang-en\">Asked whether scientists could study how to restore nature and protect the lagoon.</span><span class=\"lang-pt\">Perguntei se os investigadores poderiam estudar como recuperar a natureza e proteger a Ria.</span></td><td><span class=\"lang-en\">Replies received</span><span class=\"lang-pt\">Respostas recebidas</span></td><td><span class=\"lang-en\">Received advice and contacts. No formal study has been agreed.</span><span class=\"lang-pt\">Recebi orientações e contactos. Ainda não foi acordado um estudo formal.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">University researchers · Antiga Lota</span><span class=\"lang-pt\">Investigadores universitários · Antiga Lota</span></strong></div><div><span class=\"lang-en\">Asked whether ecological restoration, ecosystem services and lagoon protection could be studied.</span><span class=\"lang-pt\">Perguntei se a recuperação ecológica, os serviços dos ecossistemas e a proteção da Ria poderiam ser estudados.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">Several replies received</span><span class=\"lang-pt\">Várias respostas recebidas</span></span></div><div><span class=\"lang-en\">Researchers provided useful context and referrals. No formal research project or institutional commitment has been confirmed.</span><span class=\"lang-pt\">Os investigadores deram contexto útil e indicaram outros contactos. Não está confirmado nenhum projeto de investigação formal nem compromisso institucional.</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-59\"><td><time datetime=\"2026-11-19\">19 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro · research contacts</span><span class=\"lang-pt\">Universidade de Aveiro · contactos académicos</span></td><td><span class=\"lang-en\">Contacted three researchers on 19 November about a possible study of ecological restoration, coastal habitats and ecosystem services.</span><span class=\"lang-pt\">Contactei três investigadores em 19 de novembro sobre um possível estudo de recuperação ecológica, habitats costeiros e serviços dos ecossistemas.</span></td><td><span class=\"lang-en\">Some replies received</span><span class=\"lang-pt\">Algumas respostas recebidas</span></td><td><span class=\"lang-en\">25 November: one researcher found this relevant as a dissertation topic and offered a meeting; 30 November: another referred me to Biology and offered planning advice. No reply found from the third contact. No formal study confirmed.</span><span class=\"lang-pt\">25 nov.: um investigador considerou o tema relevante para dissertação e propôs reunião; 30 nov.: outra investigadora encaminhou-me para Biologia e ofereceu orientação. Não encontrei resposta do terceiro contacto. Sem estudo formal.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -722,6 +848,13 @@
       ]
     },
     {
+      "id": "lota-audit-aspa",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-aspa\"><td><time datetime=\"2026-11-19\">19 Nov 2026</time></td><td><span class=\"lang-en\">ASPA · Braga</span><span class=\"lang-pt\">ASPA · Braga</span></td><td><span class=\"lang-en\">18 November and two emails on 19 November: discussed the Aveiro initiative and sought local conservation contacts, drawing on Sete Fontes experience.</span><span class=\"lang-pt\">18 nov. e dois emails em 19 nov.: partilhei a iniciativa de Aveiro e pedi contactos locais, a partir da experiência das Sete Fontes.</span></td><td><span class=\"lang-en\">Replies received</span><span class=\"lang-pt\">Respostas recebidas</span></td><td><span class=\"lang-en\">Suggested ASPEA, ADACE and Quercus. No direct involvement confirmed.</span><span class=\"lang-pt\">Recomendou ASPEA, ADACE e Quercus. Sem envolvimento direto confirmado.</span></td></tr>"
+    },
+    {
       "id": "entry-62",
       "html": "<tr id=\"entry-62\"><td><time>18 Nov 2026</time></td><td><span class=\"lang-en\">Ombudsman</span><span class=\"lang-pt\">Provedor de Justiça</span></td><td><span class=\"lang-en\">Reported that my emails to the document access commission were rejected.</span><span class=\"lang-pt\">Comuniquei que os meus emails à comissão de acesso aos documentos foram rejeitados.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">Waiting for confirmation of receipt.</span><span class=\"lang-pt\">Aguardo confirmação de receção.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Ombudsman · CADA email delivery</span><span class=\"lang-pt\">Provedor de Justiça · entrega de emails à CADA</span></strong></div><div><span class=\"lang-en\">Reported two rejected emails addressed to CADA, submitted delivery-error evidence and asked for a functioning electronic submission channel.</span><span class=\"lang-pt\">Comuniquei a rejeição de dois emails dirigidos à CADA, juntei provas da falha e pedi um canal eletrónico de apresentação que funcione.</span></div><div><span class=\"log-status sent\"><span class=\"lang-en\">Email sent; receipt not confirmed</span><span class=\"lang-pt\">Email enviado; receção por confirmar</span></span></div><div><span class=\"lang-en\">Awaiting acknowledgement from the Ombudsman</span><span class=\"lang-pt\">Aguarda confirmação do Provedor</span></div></details></td></tr>",
       "topics": [
@@ -730,7 +863,7 @@
     },
     {
       "id": "entry-63",
-      "html": "<tr id=\"entry-63\"><td><time>18 Nov 2026</time></td><td><span class=\"lang-en\">Public document access commission (CADA)</span><span class=\"lang-pt\">Comissão de Acesso aos Documentos Administrativos (CADA)</span></td><td><span class=\"lang-en\">Tried twice to complain about missing Council documents.</span><span class=\"lang-pt\">Tentei duas vezes apresentar queixa pela falta de documentos da Câmara.</span></td><td><span class=\"lang-en\">Delivery failed</span><span class=\"lang-pt\">Falha na entrega</span></td><td><span class=\"lang-en\">Resent successfully on 19 November. The complaint was registered on 24 November.</span><span class=\"lang-pt\">Reenviei com sucesso a 19 de novembro. A queixa foi registada a 24 de novembro.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">CADA · access to Antiga Lota documents</span><span class=\"lang-pt\">CADA · acesso a documentos da Antiga Lota</span></strong></div><div><span class=\"lang-en\">Two attempts to send the complaint about unanswered Council requests of 24 Oct and 1 Nov, with copies of the original emails; both were rejected.</span><span class=\"lang-pt\">Duas tentativas de envio da queixa por falta de resposta aos pedidos de 24 out. e 1 nov. à Câmara, com cópias dos emails originais; ambas rejeitadas.</span></div><div><span class=\"log-status sent\"><span class=\"lang-en\">Not delivered · two attempts blocked</span><span class=\"lang-pt\">Não entregue · duas tentativas bloqueadas</span></span></div><div><span class=\"lang-en\">Resent through iCloud on 19 November; CADA registered case 03099.2026 on 24 November</span><span class=\"lang-pt\">Reenviada pelo iCloud em 19 de novembro; CADA registou o processo 03099.2026 em 24 de novembro</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-63\"><td><time datetime=\"2026-11-18\">18 Nov 2026</time></td><td><span class=\"lang-en\">CADA</span><span class=\"lang-pt\">CADA</span></td><td><span class=\"lang-en\">Made three email attempts to complain about missing Council documents.</span><span class=\"lang-pt\">Fiz três tentativas por email de apresentar queixa pela falta de acesso aos documentos da Câmara.</span></td><td><span class=\"lang-en\">Delivery failed</span><span class=\"lang-pt\">Entrega falhada</span></td><td><span class=\"lang-en\">All three examined attempts were blocked. Resent successfully on 19 Nov according to the chronology; complaint registered on 24 Nov as 03099.2026.</span><span class=\"lang-pt\">As três tentativas analisadas foram bloqueadas. Reenvio bem-sucedido em 19 nov. segundo a cronologia; queixa registada em 24 nov. como 03099.2026.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -751,10 +884,59 @@
     },
     {
       "id": "entry-66",
-      "html": "<tr id=\"entry-66\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">Bird conservation association</span><span class=\"lang-pt\">Associação de conservação de aves</span></td><td><span class=\"lang-en\">Asked how the development might affect birds.</span><span class=\"lang-pt\">Perguntei como o projeto poderá afetar as aves.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">The association lacks information about this project and cannot help at present.</span><span class=\"lang-pt\">A associação não dispõe de informação sobre este projeto e não pode ajudar neste momento.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Bird-conservation organisation · Antiga Lota</span><span class=\"lang-pt\">Associação de conservação de aves · Antiga Lota</span></strong></div><div><span class=\"lang-en\">I asked for guidance on possible impacts of planned development on birds and nearby habitats.</span><span class=\"lang-pt\">Pedi orientação sobre possíveis impactos da urbanização prevista nas aves e nos habitats próximos.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">Reply received · 16 Nov</span><span class=\"lang-pt\">Resposta recebida · 16 nov.</span></span></div><div><span class=\"lang-en\">The organisation is not monitoring this case and lacks information about the works and possible disturbance to birds; it cannot assist at present. This is not a finding that impacts are absent.</span><span class=\"lang-pt\">A associação não acompanha este caso e não dispõe de informações sobre as obras e eventuais perturbações para as aves; não pode ajudar neste momento. Isto não significa que não existam impactos.</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-66\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">SPEA · bird conservation association</span><span class=\"lang-pt\">SPEA · Sociedade Portuguesa para o Estudo das Aves</span></td><td><span class=\"lang-en\">Wrote on 30 October and sent three separate requests to specialists on 13 November about possible impacts on birds and habitats.</span><span class=\"lang-pt\">Escrevi em 30 de outubro e enviei três pedidos separados a especialistas em 13 de novembro sobre os possíveis impactes nas aves e habitats.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">16 November: SPEA said it was not following the project and could not assist at present without information on works and disturbance. No other separate reply found.</span><span class=\"lang-pt\">16 nov.: a SPEA informou que não acompanhava o projeto e que, sem informação sobre as obras e a perturbação das aves, não podia ajudar nesta fase. Não encontrei outras respostas separadas.</span></td></tr>",
       "topics": [
         "lota"
       ]
+    },
+    {
+      "id": "lota-audit-ua-biology",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-ua-biology\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro · Biology Department</span><span class=\"lang-pt\">Universidade de Aveiro · Departamento de Biologia</span></td><td><span class=\"lang-en\">Asked the department director for scientific guidance about bird/habitat impacts.</span><span class=\"lang-pt\">Pedi ao diretor do departamento orientação científica sobre impactes nas aves e habitats.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No direct reply found.</span><span class=\"lang-pt\">Não encontrei resposta direta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-neb",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-neb\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">Biology Students' Group (NEB)</span><span class=\"lang-pt\">Núcleo de Estudantes de Biologia (NEB)</span></td><td><span class=\"lang-en\">Followed up on 1 and 2 November student outreach, sharing petition and bird information.</span><span class=\"lang-pt\">Seguimento dos contactos de 1 e 2 nov. com estudantes, partilhando petição e informação sobre aves.</span></td><td><span class=\"lang-en\">Follow-up sent</span><span class=\"lang-pt\">Seguimento enviado</span></td><td><span class=\"lang-en\">1 Nov: students offered to raise the issue with department director and help dissemination. No joint study confirmed.</span><span class=\"lang-pt\">1 nov.: estudantes disponibilizaram-se para partilhar a questão com o diretor do departamento e ajudar na divulgação. Sem estudo conjunto confirmado.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-press-radio",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-press-radio\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">Ria · Rádio Universitária de Aveiro</span><span class=\"lang-pt\">Ria · Rádio Universitária de Aveiro</span></td><td><span class=\"lang-en\">Asked for coverage to give visibility to Antiga Lota and its birds.</span><span class=\"lang-pt\">Pedi cobertura para dar visibilidade à Antiga Lota e às suas aves.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-press-noticias",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-press-noticias\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">Notícias de Aveiro</span><span class=\"lang-pt\">Notícias de Aveiro</span></td><td><span class=\"lang-en\">Asked for coverage of the planned development and natural alternative.</span><span class=\"lang-pt\">Pedi cobertura da urbanização prevista e da alternativa natural.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-press-mag",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-press-mag\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">Aveiro Mag</span><span class=\"lang-pt\">Aveiro Mag</span></td><td><span class=\"lang-en\">Asked for local coverage of the Antiga Lota and bird conservation issue.</span><span class=\"lang-pt\">Pedi cobertura local da Antiga Lota e da conservação de aves.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-aveiro-birdwatching",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-aveiro-birdwatching\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">Aveiro Birdwatching</span><span class=\"lang-pt\">Aveiro Birdwatching</span></td><td><span class=\"lang-en\">Asked for dissemination and birdwatching contacts.</span><span class=\"lang-pt\">Pedi divulgação e contactos ligados à observação de aves.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-birding",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-birding\"><td><time datetime=\"2026-11-16\">16 Nov 2026</time></td><td><span class=\"lang-en\">Birding Ria de Aveiro</span><span class=\"lang-pt\">Birding Ria de Aveiro</span></td><td><span class=\"lang-en\">Asked for dissemination and contacts familiar with the lagoon birds.</span><span class=\"lang-pt\">Pedi divulgação e contactos conhecedores das aves da Ria.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
     },
     {
       "id": "entry-67",
@@ -764,11 +946,39 @@
       ]
     },
     {
+      "id": "lota-audit-lpn",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-lpn\"><td><time datetime=\"2026-11-15\">15 Nov 2026</time></td><td><span class=\"lang-en\">LPN · Liga para a Proteção da Natureza</span><span class=\"lang-pt\">LPN · Liga para a Proteção da Natureza</span></td><td><span class=\"lang-en\">Asked for guidance on protecting Antiga Lota and the Ria.</span><span class=\"lang-pt\">Pedi orientação para proteger a Antiga Lota e a Ria.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-pato",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-pato\"><td><time datetime=\"2026-11-15\">15 Nov 2026</time></td><td><span class=\"lang-en\">Associação PATO</span><span class=\"lang-pt\">Associação PATO</span></td><td><span class=\"lang-en\">15, 18 and 19 November: asked how the Paul de Tornada conservation campaign could inform our work.</span><span class=\"lang-pt\">15, 18 e 19 nov.: pedi orientação a partir da experiência de conservação do Paul de Tornada.</span></td><td><span class=\"lang-en\">Replies received</span><span class=\"lang-pt\">Respostas recebidas</span></td><td><span class=\"lang-en\">18–19 Nov: explained importance of biodiversity inventories and citizen action; suggested BioLiving. No direct collaboration confirmed.</span><span class=\"lang-pt\">18–19 nov.: explicou a importância dos inventários de biodiversidade e ação cidadã; recomendou a BioLiving. Sem colaboração direta confirmada.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-dunas-livres",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-dunas-livres\"><td><time datetime=\"2026-11-15\">15 Nov 2026</time></td><td><span class=\"lang-en\">Dunas Livres</span><span class=\"lang-pt\">Dunas Livres</span></td><td><span class=\"lang-en\">Asked for advice based on coastal conservation experience.</span><span class=\"lang-pt\">Pedi orientação com base na experiência de conservação costeira.</span></td><td><span class=\"lang-en\">Acknowledged</span><span class=\"lang-pt\">Receção confirmada</span></td><td><span class=\"lang-en\">Acknowledged on 15 November; no substantive reply found.</span><span class=\"lang-pt\">Confirmou receção em 15 nov.; não encontrei resposta substantiva.</span></td></tr>"
+    },
+    {
       "id": "entry-68",
       "html": "<tr id=\"entry-68\"><td><time datetime=\"2026-11-13\">13 Nov 2026</time></td><td><span class=\"lang-en\">Portuguese Parliament</span><span class=\"lang-pt\">Assembleia da República</span></td><td><span class=\"lang-en\">Submitted a petition for less construction, nature restoration and a public debate.</span><span class=\"lang-pt\">Apresentei uma petição por menos construção, recuperação da natureza e debate público.</span></td><td><span class=\"lang-en\">Signatures open</span><span class=\"lang-pt\">Recolha de assinaturas aberta</span></td><td><span class=\"lang-en\">Published on 13 November. Parliament has not yet decided on the petition.</span><span class=\"lang-pt\">Publicada a 13 de novembro. A Assembleia ainda não decidiu sobre a petição.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Assembleia da República · Antiga Lota petition</span><span class=\"lang-pt\">Assembleia da República · petição Antiga Lota</span></strong></div><div><span class=\"lang-en\">I submitted an individual petition requesting reassessment of the 2024 land-transfer decision and the development plan, ecological restoration alternatives, bird and habitat impacts, flood risks and public participation. <a href=\"ajudar.html?lang=en#petition\">Read the petition and signing guide</a>.</span><span class=\"lang-pt\">Apresentei uma petição individual a pedir a reapreciação da decisão de transferência dos terrenos em 2024 e do projeto de urbanização, o estudo de alternativas de recuperação ecológica, impactos nas aves e habitats, riscos de inundação e participação pública. <a href=\"ajudar.html?lang=pt#petition\">Ler a petição e saber como assinar</a>.</span></div><div><span class=\"log-status sent\"><span class=\"lang-en\">Published · signatures open</span><span class=\"lang-pt\">Publicada · recolha de assinaturas aberta</span></span></div><div><span class=\"lang-en\">Validated for publication on the Parliament platform on 13 November; online signature collection opened for a selected 60-day period. This is not a decision on the petition's merits. <a href=\"https://participacao.parlamento.pt/initiatives/7304\" target=\"_blank\" rel=\"noopener noreferrer\">Official petition</a>.</span><span class=\"lang-pt\">Validada para publicação na plataforma em 13 de novembro; abriu a recolha de assinaturas online por um período escolhido de 60 dias. Isto não é uma decisão sobre o mérito da petição. <a href=\"https://participacao.parlamento.pt/initiatives/7304\" target=\"_blank\" rel=\"noopener noreferrer\">Petição oficial</a>.</span></div></details></td></tr>",
       "topics": [
         "lota"
       ]
+    },
+    {
+      "id": "lota-audit-icnf-reserve",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-icnf-reserve\"><td><time datetime=\"2026-11-13\">13 Nov 2026</time></td><td><span class=\"lang-en\">ICNF Centro / São Jacinto Dunes Nature Reserve</span><span class=\"lang-pt\">ICNF Centro / Reserva Natural das Dunas de São Jacinto</span></td><td><span class=\"lang-en\">Sent three emails seeking technical contacts and advice on birds and the project.</span><span class=\"lang-pt\">Enviei três emails a pedir contactos técnicos e orientação sobre aves e o projeto.</span></td><td><span class=\"lang-en\">Delivery failed / sent</span><span class=\"lang-pt\">Entrega falhada / enviado</span></td><td><span class=\"lang-en\">Two reserve addresses rejected the emails. ICNF Centro email sent; no specific reply found.</span><span class=\"lang-pt\">Dois endereços da reserva rejeitaram os emails. Email ao ICNF Centro enviado; não encontrei resposta específica.</span></td></tr>"
     },
     {
       "id": "entry-69",
@@ -780,14 +990,14 @@
     },
     {
       "id": "entry-70",
-      "html": "<tr id=\"entry-70\"><td><time datetime=\"2026-11-12\">12 Nov 2026</time></td><td><span class=\"lang-en\">Four Portuguese MPs</span><span class=\"lang-pt\">Quatro deputados portugueses</span></td><td><span class=\"lang-en\">Asked them to consider a future with less construction and more nature.</span><span class=\"lang-pt\">Pedi que considerassem um futuro com menos construção e mais natureza.</span></td><td><span class=\"lang-en\">Four letters sent</span><span class=\"lang-pt\">Quatro cartas enviadas</span></td><td><span class=\"lang-en\">One MP intends to question the Government. No formal question confirmed yet.</span><span class=\"lang-pt\">Um deputado pretende questionar o Governo. Ainda não há pergunta formal confirmada.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Portuguese Parliament · four MPs</span><span class=\"lang-pt\">Assembleia da República · quatro deputados</span></strong></div><div><span class=\"lang-en\">I wrote separately to four members of the Portuguese Parliament, asking whether a less built-up, more nature-focused future for Antiga Lota could be considered.</span><span class=\"lang-pt\">Escrevi separadamente a quatro deputados da Assembleia da República para perguntar se poderá ser considerado um futuro com menos construção e mais espaço para a natureza na Antiga Lota.</span></div><div><span class=\"log-status sent\"><span class=\"lang-en\">Four emails sent · 12 Nov</span><span class=\"lang-pt\">Quatro emails enviados · 12 nov.</span></span></div><div><span class=\"lang-en\">One reply received on 15 November: an Aveiro MP intends to question the Government. No registered parliamentary question is confirmed; replies from other MPs remain pending.</span><span class=\"lang-pt\">Uma resposta recebida a 15 de novembro: um deputado de Aveiro tenciona questionar o Governo. Ainda não há confirmação de pergunta parlamentar registada; aguardam-se outras respostas.</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-70\"><td><time datetime=\"2026-11-12\">12 Nov 2026</time></td><td><span class=\"lang-en\">Portuguese Parliament · IL, PAN, PS and LIVRE MPs</span><span class=\"lang-pt\">Assembleia da República · deputados da IL, PAN, PS e LIVRE</span></td><td><span class=\"lang-en\">Sent four separate letters asking whether ecological restoration without new urbanisation and a review of land-transfer terms could be considered.</span><span class=\"lang-pt\">Enviei quatro cartas separadas perguntando se seria possível considerar a recuperação ecológica sem nova urbanização e rever as condições da transmissão do terreno.</span></td><td><span class=\"lang-en\">One reply received</span><span class=\"lang-pt\">Uma resposta recebida</span></td><td><span class=\"lang-en\">IL MP replied on 15 November and 25 December. No separate replies from PAN, PS or LIVRE found. See follow-up entries for status of parliamentary question.</span><span class=\"lang-pt\">O deputado da IL respondeu em 15 de novembro e 25 de dezembro. Não encontrei respostas separadas do PAN, PS ou LIVRE. Ver seguimentos sobre o estado da pergunta parlamentar.</span></td></tr>",
       "topics": [
         "lota"
       ]
     },
     {
       "id": "entry-71",
-      "html": "<tr id=\"entry-71\"><td><time datetime=\"2026-11-11\">11 Nov 2026</time></td><td><span class=\"lang-en\">BioLiving</span><span class=\"lang-pt\">BioLiving</span></td><td><span class=\"lang-en\">Asked for help protecting Antiga Lota.</span><span class=\"lang-pt\">Pedi ajuda para proteger a Antiga Lota.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">They cannot lead the initiative but may offer technical input during a formal public consultation.</span><span class=\"lang-pt\">Não podem liderar a iniciativa, mas poderão dar um contributo técnico numa consulta pública formal.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong>Associação BioLiving</strong></div><div><span class=\"lang-en\">I asked whether BioLiving could help protect Antiga Lota, including through Red Alert or an ecological assessment.</span><span class=\"lang-pt\">Perguntei se a BioLiving poderia apoiar a proteção da Antiga Lota, incluindo através do mecanismo Red Alert ou de uma avaliação ecológica.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">Reply received · 11 Nov</span><span class=\"lang-pt\">Resposta recebida · 11 nov.</span></span></div><div><span class=\"lang-en\">BioLiving cannot lead the initiative or take a public position now. They may offer technical input if a formal public consultation takes place. <strong>This is not an endorsement of the campaign.</strong></span><span class=\"lang-pt\">A BioLiving não pode liderar a iniciativa nem assumir agora uma posição pública. Poderá dar um contributo técnico se houver uma consulta pública formal. <strong>Não se trata de um apoio público à campanha.</strong></span></div></details></td></tr>",
+      "html": "<tr id=\"entry-71\"><td><time datetime=\"2026-11-11\">11 Nov 2026</time></td><td><span class=\"lang-en\">BioLiving</span><span class=\"lang-pt\">BioLiving</span></td><td><span class=\"lang-en\">Asked on 1 November for collaboration and Red Alert support; followed up on 18 November.</span><span class=\"lang-pt\">Em 1 de novembro pedi colaboração e apoio Red Alert; enviei seguimento em 18 de novembro.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">11 November: BioLiving declined leadership or public position at this stage, but may offer technical input during a formal public consultation.</span><span class=\"lang-pt\">11 nov.: a BioLiving não pôde assumir a liderança nem tomar posição pública nesta fase, mas poderá prestar contributo técnico durante uma consulta pública formal.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -851,7 +1061,7 @@
     },
     {
       "id": "entry-80",
-      "html": "<tr id=\"entry-80\"><td><time datetime=\"2026-11-03\">3 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro researchers</span><span class=\"lang-pt\">Investigadores da Universidade de Aveiro</span></td><td><span class=\"lang-en\">Asked scientists for independent advice about nature and planning.</span><span class=\"lang-pt\">Pedi aos investigadores orientação independente sobre natureza e planeamento.</span></td><td><span class=\"lang-en\">Replies received</span><span class=\"lang-pt\">Respostas recebidas</span></td><td><span class=\"lang-en\">Received useful advice and contacts. No formal study agreed.</span><span class=\"lang-pt\">Recebi orientações e contactos úteis. Ainda não foi acordado um estudo formal.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">University of Aveiro · researchers</span><span class=\"lang-pt\">Universidade de Aveiro · investigadores</span></strong></div><div><span class=\"lang-en\">Asked for independent scientific and planning perspectives.</span><span class=\"lang-pt\">Pedi perspetivas científicas e de planeamento independentes.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">Several replies received</span><span class=\"lang-pt\">Várias respostas recebidas</span></span></div><div><span class=\"lang-en\">The exchanges helped identify relevant research questions and additional contacts. No formal university study has been agreed.</span><span class=\"lang-pt\">As respostas ajudaram a identificar questões de investigação e novos contactos. Não foi acordado nenhum estudo formal da Universidade.</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-80\"><td><time datetime=\"2026-11-03\">3 Nov 2026</time></td><td><span class=\"lang-en\">University of Aveiro · five research contacts</span><span class=\"lang-pt\">Universidade de Aveiro · cinco contactos académicos</span></td><td><span class=\"lang-en\">Asked three bird researchers and two planning researchers for evidence and advice on the natural alternative (including a follow-up on 17 November).</span><span class=\"lang-pt\">Pedi a três investigadores de aves e a dois investigadores de ordenamento dados e orientação sobre a alternativa natural (incluindo seguimento em 17 de novembro).</span></td><td><span class=\"lang-en\">Some replies received</span><span class=\"lang-pt\">Algumas respostas recebidas</span></td><td><span class=\"lang-en\">Two planning researchers replied on 3 November with offers of advice; one shorebird researcher replied on 13 November with referrals and possible tracking-data leads. No replies found from the other two bird researchers; no formal study agreed.</span><span class=\"lang-pt\">Dois investigadores de ordenamento responderam em 3 de novembro com disponibilidade para orientar; um investigador de limícolas respondeu em 13 de novembro com contactos e possíveis dados de seguimento. Não encontrei respostas dos outros dois investigadores de aves; sem estudo formal.</span></td></tr>",
       "topics": [
         "lota"
       ]
@@ -878,11 +1088,53 @@
       ]
     },
     {
+      "id": "lota-audit-faup",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-faup\"><td><time datetime=\"2026-11-01\">1 Nov 2026</time></td><td><span class=\"lang-en\">University of Porto · Faculty of Architecture</span><span class=\"lang-pt\">Universidade do Porto · Faculdade de Arquitetura</span></td><td><span class=\"lang-en\">1, 2 and 3 November: requested contact with a researcher studying Antiga Lota and shared the natural restoration perspective.</span><span class=\"lang-pt\">1, 2 e 3 nov.: pedi contacto com uma investigadora que estuda a Antiga Lota e partilhei a perspetiva de recuperação natural.</span></td><td><span class=\"lang-en\">Replies received</span><span class=\"lang-pt\">Respostas recebidas</span></td><td><span class=\"lang-en\">2 Nov: introduction forwarded. 3 Nov: researcher agreed to exchange ideas by email. No formal joint work confirmed.</span><span class=\"lang-pt\">2 nov.: contacto encaminhado. 3 nov.: a investigadora aceitou trocar ideias por email. Sem trabalho conjunto formal confirmado.</span></td></tr>"
+    },
+    {
       "id": "entry-84",
-      "html": "<tr id=\"entry-84\"><td><time datetime=\"2026-10-30\">30 Oct 2026</time></td><td><span class=\"lang-en\">Environmental organisations</span><span class=\"lang-pt\">Associações ambientais</span></td><td><span class=\"lang-en\">Asked for scientific advice, contacts and help.</span><span class=\"lang-pt\">Pedi orientação científica, contactos e ajuda.</span></td><td><span class=\"lang-en\">Some replies received</span><span class=\"lang-pt\">Algumas respostas recebidas</span></td><td><span class=\"lang-en\">Received advice and contacts. No formal coalition confirmed.</span><span class=\"lang-pt\">Recebi orientações e contactos. Ainda não há coligação formal confirmada.</span><details><summary><span class=\"lang-en\">Official details</span><span class=\"lang-pt\">Detalhes oficiais</span></summary><div><strong><span class=\"lang-en\">Conservation organisations · Portugal and Europe</span><span class=\"lang-pt\">Associações ambientais · Portugal e Europa</span></strong></div><div><span class=\"lang-en\">Asked for ecological expertise, contacts and possible support.</span><span class=\"lang-pt\">Pedi conhecimento ecológico, contactos e eventual apoio.</span></div><div><span class=\"log-status response\"><span class=\"lang-en\">Some replies received</span><span class=\"lang-pt\">Algumas respostas recebidas</span></span></div><div><span class=\"lang-en\">Several organisations offered advice or referrals, but there is no formal coalition or organisation-led campaign.</span><span class=\"lang-pt\">Várias organizações deram orientações ou indicaram contactos, mas não existe uma coligação formal nem uma campanha liderada por uma associação.</span></div></details></td></tr>",
+      "html": "<tr id=\"entry-84\"><td><time datetime=\"2026-10-30\">30 Oct 2026</time></td><td><span class=\"lang-en\">Environmental organisations · initial outreach</span><span class=\"lang-pt\">Organizações ambientais · primeiros contactos</span></td><td><span class=\"lang-en\">Contacted SPEA, ZERO, Quercus Aveiro, GEOTA, BirdLife Europe, Wetlands International Europe, ClientEarth and the Mediterranean Alliance for Wetlands; also contacted CESAM for scientific advice.</span><span class=\"lang-pt\">Contactei SPEA, ZERO, Quercus Aveiro, GEOTA, BirdLife Europe, Wetlands International Europe, ClientEarth e Mediterranean Alliance for Wetlands; também contactei o CESAM para orientação científica.</span></td><td><span class=\"lang-en\">Several responses</span><span class=\"lang-pt\">Várias respostas</span></td><td><span class=\"lang-en\">Individual outcomes are documented in the recipient-specific entries; no formal coalition confirmed.</span><span class=\"lang-pt\">Os resultados individuais estão registados nas entradas por destinatário; não há coligação formal confirmada.</span></td></tr>",
       "topics": [
         "lota"
       ]
+    },
+    {
+      "id": "lota-audit-quercus",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-quercus\"><td><time datetime=\"2026-10-30\">30 Oct 2026</time></td><td><span class=\"lang-en\">Quercus · Aveiro</span><span class=\"lang-pt\">Quercus · Aveiro</span></td><td><span class=\"lang-en\">Asked for support protecting Antiga Lota and the Ria.</span><span class=\"lang-pt\">Pedi apoio para proteger a Antiga Lota e a Ria.</span></td><td><span class=\"lang-en\">Acknowledgement</span><span class=\"lang-pt\">Confirmação de receção</span></td><td><span class=\"lang-en\">Acknowledged receipt; no substantive reply found.</span><span class=\"lang-pt\">Confirmou receção; não encontrei resposta substantiva.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-birdlife",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-birdlife\"><td><time datetime=\"2026-10-30\">30 Oct 2026</time></td><td><span class=\"lang-en\">BirdLife Europe</span><span class=\"lang-pt\">BirdLife Europe</span></td><td><span class=\"lang-en\">Requested coordinated conservation support and contacts.</span><span class=\"lang-pt\">Pedi apoio de conservação e contactos.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No reply found.</span><span class=\"lang-pt\">Não encontrei resposta.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-wetlands",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-wetlands\"><td><time datetime=\"2026-10-30\">30 Oct 2026</time></td><td><span class=\"lang-en\">Wetlands International Europe</span><span class=\"lang-pt\">Wetlands International Europe</span></td><td><span class=\"lang-en\">Asked for support protecting Antiga Lota and wetland habitats.</span><span class=\"lang-pt\">Pedi apoio para proteger a Antiga Lota e os habitats de zonas húmidas.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">2 Nov: forwarded to a freshwater colleague and CIREF for assessment. No further reply found.</span><span class=\"lang-pt\">2 nov.: reencaminhou para colega de água doce e CIREF para avaliação. Não encontrei resposta posterior.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-clientearth",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-clientearth\"><td><time datetime=\"2026-10-30\">30 Oct 2026</time></td><td><span class=\"lang-en\">ClientEarth</span><span class=\"lang-pt\">ClientEarth</span></td><td><span class=\"lang-en\">Asked for environmental legal guidance.</span><span class=\"lang-pt\">Pedi orientação jurídica ambiental.</span></td><td><span class=\"lang-en\">Reply received</span><span class=\"lang-pt\">Resposta recebida</span></td><td><span class=\"lang-en\">30 Oct automatic reply; 2 Nov substantive response: does not provide legal advice to individuals; sent alternative contacts.</span><span class=\"lang-pt\">30 out.: resposta automática; 2 nov.: informou que não presta aconselhamento jurídico individual e indicou outros contactos.</span></td></tr>"
+    },
+    {
+      "id": "lota-audit-cesam",
+      "topics": [
+        "lota"
+      ],
+      "html": "<tr id=\"lota-audit-cesam\"><td><time datetime=\"2026-10-30\">30 Oct 2026</time></td><td><span class=\"lang-en\">CESAM · University of Aveiro</span><span class=\"lang-pt\">CESAM · Universidade de Aveiro</span></td><td><span class=\"lang-en\">Asked for scientific guidance about nearby wetland habitats.</span><span class=\"lang-pt\">Pedi orientação científica sobre os habitats lagunares próximos.</span></td><td><span class=\"lang-en\">Sent</span><span class=\"lang-pt\">Enviado</span></td><td><span class=\"lang-en\">No direct institutional reply found; individual researcher replies recorded separately.</span><span class=\"lang-pt\">Não encontrei resposta institucional direta; respostas dos investigadores registadas separadamente.</span></td></tr>"
     },
     {
       "id": "entry-85",
