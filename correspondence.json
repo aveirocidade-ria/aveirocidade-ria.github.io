@@ -2,6 +2,34 @@
   "version": 1,
   "entries": [
     {
+      "id": "basta-portuguese-audit-2026-12-29",
+      "topics": [
+        "basta"
+      ],
+      "html": "<tr id=\"basta-portuguese-audit-2026-12-29\"><td><time datetime=\"2026-12-29\"><span class=\"lang-en bilingual-inline\">29 Dec 2026</span><span class=\"lang-pt bilingual-inline\">29 dez. 2026</span></time></td><td><span class=\"lang-en bilingual-inline\">Portuguese Court of Auditors</span><span class=\"lang-pt bilingual-inline\">Tribunal de Contas</span></td><td><span class=\"lang-en bilingual-inline\">I proposed a performance audit of public funding for hunting-related activities under PDR 2020 and PEPAC and sent a dossier with sources.</span><span class=\"lang-pt bilingual-inline\">Propus uma auditoria de desempenho ao financiamento público das atividades ligadas à caça no PDR 2020 e no PEPAC e enviei um dossier com fontes.</span></td><td><span class=\"lang-en bilingual-inline\">Registered · 10287/2026</span><span class=\"lang-pt bilingual-inline\">Registado · 10287/2026</span></td><td><span class=\"lang-en bilingual-inline\">Receipt and attachment confirmed; no audit has been announced.</span><span class=\"lang-pt bilingual-inline\">Receção e anexo confirmados; ainda não foi anunciada nenhuma auditoria.</span></td></tr>"
+    },
+    {
+      "id": "basta-sos-animal-followup-2026-12-29",
+      "topics": [
+        "basta"
+      ],
+      "html": "<tr id=\"basta-sos-animal-followup-2026-12-29\"><td><time datetime=\"2026-12-29\"><span class=\"lang-en bilingual-inline\">29 Dec 2026</span><span class=\"lang-pt bilingual-inline\">29 dez. 2026</span></time></td><td><span class=\"lang-en bilingual-inline\">SOS Animal</span><span class=\"lang-pt bilingual-inline\">SOS Animal</span></td><td><span class=\"lang-en bilingual-inline\">I sent a summary of the campaign, parliamentary requests, replies and audit proposals, with the European petition and proposed national petition goals.</span><span class=\"lang-pt bilingual-inline\">Enviei um resumo da campanha, dos pedidos parlamentares, das respostas e das propostas de auditoria, com a petição europeia e os objetivos propostos para a petição nacional.</span></td><td><span class=\"lang-en bilingual-inline\">Follow-up sent</span><span class=\"lang-pt bilingual-inline\">Resposta enviada</span></td><td><span class=\"lang-en bilingual-inline\">Asked for feedback on the national petition and possible joint work. Collaboration is not yet confirmed.</span><span class=\"lang-pt bilingual-inline\">Pedi a opinião sobre a petição nacional e a possibilidade de trabalho conjunto. A colaboração ainda não está confirmada.</span></td></tr>"
+    },
+    {
+      "id": "basta-sepna-boar-reply-2026-12-29",
+      "topics": [
+        "basta"
+      ],
+      "html": "<tr id=\"basta-sepna-boar-reply-2026-12-29\"><td><time datetime=\"2026-12-29\"><span class=\"lang-en bilingual-inline\">29 Dec 2026</span><span class=\"lang-pt bilingual-inline\">29 dez. 2026</span></time></td><td><span class=\"lang-en bilingual-inline\">GNR / SEPNA · ICNF (copied in reply)</span><span class=\"lang-pt bilingual-inline\">GNR / SEPNA · ICNF (em cópia na resposta)</span></td><td><span class=\"lang-en bilingual-inline\">SEPNA referred questions on non-lethal responses to wild boar in populated areas to ICNF. I replied, asking specifically about police procedures, coordination and records.</span><span class=\"lang-pt bilingual-inline\">O SEPNA remeteu para o ICNF as questões sobre alternativas não letais perante javalis em zonas habitadas. Respondi, pedindo esclarecimentos sobre os procedimentos, a articulação e os registos da própria polícia.</span></td><td><span class=\"lang-en bilingual-inline\">Reply received · follow-up sent</span><span class=\"lang-pt bilingual-inline\">Resposta recebida · seguimento enviado</span></td><td><span class=\"lang-en bilingual-inline\">ICNF is copied. Awaiting details of non-lethal options, available documents, statistics and a registration reference.</span><span class=\"lang-pt bilingual-inline\">ICNF em cópia. Aguardo informação sobre alternativas não letais, documentação, estatísticas e referência de registo.</span></td></tr>"
+    },
+    {
+      "id": "basta-tourism-reply-2026-12-29",
+      "topics": [
+        "basta"
+      ],
+      "html": "<tr id=\"basta-tourism-reply-2026-12-29\"><td><time datetime=\"2026-12-29\"><span class=\"lang-en bilingual-inline\">29 Dec 2026</span><span class=\"lang-pt bilingual-inline\">29 dez. 2026</span></time></td><td><span class=\"lang-en bilingual-inline\">Turismo de Portugal</span><span class=\"lang-pt bilingual-inline\">Turismo de Portugal</span></td><td><span class=\"lang-en bilingual-inline\">Turismo de Portugal replied that hunting is outside its remit and referred the questions to ICNF. I clarified that my question concerns tourist information and safety.</span><span class=\"lang-pt bilingual-inline\">O Turismo de Portugal respondeu que a caça não é da sua competência e remeteu as questões para o ICNF. Esclareci que o meu pedido diz respeito à informação e segurança dos turistas.</span></td><td><span class=\"lang-en bilingual-inline\">Reply received · follow-up sent</span><span class=\"lang-pt bilingual-inline\">Resposta recebida · seguimento enviado</span></td><td><span class=\"lang-en bilingual-inline\">Asked again about advance warnings on routes, information in English and coordination with ICNF. Awaiting a reply.</span><span class=\"lang-pt bilingual-inline\">Voltei a perguntar sobre avisos prévios nos percursos, informação em inglês e articulação com o ICNF. Aguardo resposta.</span></td></tr>"
+    },
+    {
       "id": "basta-ombudsman-reply-2026-12-29",
       "topics": [
         "basta"
@@ -13,7 +41,7 @@
       "topics": [
         "basta"
       ],
-      "html": "<tr id=\"basta-sos-animal-reply-2026-12-28\"><td><time datetime=\"2026-12-28\"><span class=\"lang-en bilingual-inline\">28 Dec 2026</span><span class=\"lang-pt bilingual-inline\">28 dez. 2026</span></time></td><td><span class=\"lang-en bilingual-inline\">SOS Animal</span><span class=\"lang-pt bilingual-inline\">SOS Animal</span></td><td><span class=\"lang-en bilingual-inline\">Shares concerns about animals bred or released to be killed for recreation and is studying non-lethal wild boar management.</span><span class=\"lang-pt bilingual-inline\">Partilha a preocupação com animais criados ou libertados para serem abatidos por recreio e está a estudar a gestão não letal dos javalis.</span></td><td><span class=\"lang-en bilingual-inline\">Potential collaboration · not yet confirmed</span><span class=\"lang-pt bilingual-inline\">Possível colaboração · ainda não confirmada</span></td><td><span class=\"lang-en bilingual-inline\">Asked for a summary of actions, replies, parliamentary proposals and any petition to explore coordination. Prepare and send the material.</span><span class=\"lang-pt bilingual-inline\">Pediu um resumo das diligências, respostas, propostas parlamentares e eventual petição para avaliar a articulação de esforços. Preparar e enviar os elementos.</span></td></tr>"
+      "html": "<tr id=\"basta-sos-animal-reply-2026-12-28\"><td><time datetime=\"2026-12-28\"><span class=\"lang-en bilingual-inline\">28 Dec 2026</span><span class=\"lang-pt bilingual-inline\">28 dez. 2026</span></time></td><td><span class=\"lang-en bilingual-inline\">SOS Animal</span><span class=\"lang-pt bilingual-inline\">SOS Animal</span></td><td><span class=\"lang-en bilingual-inline\">Shares concerns about animals bred or released to be killed for recreation and is studying non-lethal wild boar management.</span><span class=\"lang-pt bilingual-inline\">Partilha a preocupação com animais criados ou libertados para serem abatidos por recreio e está a estudar a gestão não letal dos javalis.</span></td><td><span class=\"lang-en bilingual-inline\">Potential collaboration · not yet confirmed</span><span class=\"lang-pt bilingual-inline\">Possível colaboração · ainda não confirmada</span></td><td><span class=\"lang-en bilingual-inline\">Asked for a summary of actions, replies, parliamentary proposals and any petition to explore coordination. Summary sent on 29 December.</span><span class=\"lang-pt bilingual-inline\">Pediu um resumo das diligências, respostas, propostas parlamentares e eventual petição para avaliar a articulação de esforços. Resumo enviado a 29 de dezembro.</span></td></tr>"
     },
     {
       "id": "basta-be-reply-2026-12-28",
